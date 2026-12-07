@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M40,74 Q120,78 200,66 L280,60 L360,56 L440,52 L620,50 L620,124 L440,124 Q300,126 200,108 Q120,96 40,96 Z" fill="currentColor" fill-opacity="0.1" stroke="none"/>
+  <path d="M40,96 Q120,96 200,108 Q300,126 440,124 L620,124 L620,214 L40,214 Z" fill="currentColor" fill-opacity="0.26" stroke="none"/>
+  <path d="M40,74 Q120,78 200,66 L280,60 L360,56 L440,52 L620,50" stroke-width="1.5"/>
+  <path d="M40,96 Q120,96 200,108 Q300,126 440,124 L620,124" stroke-width="0.8" opacity="0.6"/>
+  <path d="M40,190 Q160,186 240,140 Q290,100 300,56" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="110" y="150" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">一時的な空洞</text>
+  <g stroke="#2b4b8c" stroke-width="2">
+    <line x1="276" y1="60" x2="300" y2="120"/><line x1="356" y1="56" x2="384" y2="124"/>
+  </g>
+  <text x="360" y="40" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">外側の環：地殻を貫く正断層</text>
+  <g stroke-width="1.2" marker-end="url(#tip)" opacity="0.8">
+    <path d="M560,170 Q460,170 400,160"/><path d="M560,196 Q430,194 340,172"/>
+  </g>
+  <text x="600" y="152" text-anchor="end" fill="currentColor" stroke="none" font-size="12">暖かいマントルの内向き流動</text>
+  <text x="560" y="88" fill="currentColor" stroke="none" font-size="12">地殻</text>
+  <text x="44" y="64" fill="currentColor" stroke="none" font-size="11" opacity="0.7">盆地の中心</text>
+</svg>

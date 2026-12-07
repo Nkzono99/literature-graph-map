@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="40" y="150" width="560" height="56" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+  <line x1="40" y1="150" x2="600" y2="150" stroke-width="1.5"/>
+  <text x="590" y="196" text-anchor="end" fill="currentColor" stroke="none" font-size="11">材料</text>
+
+  <line x1="200" y1="30" x2="300" y2="148" stroke-width="2" marker-end="url(#tip)"/>
+  <text x="150" y="26" fill="currentColor" stroke="none">一次電子</text>
+  <path d="M300,150 L318,170 L306,186 L326,196" stroke-width="1" stroke-dasharray="3 2"/>
+
+  <line x1="300" y1="150" x2="400" y2="32" stroke-width="2" marker-end="url(#tip)"/>
+  <text x="408" y="36" fill="currentColor" stroke="none">弾性反射</text>
+  <text x="408" y="52" fill="currentColor" stroke="none" font-size="11">入射とほぼ同じエネルギー</text>
+
+  <path d="M326,196 Q350,170 356,150 L430,80" stroke-width="1.5" marker-end="url(#tip)"/>
+  <text x="438" y="84" fill="currentColor" stroke="none">再拡散</text>
+  <text x="438" y="100" fill="currentColor" stroke="none" font-size="11">途中でエネルギーを失う</text>
+
+  <g stroke="#2b4b8c" stroke-width="1.5" marker-end="url(#tip-accent)">
+    <line x1="290" y1="150" x2="256" y2="118"/>
+    <line x1="296" y1="150" x2="282" y2="112"/>
+    <line x1="312" y1="150" x2="330" y2="116"/>
+  </g>
+  <g fill="#2b4b8c" stroke="none"><circle cx="306" cy="168" r="2.5"/><circle cx="294" cy="162" r="2.5"/><circle cx="316" cy="160" r="2.5"/></g>
+  <text x="246" y="104" text-anchor="end" fill="#2b4b8c" stroke="none">真の二次電子</text>
+  <text x="246" y="120" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="11">材料内で励起、低エネルギー</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 206" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M70,24 L70,170 L370,170" stroke-width="1"/>
+  <text x="62.0" y="32.0" text-anchor="end" fill="currentColor" stroke="none" font-size="11">水の生成</text>
+  <text x="370.0" y="190.0" text-anchor="end" fill="currentColor" stroke="none" font-size="11">還元温度</text>
+  <path d="M80,160 C150,150 200,70 250,58 C290,50 320,110 360,150" stroke-width="2"/>
+  <circle cx="252.0" cy="57.0" r="4.5" fill="#2b4b8c" stroke="none"/>
+  <line x1="252.0" y1="64.0" x2="252.0" y2="170.0" stroke="#2b4b8c" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="258.0" y="40.0" fill="#2b4b8c" stroke="none" font-size="12">溶融の始まり</text>
+  <circle cx="450.0" cy="80.0" r="40.0" stroke-width="1.5" fill="currentColor" fill-opacity="0.1"/>
+  <circle cx="442.9" cy="51.1" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="432.1" cy="84.2" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="463.1" cy="66.5" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="439.4" cy="64.5" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="458.2" cy="101.5" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="432.1" cy="75.4" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="467.5" cy="87.1" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="442.3" cy="52.6" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="446.6" cy="72.0" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="462.8" cy="67.7" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="444.5" cy="88.9" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="468.6" cy="71.1" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="443.1" cy="84.7" r="3.5" stroke-width="0.9" fill="#ffffff" fill-opacity="0.9"/>
+  <line x1="384.0" y1="50.0" x2="408.0" y2="68.0" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="380.0" y="46.0" text-anchor="end" fill="currentColor" stroke="none" font-size="11">H₂</text>
+  <text x="450.0" y="142.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">孔が開き、H₂が入る</text>
+  <circle cx="570.0" cy="80.0" r="40.0" stroke-width="1.5" fill="currentColor" fill-opacity="0.1"/>
+  <text x="570.0" y="142.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">溶けて孔が閉じる</text>
+</svg>

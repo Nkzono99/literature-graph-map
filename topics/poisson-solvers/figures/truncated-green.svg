@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 214" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="60" y="80" width="90" height="90" fill="currentColor" fill-opacity="0.1" stroke-width="1.5"/>
+  <text x="100" y="100" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">計算領域</text>
+  <line x1="60" y1="170" x2="150" y2="80" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="128" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">対角</text>
+  <path d="M220,170 A160,160 0 0 0 60,10" stroke="#2b4b8c" stroke-width="1.8"/>
+  <line x1="60" y1="170" x2="173" y2="57" stroke="#2b4b8c" stroke-width="1" opacity="0.8"/>
+  <text x="172" y="96" fill="#2b4b8c" stroke="none">L</text>
+  <text x="140" y="198" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">領域内の点の組はすべて L の内側</text>
+
+  <line x1="330" y1="170" x2="612" y2="170" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="170" x2="330" y2="22" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="612" y="190" text-anchor="end" fill="currentColor" stroke="none">r</text>
+  <polyline points="345,36.7 350,70.0 355,90.0 360,103.3 365,112.9 370,120.0 375,125.6 380,130.0 385,133.6 390,136.7 395,139.2 400,141.4 405,143.3 410,145.0 415,146.5 420,147.8 425,148.9 430,150.0 435,151.0 440,151.8 445,152.6 450,153.3 455,154.0 460,154.6 465,155.2 470,155.7 475,156.2 480,156.7 485,157.1 490,157.5 495,157.9 500,158.2 505,158.6 510,158.9 515,159.2 520,159.5 525,159.7 530,160.0" stroke-width="2"/>
+  <text x="372" y="48" fill="currentColor" stroke="none">G(r) ∝ 1/r</text>
+  <path d="M530,160 L530,170 L600,170" stroke="#2b4b8c" stroke-width="2.5"/>
+  <line x1="470" y1="150" x2="470" y2="178" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="470" y="194" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">対角</text>
+  <text x="530" y="194" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">L で切る</text>
+  <text x="565" y="150" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">G = 0</text>
+</svg>

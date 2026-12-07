@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width="1.2" marker-end="url(#tip)">
+    <line x1="200" y1="20" x2="244" y2="86"/><line x1="380" y1="20" x2="364" y2="80"/>
+  </g>
+  <text x="120" y="26" fill="currentColor" stroke="none" font-size="11">入射電子・光</text>
+  <g fill="currentColor" fill-opacity="0.12" stroke-width="1.2">
+    <circle cx="150" cy="150" r="36"/><circle cx="250" cy="126" r="40"/><circle cx="362" cy="124" r="40"/><circle cx="470" cy="146" r="36"/>
+    <circle cx="306" cy="200" r="30"/><circle cx="200" cy="208" r="26"/><circle cx="410" cy="208" r="26"/>
+  </g>
+  <rect x="100" y="232" width="420" height="8" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+  <g stroke-width="1.2" stroke-dasharray="3 2" marker-end="url(#tip)">
+    <line x1="234" y1="90" x2="196" y2="58"/><line x1="374" y1="88" x2="412" y2="58"/>
+  </g>
+  <text x="420" y="54" fill="currentColor" stroke="none" font-size="11">上面から脱出：上面は正に</text>
+  <path d="M290,140 Q306,150 324,140" stroke="#2b4b8c" stroke-width="1.6" marker-end="url(#tip-accent)"/>
+  <g fill="#2b4b8c" stroke="none" font-weight="700">
+    <text x="318" y="160">−</text><text x="296" y="174">−</text><text x="312" y="176">−</text>
+  </g>
+  <g fill="currentColor" stroke="none" font-weight="700"><text x="240" y="100">+</text><text x="356" y="98">+</text></g>
+  <text x="520" y="196" fill="#2b4b8c" stroke="none" font-size="11">空隙で再吸収：</text>
+  <text x="520" y="212" fill="#2b4b8c" stroke="none" font-size="11">面する表面は負に</text>
+</svg>

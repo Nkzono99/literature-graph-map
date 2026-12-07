@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 196" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="250" y="88" width="190" height="60" fill="#2b4b8c" fill-opacity="0.08" stroke="none"/>
+  <path d="M80,88 L560,88 M80,148 L560,148" stroke-width="1.5"/>
+  <line x1="80.0" y1="88.0" x2="80.0" y2="148.0" stroke-width="1.5"/>
+  <line x1="80.0" y1="118.0" x2="580.0" y2="118.0" stroke-width="1.5"/>
+  <line x1="100.0" y1="92.0" x2="114.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="124.0" y1="92.0" x2="138.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="148.0" y1="92.0" x2="162.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="172.0" y1="92.0" x2="186.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="196.0" y1="92.0" x2="210.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="220.0" y1="92.0" x2="234.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="244.0" y1="92.0" x2="258.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="268.0" y1="92.0" x2="282.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="292.0" y1="92.0" x2="306.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="316.0" y1="92.0" x2="330.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="340.0" y1="92.0" x2="354.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="364.0" y1="92.0" x2="378.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="388.0" y1="92.0" x2="402.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="412.0" y1="92.0" x2="426.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="436.0" y1="92.0" x2="450.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="460.0" y1="92.0" x2="474.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="484.0" y1="92.0" x2="498.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="508.0" y1="92.0" x2="522.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="532.0" y1="92.0" x2="546.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <line x1="556.0" y1="92.0" x2="570.0" y2="144.0" stroke-width="1.2" opacity="0.8"/>
+  <circle cx="537.1" cy="140.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="267.6" cy="139.3" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="248.3" cy="129.2" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="440.2" cy="134.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="336.6" cy="136.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="505.6" cy="140.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="111.5" cy="138.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="308.1" cy="135.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="477.8" cy="135.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="313.1" cy="143.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="297.9" cy="136.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="330.3" cy="142.0" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="401.7" cy="140.6" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="280.8" cy="128.7" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="405.9" cy="137.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="446.2" cy="141.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="153.2" cy="131.8" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="134.7" cy="141.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="145.8" cy="129.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="439.0" cy="137.6" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="124.8" cy="139.6" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="420.0" cy="136.2" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="124.7" cy="139.7" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="288.1" cy="137.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="549.1" cy="141.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="492.4" cy="130.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="250.5" cy="136.8" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="102.7" cy="144.8" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="223.6" cy="132.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="240.9" cy="132.3" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="486.5" cy="137.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="329.9" cy="135.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="123.0" cy="133.2" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="490.0" cy="141.6" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="485.5" cy="132.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="190.9" cy="128.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="341.6" cy="134.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="308.9" cy="136.3" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="362.7" cy="134.2" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="460.7" cy="131.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="513.7" cy="137.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="123.0" cy="133.3" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="339.9" cy="135.0" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="354.2" cy="133.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="223.1" cy="141.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="231.2" cy="140.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="461.1" cy="138.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="304.6" cy="143.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="300.2" cy="142.9" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="126.0" cy="135.4" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="387.7" cy="128.8" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="488.2" cy="129.2" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="368.3" cy="131.1" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="515.1" cy="137.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="460.3" cy="136.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="403.2" cy="139.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="232.7" cy="131.6" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="477.2" cy="130.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="513.0" cy="131.5" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="145.4" cy="129.6" r="2.0" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <path d="M90,24 L150,24 L128,86 L112,86 Z" stroke-width="1.3" fill="currentColor" fill-opacity="0.08"/>
+  <text x="160.0" y="40.0" fill="currentColor" stroke="none" font-size="12">原料</text>
+  <path d="M256,80 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6" stroke="#2b4b8c" stroke-width="1.2"/>
+  <path d="M256,156 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6 l6,6 l6,-6" stroke="#2b4b8c" stroke-width="1.2"/>
+  <text x="345.0" y="64.0" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">加熱域</text>
+  <line x1="620.0" y1="100.0" x2="566.0" y2="100.0" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="626.0" y="92.0" text-anchor="end" fill="currentColor" stroke="none" font-size="12">Ar＋H₂</text>
+  <line x1="200.0" y1="88.0" x2="200.0" y2="40.0" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="208.0" y="40.0" fill="currentColor" stroke="none" font-size="12">H₂O → 水分計</text>
+  <line x1="540.0" y1="148.0" x2="540.0" y2="186.0" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="548.0" y="184.0" fill="currentColor" stroke="none" font-size="12">還元物</text>
+  <path d="M40,104 A14,14 0 1 1 40,132" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="20.0" y="176.0" fill="currentColor" stroke="none" font-size="12">回転速度：供給量と滞留時間を同時に変える</text>
+</svg>

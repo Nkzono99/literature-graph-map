@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <!-- substrate -->
+  <rect x="40" y="150" width="560" height="40" fill="currentColor" fill-opacity="0.1" stroke="none"/>
+  <line x1="40" y1="150" x2="600" y2="150" stroke-width="1.5"/>
+  <text x="580" y="176" text-anchor="end" fill="currentColor" stroke="none">基板（Si・SiO₂など）</text>
+  <!-- adsorbed layer -->
+  <g stroke-width="0.8" opacity="0.6">
+    <circle cx="56" cy="144" r="4"/><circle cx="72" cy="144" r="4"/><circle cx="88" cy="144" r="4"/><circle cx="104" cy="144" r="4"/>
+    <circle cx="120" cy="144" r="4"/><circle cx="136" cy="144" r="4"/><circle cx="152" cy="144" r="4"/><circle cx="168" cy="144" r="4"/>
+    <circle cx="184" cy="144" r="4"/><circle cx="200" cy="144" r="4"/><circle cx="216" cy="144" r="4"/><circle cx="232" cy="144" r="4"/>
+    <circle cx="248" cy="144" r="4"/><circle cx="264" cy="144" r="4"/><circle cx="280" cy="144" r="4"/>
+    <circle cx="360" cy="144" r="4"/><circle cx="376" cy="144" r="4"/><circle cx="392" cy="144" r="4"/>
+    <circle cx="408" cy="144" r="4"/><circle cx="424" cy="144" r="4"/><circle cx="440" cy="144" r="4"/><circle cx="456" cy="144" r="4"/>
+    <circle cx="472" cy="144" r="4"/><circle cx="488" cy="144" r="4"/><circle cx="504" cy="144" r="4"/><circle cx="520" cy="144" r="4"/>
+    <circle cx="536" cy="144" r="4"/><circle cx="552" cy="144" r="4"/><circle cx="568" cy="144" r="4"/><circle cx="584" cy="144" r="4"/>
+  </g>
+  <text x="56" y="176" fill="currentColor" stroke="none" font-size="11">表面に吸着した反応層</text>
+  <!-- neutrals -->
+  <text x="70" y="26" fill="currentColor" stroke="none">反応性の中性粒子</text>
+  <g stroke-width="1">
+    <circle cx="90" cy="58" r="4"/><circle cx="150" cy="48" r="4"/><circle cx="200" cy="74" r="4"/><circle cx="120" cy="96" r="4"/><circle cx="180" cy="112" r="4"/>
+  </g>
+  <g stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#tip)" opacity="0.8">
+    <line x1="94" y1="62" x2="112" y2="80"/><line x1="146" y1="52" x2="130" y2="70"/><line x1="204" y1="78" x2="222" y2="98"/>
+    <line x1="120" y1="101" x2="116" y2="128"/><line x1="183" y1="116" x2="196" y2="132"/>
+  </g>
+  <!-- ion impact -->
+  <text x="320" y="26" text-anchor="middle" fill="#2b4b8c" stroke="none">イオンの照射</text>
+  <circle cx="320" cy="48" r="5" fill="#2b4b8c" stroke="none"/>
+  <line x1="320" y1="56" x2="320" y2="134" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#tip-accent)"/>
+  <path d="M296,150 Q320,166 344,150" stroke="#2b4b8c" stroke-width="1.5"/>
+  <text x="308" y="112" text-anchor="end" fill="currentColor" stroke="none" font-size="11">反応を促す</text>
+  <!-- products -->
+  <g fill="currentColor" fill-opacity="0.35" stroke-width="1">
+    <circle cx="420" cy="70" r="6"/><circle cx="430" cy="62" r="4"/><circle cx="431" cy="78" r="4"/><circle cx="409" cy="64" r="4"/>
+  </g>
+  <line x1="348" y1="138" x2="406" y2="86" stroke-width="1.3" marker-end="url(#tip)"/>
+  <text x="446" y="74" fill="currentColor" stroke="none">揮発性の生成物が離れる</text>
+</svg>

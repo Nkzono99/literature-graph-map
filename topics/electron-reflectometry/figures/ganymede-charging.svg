@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 248" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width="1" opacity="0.6">
+    <path d="M347,59 C470,10 470,238 347,189"/><path d="M362,68 C430,44 430,204 362,180"/>
+    <path d="M293,59 C170,10 170,238 293,189"/><path d="M278,68 C210,44 210,204 278,180"/>
+    <path d="M326,54 Q334,30 360,8"/><path d="M314,54 Q306,30 280,8"/>
+    <path d="M326,194 Q334,218 360,240"/><path d="M314,194 Q306,218 280,240"/>
+  </g>
+  <circle cx="320" cy="124" r="70" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+  <path d="M373.6,79 A70,70 0 0 1 373.6,169" stroke="#2b4b8c" stroke-width="6" opacity="0.8"/>
+  <path d="M266.4,169 A70,70 0 0 1 266.4,79" stroke="#2b4b8c" stroke-width="6" opacity="0.8"/>
+  <text x="320" y="129" text-anchor="middle" fill="currentColor" stroke="none">ガニメデ</text>
+  <text x="380" y="20" fill="currentColor" stroke="none" font-size="11">開いた磁力線（極域）</text>
+  <text x="486" y="118" fill="#2b4b8c" stroke="none">閉じた磁力線の</text>
+  <text x="486" y="136" fill="#2b4b8c" stroke="none">領域ほど負に帯電</text>
+</svg>

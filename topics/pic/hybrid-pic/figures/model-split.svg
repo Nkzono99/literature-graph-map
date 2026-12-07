@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226" font-size="13" fill="none" stroke="currentColor">
+  <text x="110" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">電磁hybrid</text>
+  <rect x="20" y="32" width="180" height="120" rx="4" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+  <g stroke-width="0.8" opacity="0.5">
+    <path d="M24,62 C70,52 120,72 196,60"/><path d="M24,98 C70,88 120,108 196,96"/><path d="M24,134 C70,124 120,144 196,132"/>
+  </g>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="44" cy="48" r="3.5"/><circle cx="92" cy="78" r="3.5"/><circle cx="140" cy="46" r="3.5"/><circle cx="176" cy="84" r="3.5"/>
+    <circle cx="60" cy="116" r="3.5"/><circle cx="118" cy="124" r="3.5"/><circle cx="166" cy="140" r="3.5"/><circle cx="34" cy="142" r="3.5"/>
+  </g>
+  <text x="110" y="174" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">イオン：粒子</text>
+  <text x="110" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電子：無質量または慣性流体</text>
+  <text x="110" y="206" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">磁場を Faraday則で進める</text>
+
+  <text x="320" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">静電hybrid</text>
+  <rect x="230" y="32" width="180" height="120" rx="4" stroke-width="1"/>
+  <rect x="230" y="32" width="180" height="40" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+  <rect x="230" y="72" width="180" height="40" fill="currentColor" fill-opacity="0.07" stroke="none"/>
+  <rect x="230" y="112" width="180" height="40" fill="currentColor" fill-opacity="0.03" stroke="none"/>
+  <line x1="230" y1="152" x2="410" y2="152" stroke-width="3"/>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="252" cy="46" r="3.5"/><circle cx="300" cy="58" r="3.5"/><circle cx="352" cy="44" r="3.5"/><circle cx="392" cy="62" r="3.5"/>
+    <circle cx="276" cy="94" r="3.5"/><circle cx="336" cy="100" r="3.5"/><circle cx="300" cy="130" r="3.5"/><circle cx="380" cy="122" r="3.5"/>
+  </g>
+  <text x="320" y="174" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">イオン：粒子</text>
+  <text x="320" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電子：Boltzmann関係の密度</text>
+  <text x="320" y="206" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">Poisson方程式で電位を解く</text>
+
+  <text x="530" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">領域結合</text>
+  <rect x="440" y="32" width="180" height="120" rx="4" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+  <g stroke-width="0.6" opacity="0.35">
+    <line x1="470" y1="32" x2="470" y2="152"/><line x1="500" y1="32" x2="500" y2="152"/><line x1="530" y1="32" x2="530" y2="152"/>
+    <line x1="560" y1="32" x2="560" y2="152"/><line x1="590" y1="32" x2="590" y2="152"/>
+    <line x1="440" y1="62" x2="620" y2="62"/><line x1="440" y1="92" x2="620" y2="92"/><line x1="440" y1="122" x2="620" y2="122"/>
+  </g>
+  <rect x="500" y="62" width="60" height="60" fill="#ffffff" fill-opacity="0.0" stroke="#2b4b8c" stroke-width="1.5"/>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="512" cy="74" r="3"/><circle cx="540" cy="80" r="3"/><circle cx="522" cy="104" r="3"/><circle cx="548" cy="110" r="3"/>
+    <circle cx="530" cy="70" r="1.6"/><circle cx="508" cy="92" r="1.6"/><circle cx="552" cy="94" r="1.6"/><circle cx="536" cy="96" r="1.6"/><circle cx="516" cy="116" r="1.6"/>
+  </g>
+  <text x="530" y="174" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">局所：イオンと電子を粒子</text>
+  <text x="530" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">周囲：MHDの流体</text>
+</svg>

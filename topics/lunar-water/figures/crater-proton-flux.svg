@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 204" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M20,80 L140,80 C180,82 200,168 240,170 L400,170 C440,168 460,82 500,80 L620,80" stroke-width="1.5"/>
+  <line x1="20.0" y1="80.0" x2="20.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="30.0" y1="80.0" x2="30.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="40.0" y1="80.0" x2="40.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="50.0" y1="80.0" x2="50.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="60.0" y1="80.0" x2="60.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="70.0" y1="80.0" x2="70.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="80.0" y1="80.0" x2="80.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="90.0" y1="80.0" x2="90.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="100.0" y1="80.0" x2="100.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="110.0" y1="80.0" x2="110.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="120.0" y1="80.0" x2="120.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="130.0" y1="80.0" x2="130.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="140.0" y1="80.0" x2="140.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="500.0" y1="80.0" x2="500.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="510.0" y1="80.0" x2="510.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="520.0" y1="80.0" x2="520.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="530.0" y1="80.0" x2="530.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="540.0" y1="80.0" x2="540.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="550.0" y1="80.0" x2="550.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="560.0" y1="80.0" x2="560.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="570.0" y1="80.0" x2="570.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="580.0" y1="80.0" x2="580.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="590.0" y1="80.0" x2="590.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="600.0" y1="80.0" x2="600.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="610.0" y1="80.0" x2="610.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="620.0" y1="80.0" x2="620.0" y2="72.0" stroke-width="1" opacity="0.7"/>
+  <line x1="484.4" y1="96.0" x2="476.4" y2="94.0" stroke-width="1" opacity="0.7"/>
+  <line x1="479.0" y1="105.0" x2="471.0" y2="103.0" stroke-width="1" opacity="0.7"/>
+  <line x1="473.6" y1="114.0" x2="465.6" y2="112.0" stroke-width="1" opacity="0.7"/>
+  <line x1="468.2" y1="123.0" x2="460.2" y2="121.0" stroke-width="1" opacity="0.7"/>
+  <line x1="462.8" y1="132.0" x2="454.8" y2="130.0" stroke-width="1" opacity="0.7"/>
+  <line x1="457.4" y1="141.0" x2="449.4" y2="139.0" stroke-width="1" opacity="0.7"/>
+  <line x1="452.0" y1="150.0" x2="444.0" y2="148.0" stroke-width="1" opacity="0.7"/>
+  <line x1="446.6" y1="159.0" x2="438.6" y2="157.0" stroke-width="1" opacity="0.7"/>
+  <path d="M20,30 L150,34 C250,42 350,70 444,112" stroke-width="1" marker-end="url(#arrow)"/>
+  <path d="M20,44 L150,48 C250,56 350,98 444,126" stroke-width="1" marker-end="url(#arrow)"/>
+  <path d="M20,58 L150,62 C250,70 350,126 444,140" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="20.0" y="22.0" fill="currentColor" stroke="none" font-size="12">太陽風（浅い入射）</text>
+  <path d="M268,168 L372,168" stroke="#2b4b8c" stroke-width="4" opacity="0.5"/>
+  <text x="320.0" y="194.0" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">床の中央：陽子がほぼ届かない</text>
+  <text x="520.0" y="120.0" fill="currentColor" stroke="none" font-size="12">壁面に多く届く</text>
+</svg>

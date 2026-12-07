@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 206" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="30" y="178" width="580" height="16" fill="currentColor" fill-opacity="0.14" stroke="none"/>
+  <line x1="30" y1="178" x2="610" y2="178" stroke-width="1.5"/>
+  <g stroke-width="0.8" opacity="0.4">
+    <path d="M260,178 A60,48.0 0 0 1 380,178"/>
+    <path d="M220,178 A100,80.0 0 0 1 420,178"/>
+    <path d="M180,178 A140,112.0 0 0 1 460,178"/>
+    <path d="M140,178 A180,144.0 0 0 1 500,178"/>
+  </g>
+  <path d="M150.0,30.0 L146.0,32.0 L150.0,34.0 L154.0,36.0 L150.0,38.0 L146.0,40.0 L150.0,42.0 L154.0,44.0 L150.0,46.0 L146.0,48.0 L150.0,50.0 L154.0,52.0 L150.0,54.0 L146.0,56.0 L150.0,58.0 L154.0,60.0 L150.0,62.0 L146.0,64.0 L150.0,66.0 L154.0,68.0 L150.0,70.0 L146.0,72.0 L150.0,74.0 L154.0,76.0" stroke-width="1.1"/>
+  <circle cx="150" cy="80" r="3" fill="currentColor" stroke="none"/>
+  <path d="M230.0,30.0 L226.0,32.0 L230.0,34.0 L234.0,36.0 L230.0,38.0 L226.0,40.0 L230.0,42.0 L234.0,44.0 L230.0,46.0 L226.0,48.0 L230.0,50.0 L234.0,52.0 L230.0,54.0 L226.0,56.0 L230.0,58.0 L234.0,60.0 L230.0,62.0 L226.0,64.0 L230.0,66.0 L234.0,68.0 L230.0,70.0 L226.0,72.0 L230.0,74.0 L234.0,76.0" stroke-width="1.1"/>
+  <circle cx="230" cy="80" r="3" fill="currentColor" stroke="none"/>
+  <path d="M410.0,30.0 L406.0,32.0 L410.0,34.0 L414.0,36.0 L410.0,38.0 L406.0,40.0 L410.0,42.0 L414.0,44.0 L410.0,46.0 L406.0,48.0 L410.0,50.0 L414.0,52.0 L410.0,54.0 L406.0,56.0 L410.0,58.0 L414.0,60.0 L410.0,62.0 L406.0,64.0 L410.0,66.0 L414.0,68.0 L410.0,70.0 L406.0,72.0 L410.0,74.0 L414.0,76.0" stroke-width="1.1"/>
+  <circle cx="410" cy="80" r="3" fill="currentColor" stroke="none"/>
+  <path d="M490.0,30.0 L486.0,32.0 L490.0,34.0 L494.0,36.0 L490.0,38.0 L486.0,40.0 L490.0,42.0 L494.0,44.0 L490.0,46.0 L486.0,48.0 L490.0,50.0 L494.0,52.0 L490.0,54.0 L486.0,56.0 L490.0,58.0 L494.0,60.0 L490.0,62.0 L486.0,64.0 L490.0,66.0 L494.0,68.0 L490.0,70.0 L486.0,72.0 L490.0,74.0 L494.0,76.0" stroke-width="1.1"/>
+  <circle cx="490" cy="80" r="3" fill="currentColor" stroke="none"/>
+  <text x="150" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電子：磁場に捕まる</text>
+  <path d="M190,30 L190,140" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#tip)"/>
+  <circle cx="190" cy="146" r="4" fill="none" stroke-width="1.2"/>
+  <path d="M290,30 L290,140" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#tip)"/>
+  <circle cx="290" cy="146" r="4" fill="none" stroke-width="1.2"/>
+  <path d="M350,30 L350,140" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#tip)"/>
+  <circle cx="350" cy="146" r="4" fill="none" stroke-width="1.2"/>
+  <path d="M450,30 L450,140" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#tip)"/>
+  <circle cx="450" cy="146" r="4" fill="none" stroke-width="1.2"/>
+  <text x="470" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">イオン：深く入り込む</text>
+  <text x="36" y="90" fill="currentColor" stroke="none" font-size="16">−</text>
+  <text x="36" y="150" fill="currentColor" stroke="none" font-size="16">+</text>
+  <line x1="560" y1="146" x2="560" y2="88" stroke="#2b4b8c" stroke-width="2" marker-end="url(#tip-accent)"/>
+  <text x="572" y="110" fill="#2b4b8c" stroke="none" font-size="12">外向きの</text>
+  <text x="572" y="126" fill="#2b4b8c" stroke="none" font-size="12">電場 E</text>
+</svg>

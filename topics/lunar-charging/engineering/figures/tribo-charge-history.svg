@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 206" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="80" y="30" width="180" height="140" fill="currentColor" fill-opacity="0.06" stroke="none"/>
+  <line x1="70" y1="170" x2="616" y2="170" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="70" y1="170" x2="70" y2="24" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="60" y="34" text-anchor="end" fill="currentColor" stroke="none">電荷</text>
+  <text x="616" y="192" text-anchor="end" fill="currentColor" stroke="none">時間</text>
+  <line x1="260" y1="30" x2="260" y2="170" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+  <text x="170" y="192" text-anchor="middle" fill="currentColor" stroke="none">噴射中</text>
+  <text x="260" y="192" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">停止</text>
+  <line x1="70" y1="140" x2="600" y2="140" stroke-width="1" stroke-dasharray="6 4" opacity="0.7"/>
+  <text x="600" y="132" text-anchor="end" fill="currentColor" stroke="none" font-size="11">平衡電荷</text>
+  <path d="M80,140 C120,60 200,50 260,52" stroke-width="2"/>
+  <path d="M260,52 C320,54 360,130 600,138" stroke="#2b4b8c" stroke-width="2.2"/>
+  <text x="392" y="70" fill="#2b4b8c" stroke="none">摩擦電荷が残る間</text>
+  <text x="392" y="88" fill="#2b4b8c" stroke="none" font-size="11">輸送が平衡電荷の予測と異なる</text>
+  <text x="96" y="48" fill="currentColor" stroke="none" font-size="11">衝突で帯電</text>
+</svg>

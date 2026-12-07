@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/></marker>
+  </defs>
+  <line x1="60" y1="30" x2="60" y2="180" stroke-width="4"/>
+  <text x="54" y="194" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">放出面</text>
+  <path d="M62,60 C100,62 140,150 200,152 C260,154 360,90 600,80" stroke-width="2"/>
+  <text x="604" y="98" text-anchor="end" fill="currentColor" stroke="none" font-size="11">プラズマ</text>
+  <text x="200" y="174" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電位の谷</text>
+  <path d="M70,118 L170,118 C190,118 190,132 170,132 L74,132" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="210" y="118" fill="currentColor" stroke="none" font-size="11">低エネルギー：戻る</text>
+  <line x1="70" y1="40" x2="590" y2="40" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#arrowa)"/>
+  <text x="250" y="32" fill="#2b4b8c" stroke="none" font-weight="600">谷を越える電子だけが脱出する</text>
+</svg>

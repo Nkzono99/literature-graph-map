@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <path d="M40,30 L40,160 L620,160" stroke-width="1"/>
+  <text x="34" y="40" text-anchor="end" fill="currentColor" stroke="none" font-size="11">E</text>
+  <text x="620" y="178" text-anchor="end" fill="currentColor" stroke="none" font-size="11">x</text>
+  <line x1="40" y1="120" x2="440" y2="120" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.5"/>
+  <line x1="40" y1="80" x2="440" y2="80" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.5"/>
+  <path d="M40,160 L140,160 C150,130 160,121 180,120 L400,120" stroke-width="2"/>
+  <path d="M400,120 C420,119 432,100 440,80 C446,100 460,140 520,156 L620,159" stroke="#2b4b8c" stroke-width="2"/>
+  <text x="270" y="112" text-anchor="middle" fill="currentColor" stroke="none">内部の自己相似電場</text>
+  <text x="454" y="78" fill="#2b4b8c" stroke="none" font-weight="600">先端で約2倍</text>
+  <text x="420" y="184" text-anchor="middle" fill="currentColor" stroke="none" font-size="15">+ + +</text>
+  <text x="480" y="184" text-anchor="middle" fill="currentColor" stroke="none" font-size="15">− − −</text>
+  <text x="400" y="202" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">正の空間電荷</text>
+  <text x="500" y="202" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電子雲</text>
+  <line x1="440" y1="164" x2="440" y2="200" stroke-width="0.8" opacity="0.5"/>
+</svg>

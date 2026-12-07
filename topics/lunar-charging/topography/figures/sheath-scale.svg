@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 196" font-size="13" fill="none" stroke="currentColor">
+  <text x="165" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">シースが薄い（S/R 小）</text>
+  <g stroke-width="1" opacity="0.8">
+    <path d="M40,130 L120,130 C135,130 140,168 165,168 C190,168 195,130 210,130 L290,130"/>
+    <path d="M40,114 L115,114 C135,114 145,146 165,146 C185,146 195,114 215,114 L290,114"/>
+    <path d="M40,98 L110,98 C135,98 150,118 165,118 C180,118 195,98 220,98 L290,98"/>
+  </g>
+  <path d="M40,140 L125,140 A40,40 0 0 0 205,140 L290,140" stroke-width="1.8"/>
+  <line x1="165" y1="140" x2="193" y2="168" stroke-width="0.8"/>
+  <text x="186" y="152" fill="currentColor" stroke="none" font-size="11">R</text>
+  <text x="165" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">等電位線が穴に沿ってくぼむ</text>
+
+  <text x="475" y="22" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">シースが厚い（S/R 大）</text>
+  <g stroke="#2b4b8c" stroke-width="1" opacity="0.85">
+    <path d="M350,128 L440,128 C458,128 464,136 475,136 C486,136 492,128 510,128 L600,128"/>
+    <path d="M350,100 L600,100"/><path d="M350,72 L600,72"/><path d="M350,44 L600,44"/>
+  </g>
+  <path d="M350,140 L435,140 A40,40 0 0 0 515,140 L600,140" stroke-width="1.8"/>
+  <text x="475" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">穴の中の電位が平坦になる</text>
+</svg>

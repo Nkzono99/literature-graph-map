@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <path d="M20,60 L620,60 L620,206 L20,206 Z M220,60 L220,170 L600,170 L600,112 L320,112 L320,60 Z" fill-rule="evenodd" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+  <g stroke-width="0.6" opacity="0.45">
+    <line x1="20" y1="74" x2="220" y2="74"/><line x1="20" y1="86" x2="220" y2="86"/><line x1="20" y1="102" x2="220" y2="102"/>
+    <line x1="20" y1="118" x2="220" y2="118"/><line x1="20" y1="134" x2="220" y2="134"/><line x1="20" y1="152" x2="220" y2="152"/>
+    <line x1="320" y1="74" x2="620" y2="74"/><line x1="320" y1="86" x2="620" y2="86"/><line x1="320" y1="102" x2="620" y2="102"/>
+  </g>
+  <path d="M20,60 L220,60 L220,170 L470,170" stroke-width="1.5"/>
+  <path d="M620,60 L320,60 L320,112 L470,112" stroke-width="1.5"/>
+  <path d="M470,112 L600,112 L600,170 L470,170" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+  <line x1="320" y1="170" x2="470" y2="170" stroke="#2b4b8c" stroke-width="3"/>
+
+  <line x1="96" y1="16" x2="420" y2="166" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <rect x="80" y="8" width="16" height="10" fill="currentColor" fill-opacity="0.3"/>
+  <text x="130" y="20" fill="currentColor" stroke="none" font-size="12">斜めの視線</text>
+  <text x="270" y="48" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">開口</text>
+  <text x="395" y="190" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">天井の下へ続く床</text>
+  <text x="535" y="146" text-anchor="middle" fill="currentColor" stroke="none" font-size="12" opacity="0.7">奥は未確定</text>
+  <text x="30" y="198" fill="currentColor" stroke="none" font-size="12">壁に見える薄い溶岩流の層</text>
+</svg>

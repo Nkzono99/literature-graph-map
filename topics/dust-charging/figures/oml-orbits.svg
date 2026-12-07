@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <circle cx="420" cy="112" r="92" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.6"/>
+  <text x="512" y="30" fill="currentColor" stroke="none" font-size="11" opacity="0.8">シース</text>
+  <circle cx="420" cy="112" r="30" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="420" y="117" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">−</text>
+  <text x="40" y="216" fill="currentColor" stroke="none" font-size="11">イオン（左から入射）</text>
+
+  <path d="M40,108 C200,108 330,110 390,111" stroke-width="1.2" marker-end="url(#tip)"/>
+  <path d="M40,150 C240,150 380,148 417,141" stroke-width="1.2" marker-end="url(#tip)"/>
+  <path d="M40,70 C240,70 380,70 420,82" stroke="#2b4b8c" stroke-width="2"/>
+  <path d="M420,82 C450,90 470,104 478,120" stroke="#2b4b8c" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M40,30 C250,30 380,38 470,62 C520,76 560,92 606,102" stroke-width="1.2" marker-end="url(#tip)"/>
+  <path d="M40,192 C250,192 380,186 470,162 C520,148 560,132 606,122" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="120" y="62" fill="#2b4b8c" stroke="none">表面をかすめる軌道＝捕集の境目</text>
+  <text x="120" y="100" fill="currentColor" stroke="none" font-size="11">内側は表面に届く</text>
+  <text x="120" y="24" fill="currentColor" stroke="none" font-size="11">外側はそれて通り過ぎる</text>
+</svg>

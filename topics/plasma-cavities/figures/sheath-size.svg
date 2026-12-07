@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 222" font-size="13" fill="none" stroke="currentColor">
+  <text x="165" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">シースが薄い</text>
+  <path d="M20,140 L110,140 A55,55 0 0 0 220,140 L310,140 L310,205 L20,205 Z" fill="currentColor" fill-opacity="0.18" stroke="none"/>
+  <path d="M20,140 L110,140 A55,55 0 0 0 220,140 L310,140" stroke-width="1.5"/>
+  <g stroke-width="1" opacity="0.8">
+    <path d="M20,124 L96,124 C110,124 115,170 165,174 C215,170 220,124 234,124 L310,124"/>
+    <path d="M20,108 L90,108 C110,108 120,150 165,152 C210,150 220,108 240,108 L310,108"/>
+    <path d="M20,92 L84,92 C110,92 130,124 165,126 C200,124 220,92 246,92 L310,92"/>
+  </g>
+  <text x="165" y="70" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">等電位線が穴に沿ってくぼむ</text>
+  <text x="475" y="20" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">シースが厚い</text>
+  <path d="M330,140 L420,140 A55,55 0 0 0 530,140 L620,140 L620,205 L330,205 Z" fill="currentColor" fill-opacity="0.18" stroke="none"/>
+  <path d="M330,140 L420,140 A55,55 0 0 0 530,140 L620,140" stroke-width="1.5"/>
+  <g stroke="#2b4b8c" stroke-width="1">
+    <path d="M330,124 L410,124 C440,126 455,132 475,132 C495,132 510,126 540,124 L620,124"/>
+    <path d="M330,100 L620,100"/>
+    <path d="M330,76 L620,76"/>
+    <path d="M330,52 L620,52"/>
+  </g>
+  <text x="475" y="164" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">穴内は平坦</text>
+  <text x="320" y="218" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">同じ半径の穴で、シース厚だけを変える（概念図）</text>
+</svg>

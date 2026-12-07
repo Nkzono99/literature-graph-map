@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M30,170 L60,164 L80,170 L104,160 L126,170 L150,162 L176,170 L200,163 L224,170 L250,164 L290,170 L290,186 L30,186 Z" fill="currentColor" fill-opacity="0.15" stroke-width="1.2"/>
+  <path d="M350,170 L380,164 L400,170 L424,160 L446,170 L470,162 L496,170 L520,163 L544,170 L570,164 L610,170 L610,186 L350,186 Z" fill="currentColor" fill-opacity="0.15" stroke-width="1.2"/>
+  <text x="160" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">磁場が表面にほぼ垂直</text>
+  <line x1="150" y1="30" x2="166" y2="162" stroke-width="0.8" stroke-dasharray="5 4"/>
+  <line x1="120" y1="30" x2="136" y2="162" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+  <path d="M160,158 C150,140 170,130 158,112 C148,96 168,86 156,64 C150,52 156,44 152,38" stroke-width="1.4" marker-end="url(#tip)"/>
+  <text x="180" y="70" fill="currentColor" stroke="none" font-size="12">散乱電子は宇宙へ戻る</text>
+  <text x="160" y="208" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">戻る割合が大きい</text>
+
+  <text x="480" y="22" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">磁場が表面に斜め</text>
+  <line x1="360" y1="56" x2="560" y2="160" stroke-width="0.8" stroke-dasharray="5 4"/>
+  <line x1="390" y1="40" x2="600" y2="150" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.5"/>
+  <path d="M500,158 C488,138 476,150 470,132 C462,112 446,124 440,108 C436,96 430,118 446,146 L452,160" stroke="#2b4b8c" stroke-width="1.4" marker-end="url(#tip-accent)"/>
+  <text x="480" y="208" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">再び表面に当たり、戻る割合が下がる</text>
+</svg>

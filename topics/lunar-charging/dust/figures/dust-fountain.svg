@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <path d="M0,200 Q320,170 640,200" fill="currentColor" fill-opacity="0.12" stroke-width="1.5"/>
+  <rect x="0" y="150" width="640" height="40" fill="currentColor" fill-opacity="0.04" stroke="none"/>
+  <text x="630" y="166" text-anchor="end" fill="currentColor" stroke="none" font-size="11">シース</text>
+  <path d="M320,186 C330,20 400,20 470,190" stroke="#2b4b8c" stroke-width="2"/>
+  <path d="M320,186 C280,40 220,40 180,190" stroke="#2b4b8c" stroke-width="2"/>
+  <circle cx="380" cy="64" r="2" fill="#2b4b8c" stroke="none"/>
+  <text x="412" y="56" fill="#2b4b8c" stroke="none">小さい粒子：高く上がる</text>
+  <path d="M320,186 C326,140 350,140 362,190" stroke-width="1.6"/>
+  <path d="M320,186 C312,146 292,146 282,190" stroke-width="1.6"/>
+  <circle cx="340" cy="152" r="4.5" fill="currentColor" fill-opacity="0.6" stroke="none"/>
+  <text x="322" y="214" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">大きい粒子：シース内で折り返す</text>
+  <text x="40" y="190" fill="currentColor" stroke="none">月面</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-size="13" fill="none" stroke="currentColor">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker><marker id="arrowa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/></marker></defs>
+  <text x="20" y="20" fill="currentColor" stroke="none" font-size="11">イオンの流れ</text>
+  <g stroke-width="1" opacity="0.7">
+    <path d="M20,40 L150,40 C220,40 250,90 300,98 C350,106 380,150 460,158 L620,158"/>
+    <path d="M20,64 L160,64 C210,64 250,92 300,97 C350,102 380,132 450,136 L620,136"/>
+    <path d="M20,160 L150,160 C220,160 250,110 300,102 C350,94 380,50 460,42 L620,42"/>
+    <path d="M20,136 L160,136 C210,136 250,108 300,103 C350,98 380,68 450,64 L620,64"/>
+  </g>
+  <ellipse cx="300" cy="100" rx="44" ry="18" fill="#2b4b8c" fill-opacity="0.18" stroke="#2b4b8c" stroke-width="1.2"/>
+  <text x="300" y="22" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">イオンが集まる（正）</text>
+  <line x1="300" y1="30" x2="300" y2="80" stroke="#2b4b8c" stroke-width="0.8"/>
+  <circle cx="200" cy="100" r="13" fill="currentColor" fill-opacity="0.35" stroke-width="1.2"/>
+  <text x="200" y="105" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">−</text>
+  <circle cx="430" cy="100" r="9" fill="currentColor" fill-opacity="0.2" stroke-width="1.2"/>
+  <line x1="418" y1="100" x2="366" y2="100" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="200" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">上流の粒子（負）</text>
+  <text x="440" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">下流の粒子：引き寄せられ、電荷が変わる</text>
+</svg>

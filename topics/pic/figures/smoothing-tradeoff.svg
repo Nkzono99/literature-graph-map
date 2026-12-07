@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="270" y="26" width="110" height="164" fill="#2b4b8c" fill-opacity="0.08" stroke="none"/>
+  <text x="325" y="20" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">選ぶ幅</text>
+  <line x1="70" y1="190" x2="600" y2="190" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="70" y1="190" x2="70" y2="24" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="600" y="214" text-anchor="end" fill="currentColor" stroke="none">平滑化の幅（カーネル・フィルタ）</text>
+  <text x="60" y="34" text-anchor="end" fill="currentColor" stroke="none">誤差</text>
+  <path d="M80,40 C180,140 320,170 590,178" stroke-width="2"/>
+  <text x="130" y="60" fill="currentColor" stroke="none">統計ノイズ</text>
+  <path d="M80,182 C300,178 460,140 590,40" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="540" y="46" text-anchor="end" fill="currentColor" stroke="none">物理応答のゆがみ</text>
+  <text x="540" y="64" text-anchor="end" fill="currentColor" stroke="none" font-size="11">成長率・波の分散など</text>
+</svg>

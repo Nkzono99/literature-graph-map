@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 216" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M30,176 Q50,170 70,176 T110,175 T150,176 T190,174 T230,176 T260,175" stroke-width="1.5"/>
+  <circle cx="54" cy="40" r="11" fill="currentColor" fill-opacity="0.15"/>
+  <g stroke-width="0.8"><line x1="54" y1="23" x2="54" y2="16"/><line x1="71" y1="40" x2="78" y2="40"/><line x1="37" y1="40" x2="30" y2="40"/><line x1="54" y1="57" x2="54" y2="64"/></g>
+  <text x="54" y="84" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">太陽</text>
+  <line x1="64" y1="56" x2="140" y2="174" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <g stroke-width="0.8"><line x1="140" y1="174" x2="160" y2="52"/><line x1="140" y1="174" x2="230" y2="90"/></g>
+  <rect x="152" y="40" width="16" height="10" fill="currentColor" fill-opacity="0.3"/>
+  <line x1="138" y1="45" x2="182" y2="45" stroke-width="2"/>
+  <rect x="226" y="78" width="16" height="10" fill="currentColor" fill-opacity="0.3"/>
+  <line x1="212" y1="83" x2="256" y2="83" stroke-width="2"/>
+  <text x="160" y="30" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">機器A</text>
+  <text x="234" y="68" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">機器B</text>
+  <path d="M128,155 Q136,150 143,152" stroke-width="0.8"/>
+  <text x="112" y="150" text-anchor="end" fill="currentColor" stroke="none" font-size="11">位相角</text>
+  <text x="145" y="202" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">同じ地点を異なる角度で測る</text>
+
+  <line x1="320" y1="184" x2="616" y2="184" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="320" y1="184" x2="320" y2="16" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="616" y="204" text-anchor="end" fill="currentColor" stroke="none">波長</text>
+  <text x="330" y="22" fill="currentColor" stroke="none">反射率</text>
+  <path d="M330,150 C380,120 420,100 440,100 C460,100 470,125 490,125 C510,125 520,95 560,85 C580,80 600,78 610,76" stroke-width="1.8"/>
+  <path d="M330,165 C380,142 420,124 440,124 C460,124 470,150 490,150 C510,150 520,122 560,114 C580,110 600,108 610,107" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="594" y1="83" x2="594" y2="104" stroke="#2b4b8c" stroke-width="1.5" marker-start="url(#tip-accent)" marker-end="url(#tip-accent)"/>
+  <text x="586" y="64" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">絶対値のずれ</text>
+  <line x1="340" y1="44" x2="366" y2="44" stroke-width="1.8"/>
+  <text x="372" y="48" fill="currentColor" stroke="none" font-size="12">機器A</text>
+  <line x1="340" y1="62" x2="366" y2="62" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <text x="372" y="66" fill="currentColor" stroke="none" font-size="12">機器B</text>
+  <text x="490" y="170" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">1 µm帯</text>
+</svg>

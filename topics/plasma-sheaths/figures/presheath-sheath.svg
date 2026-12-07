@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <rect x="380" y="30" width="200" height="140" fill="#2b4b8c" fill-opacity="0.08" stroke="none"/>
+  <line x1="580" y1="24" x2="580" y2="176" stroke-width="4"/>
+  <text x="580" y="194" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">壁</text>
+  <line x1="380" y1="24" x2="380" y2="176" stroke="#2b4b8c" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="380" y="194" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">シース端：u = Bohm速度</text>
+  <text x="200" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">プレシース（準中性）</text>
+  <text x="480" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">シース（非中性）</text>
+  <path d="M40,50 C200,52 330,62 380,72 C440,84 520,130 578,166" stroke-width="2"/>
+  <text x="60" y="44" fill="currentColor" stroke="none" font-size="11">電位</text>
+  <path d="M40,164 C200,160 320,140 380,120 C440,96 520,62 578,40" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="60" y="156" fill="currentColor" stroke="none" font-size="11">イオン速度</text>
+</svg>

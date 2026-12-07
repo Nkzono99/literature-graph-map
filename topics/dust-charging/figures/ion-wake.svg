@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M40,60 C140,60 190,80 240,96 C280,102 330,100 600,100" stroke-width="1" marker-end="url(#tip)" opacity="0.7"/>
+  <path d="M40,140 C140,140 190,120 240,104 C280,98 330,100 600,100" stroke-width="1" opacity="0.7"/>
+  <path d="M40,30 C200,30 300,50 600,60" stroke-width="1" marker-end="url(#tip)" opacity="0.7"/>
+  <path d="M40,170 C200,170 300,150 600,140" stroke-width="1" marker-end="url(#tip)" opacity="0.7"/>
+  <text x="40" y="20" fill="currentColor" stroke="none" font-size="11">イオンの流れ</text>
+  <path d="M200,100 C230,80 290,82 330,100 C290,118 230,120 200,100 Z" fill="#2b4b8c" fill-opacity="0.18" stroke="none"/>
+  <text x="272" y="140" text-anchor="middle" fill="#2b4b8c" stroke="none">ウェイク（正の空間電荷）</text>
+  <circle cx="180" cy="100" r="16" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="180" y="105" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">−</text>
+  <text x="180" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">上流の粒子</text>
+  <circle cx="420" cy="100" r="12" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="420" y="105" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">−</text>
+  <line x1="404" y1="100" x2="344" y2="100" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#tip)"/>
+  <text x="420" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">下流の粒子：引かれ、電荷も変わる</text>
+</svg>

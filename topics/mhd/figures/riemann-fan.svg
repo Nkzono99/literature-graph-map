@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="190" x2="610" y2="190" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="612" y="208" text-anchor="end" fill="currentColor" stroke="none" font-size="11">x</text>
+  <line x1="40" y1="190" x2="40" y2="44" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="48" y="52" fill="currentColor" stroke="none" font-size="11">t</text>
+  <line x1="320" y1="190" x2="320" y2="198" stroke-width="1"/>
+  <text x="320" y="211" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">格子面</text>
+  <line x1="320" y1="190" x2="80" y2="40" stroke-width="1.5"/>
+  <line x1="320" y1="190" x2="560" y2="40" stroke-width="1.5"/>
+  <line x1="320" y1="190" x2="170" y2="40" stroke="#2b4b8c" stroke-width="1.8"/>
+  <line x1="320" y1="190" x2="470" y2="40" stroke="#2b4b8c" stroke-width="1.8"/>
+  <line x1="320" y1="190" x2="340" y2="40" stroke="#2b4b8c" stroke-width="1.8" stroke-dasharray="6 3"/>
+  <g stroke-width="1" stroke-dasharray="3 3" opacity="0.5">
+    <line x1="320" y1="190" x2="240" y2="40"/>
+    <line x1="320" y1="190" x2="400" y2="40"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <text x="80" y="30" text-anchor="middle">速い波</text>
+    <text x="560" y="30" text-anchor="middle">速い波</text>
+    <text x="170" y="30" text-anchor="middle" fill="#2b4b8c">Alfvén波</text>
+    <text x="470" y="30" text-anchor="middle" fill="#2b4b8c">Alfvén波</text>
+    <text x="340" y="30" text-anchor="middle" fill="#2b4b8c">接触</text>
+    <text x="240" y="30" text-anchor="middle" opacity="0.6" font-size="11">遅い波</text>
+    <text x="404" y="30" text-anchor="middle" opacity="0.6" font-size="11">遅い波</text>
+    <text x="70" y="176">左の状態</text>
+    <text x="580" y="176" text-anchor="end">右の状態</text>
+  </g>
+</svg>

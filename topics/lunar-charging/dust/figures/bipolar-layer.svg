@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="120" y="26" width="200" height="16" fill="currentColor" fill-opacity="0.15" stroke-width="1.2"/>
+  <text x="330" y="39" fill="currentColor" stroke="none" font-size="12">検出器（強電場）</text>
+  <rect x="80" y="150" width="280" height="40" fill="currentColor" fill-opacity="0.07" stroke-width="1"/>
+  <g stroke-width="1" fill="currentColor" fill-opacity="0.2">
+    <circle cx="100" cy="160" r="7"/><circle cx="122" cy="166" r="8"/><circle cx="146" cy="160" r="7"/><circle cx="170" cy="168" r="8"/>
+    <circle cx="196" cy="160" r="7"/><circle cx="220" cy="166" r="8"/><circle cx="246" cy="160" r="7"/><circle cx="270" cy="168" r="8"/>
+    <circle cx="296" cy="160" r="7"/><circle cx="320" cy="166" r="8"/><circle cx="342" cy="160" r="7"/>
+    <circle cx="110" cy="180" r="7"/><circle cx="160" cy="182" r="7"/><circle cx="210" cy="182" r="7"/><circle cx="260" cy="182" r="7"/><circle cx="310" cy="182" r="7"/>
+  </g>
+  <text x="220" y="210" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">VUVを当てた粉体層：表面電位は正</text>
+  <g stroke-width="1" stroke-dasharray="3 3" >
+    <line x1="160" y1="140" x2="160" y2="108"/><line x1="160" y1="88" x2="160" y2="48" marker-end="url(#tip)"/><line x1="220" y1="140" x2="220" y2="90"/><line x1="220" y1="70" x2="220" y2="48" marker-end="url(#tip)"/><line x1="280" y1="140" x2="280" y2="118"/><line x1="280" y1="98" x2="280" y2="48" marker-end="url(#tip)"/>
+  </g>
+  <g stroke="#2b4b8c" stroke-width="1.4" fill="#2b4b8c" fill-opacity="0.15">
+    <circle cx="160" cy="98" r="8"/><circle cx="220" cy="80" r="8"/><circle cx="280" cy="108" r="8"/>
+  </g>
+  <g fill="#2b4b8c" stroke="none" text-anchor="middle" font-size="14">
+    <text x="160" y="103">+</text><text x="220" y="85">−</text><text x="280" y="113">+</text>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <text x="440" y="70" font-weight="600">取り出した粒子の電荷</text>
+  </g>
+  <line x1="420" y1="160" x2="620" y2="160" stroke-width="1.2"/>
+  <line x1="520" y1="84" x2="520" y2="164" stroke-width="0.8" opacity="0.6"/>
+  <g fill="#2b4b8c" fill-opacity="0.35" stroke="#2b4b8c" stroke-width="1">
+    <rect x="430" y="150" width="14" height="10"/><rect x="446" y="138" width="14" height="22"/><rect x="462" y="118" width="14" height="42"/><rect x="478" y="96" width="14" height="64"/>
+    <rect x="530" y="102" width="14" height="58"/><rect x="546" y="124" width="14" height="36"/><rect x="562" y="140" width="14" height="20"/><rect x="578" y="150" width="14" height="10"/>
+  </g>
+  <text x="470" y="180" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">負</text>
+  <text x="520" y="180" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">0</text>
+  <text x="570" y="180" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">正</text>
+  <text x="520" y="206" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">両符号が共存する</text>
+</svg>

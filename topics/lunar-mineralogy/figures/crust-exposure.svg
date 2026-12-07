@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <clipPath id="ground">
+      <path d="M20,60 L100,60 Q112,60 122,104 L140,118 L152,104 L160,92 L168,104 L180,118 L198,104 Q208,60 220,60 L330,60 Q352,60 372,92 L398,96 L402,96 Q406,116 410,116 Q414,116 418,96 L542,96 Q546,116 550,116 Q554,116 558,96 L572,96 Q592,60 614,60 L630,60 L630,210 L20,210 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ground)" stroke="none">
+    <path d="M20,74 L630,74 L630,130 L600,130 C575,130 565,100 535,100 L415,100 C385,100 375,130 350,130 L20,130 Z" fill="currentColor" fill-opacity="0.14"/>
+    <path d="M20,210 L20,196 L330,196 C370,196 380,110 420,108 L530,108 C570,110 580,196 630,196 L630,210 Z" fill="currentColor" fill-opacity="0.3"/>
+  </g>
+  <path d="M20,60 L100,60 Q112,60 122,104 L140,118 L152,104 L160,92 L168,104 L180,118 L198,104 Q208,60 220,60 L330,60 Q352,60 372,92 L398,96 L402,96 Q406,116 410,116 Q414,116 418,96 L542,96 Q546,116 550,116 Q554,116 558,96 L572,96 Q592,60 614,60 L630,60" stroke-width="1.5"/>
+  <path d="M152,104 L160,92 L168,104" stroke="#2b4b8c" stroke-width="2.5"/>
+  <g fill="#2b4b8c" stroke="none"><circle cx="410" cy="113" r="3"/><circle cx="550" cy="113" r="3"/></g>
+
+  <text x="160" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">高地のクレーター</text>
+  <text x="160" y="44" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">中央丘にPANが露出</text>
+  <line x1="160" y1="50" x2="160" y2="86" stroke="#2b4b8c" stroke-width="0.8"/>
+  <text x="480" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">衝突盆地（地殻が薄い）</text>
+  <text x="480" y="84" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">かんらん石の露出</text>
+  <g stroke="#2b4b8c" stroke-width="0.8"><line x1="430" y1="88" x2="413" y2="109"/><line x1="530" y1="88" x2="547" y2="109"/></g>
+
+  <text x="232" y="107" fill="currentColor" stroke="none" font-size="12">純斜長岩（PAN）</text>
+  <text x="60" y="168" fill="currentColor" stroke="none" font-size="12">下部地殻</text>
+  <text x="480" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">マントル</text>
+</svg>

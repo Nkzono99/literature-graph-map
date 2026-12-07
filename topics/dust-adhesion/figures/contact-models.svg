@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="165" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">JKR</text>
+  <circle cx="165" cy="106" r="62" fill="currentColor" fill-opacity="0.12" stroke-width="1.5"/>
+  <path d="M134.5,160 Q134,170 120,170 L210,170 Q196,170 195.5,160" fill="currentColor" fill-opacity="0.12" stroke-width="1.5"/>
+  <line x1="40" y1="170" x2="290" y2="170" stroke-width="1.5"/>
+  <rect x="40" y="170" width="250" height="12" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+  <line x1="122" y1="170" x2="208" y2="170" stroke="#2b4b8c" stroke-width="4"/>
+  <text x="165" y="200" text-anchor="middle" fill="currentColor" stroke="none">接触面の内側で付着</text>
+  <text x="165" y="216" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">縁が首状に引き伸ばされる</text>
+
+  <text x="475" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">DMT</text>
+  <circle cx="475" cy="106" r="62" fill="currentColor" fill-opacity="0.12" stroke-width="1.5"/>
+  <line x1="350" y1="170" x2="600" y2="170" stroke-width="1.5"/>
+  <rect x="350" y="170" width="250" height="12" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+  <line x1="463" y1="168.5" x2="487" y2="168.5" stroke-width="3"/>
+  <g stroke="#2b4b8c" stroke-width="1.2">
+    <line x1="430" y1="150" x2="430" y2="169"/><line x1="440" y1="156" x2="440" y2="169"/><line x1="450" y1="162" x2="450" y2="169"/>
+    <line x1="500" y1="162" x2="500" y2="169"/><line x1="510" y1="156" x2="510" y2="169"/><line x1="520" y1="150" x2="520" y2="169"/>
+  </g>
+  <text x="475" y="200" text-anchor="middle" fill="currentColor" stroke="none">接触の外側に引力</text>
+  <text x="475" y="216" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">接触自体はHertz型のまま</text>
+
+  <line x1="262" y1="100" x2="378" y2="100" stroke-width="1.2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="320" y="90" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">一つのパラメータで</text>
+  <text x="320" y="118" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">連続につなぐ</text>
+</svg>

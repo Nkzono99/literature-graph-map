@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="165" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">SF₆プラズマ</text>
+  <path d="M100,118 C96,86 130,66 170,70 C212,72 236,96 230,126 C226,156 196,170 160,168 C122,166 102,148 100,118 Z" fill="currentColor" fill-opacity="0.1" stroke-width="1.2"/>
+  <path d="M92,118 C88,80 128,58 170,62 C218,64 246,94 238,128 C232,162 198,178 160,176 C118,174 94,152 92,118 Z" stroke="#2b4b8c" stroke-width="6" stroke-opacity="0.45"/>
+  <text x="165" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">斜長岩などの粒子</text>
+  <line x1="234" y1="80" x2="270" y2="50" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="276" y="50" fill="currentColor" stroke="none">O₂</text>
+  <text x="165" y="206" text-anchor="middle" fill="#2b4b8c" stroke="none">フッ化物層が反応を抑える</text>
+
+  <text x="475" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">C₄F₈プラズマ</text>
+  <path d="M410,118 C406,86 440,66 480,70 C522,72 546,96 540,126 C536,156 506,170 470,168 C432,166 412,148 410,118 Z" fill="currentColor" fill-opacity="0.1" stroke-width="1.2"/>
+  <path d="M403,118 C399,82 436,61 480,64 C526,66 552,95 546,127 C541,160 508,175 470,174 C428,172 404,150 403,118 Z" stroke="#2b4b8c" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="475" y="124" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">Mgを含む粒子にもF</text>
+  <line x1="544" y1="84" x2="574" y2="56" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="560" y="46" fill="currentColor" stroke="none">CO・CO₂</text>
+  <text x="475" y="206" text-anchor="middle" fill="#2b4b8c" stroke="none">フルオロカーボン膜を介して反応</text>
+</svg>

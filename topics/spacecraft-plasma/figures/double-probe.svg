@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 246" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M340,44 L600,36 L600,84 L340,76 Z" fill="currentColor" fill-opacity="0.08" stroke="none"/>
+  <text x="596" y="100" text-anchor="end" fill="currentColor" stroke="none" font-size="11">ウェイク側</text>
+  <line x1="20" y1="60" x2="70" y2="60" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="20" y="48" fill="currentColor" stroke="none" font-size="11">流れ</text>
+  <line x1="120" y1="60" x2="520" y2="60" stroke-width="1"/>
+  <rect x="300" y="42" width="40" height="36" fill="currentColor" fill-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="120" cy="60" r="7" fill="currentColor" fill-opacity="0.3" stroke-width="1.2"/>
+  <circle cx="520" cy="60" r="7" fill="currentColor" fill-opacity="0.3" stroke-width="1.2"/>
+  <text x="120" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">プローブ1</text>
+  <text x="520" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">プローブ2</text>
+  <text x="320" y="100" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">機体とブーム</text>
+
+  <line x1="60" y1="210" x2="600" y2="210" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.6"/>
+  <text x="600" y="228" text-anchor="end" fill="currentColor" stroke="none" font-size="11">周囲の電位</text>
+  <path d="M60,206 C150,200 230,170 290,128 C305,118 335,118 350,128 C390,160 420,196 460,204 C500,210 540,200 600,205" stroke="#2b4b8c" stroke-width="2"/>
+  <text x="320" y="116" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">正の電位丘</text>
+  <line x1="120" y1="68" x2="120" y2="210" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6"/>
+  <line x1="520" y1="68" x2="520" y2="210" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6"/>
+  <circle cx="120" cy="200" r="3" fill="#2b4b8c" stroke="none"/>
+  <circle cx="520" cy="206" r="3" fill="#2b4b8c" stroke="none"/>
+  <text x="430" y="160" fill="currentColor" stroke="none" font-size="11">下流側は異なる形で下がる</text>
+  <text x="60" y="236" fill="currentColor" stroke="none" font-size="11">二点の差に流れ由来の成分</text>
+</svg>

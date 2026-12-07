@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <!-- incoming micrometeoroid -->
+  <circle cx="96" cy="40" r="5" fill="currentColor" stroke="none"/>
+  <line x1="104" y1="50" x2="176" y2="126" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="96" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">微小隕石</text>
+
+  <!-- regolith grains -->
+  <g stroke-width="1.2">
+    <path d="M30,150 Q40,136 62,140 Q80,144 84,160 Q80,178 58,180 Q34,178 30,150 Z"/>
+    <path d="M96,168 Q104,150 128,152 Q146,158 146,174 Q140,192 118,192 Q98,188 96,168 Z"/>
+    <path d="M250,160 Q262,142 284,146 Q302,152 300,170 Q292,188 270,188 Q250,182 250,160 Z"/>
+    <path d="M316,176 Q326,160 350,164 Q364,172 360,188 Q348,200 330,198 Q316,192 316,176 Z"/>
+  </g>
+  <!-- impact pit with melt residue -->
+  <path d="M150,140 Q170,132 186,134 Q218,132 236,142 Q240,162 226,178 Q200,192 172,184 Q152,174 150,140 Z" stroke-width="1.2"/>
+  <path d="M176,138 Q194,152 212,138 Q206,160 194,162 Q182,160 176,138 Z" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+  <text x="194" y="212" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">残渣（重い同位体）</text>
+  <line x1="194" y1="198" x2="194" y2="166" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- vapor plume -->
+  <g fill="currentColor" fill-opacity="0.35" stroke="none">
+    <circle cx="180" cy="112" r="2"/><circle cx="196" cy="104" r="2"/><circle cx="210" cy="114" r="2"/><circle cx="222" cy="98" r="2"/>
+    <circle cx="238" cy="108" r="2"/><circle cx="252" cy="92" r="2"/><circle cx="268" cy="104" r="2"/><circle cx="204" cy="88" r="2"/>
+    <circle cx="232" cy="80" r="2"/><circle cx="284" cy="88" r="2"/><circle cx="300" cy="100" r="2"/><circle cx="262" cy="74" r="2"/>
+    <circle cx="316" cy="84" r="2"/><circle cx="190" cy="96" r="2"/><circle cx="246" cy="120" r="2"/><circle cx="330" cy="96" r="2"/>
+  </g>
+  <text x="262" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">蒸気（軽い同位体）</text>
+  <g stroke-width="1" marker-end="url(#tip)" opacity="0.8">
+    <path d="M340,92 Q380,84 420,108"/>
+    <path d="M336,108 Q380,112 418,130"/>
+  </g>
+
+  <!-- receiving olivine grain -->
+  <path d="M420,130 Q436,104 486,100 Q548,98 576,120 Q600,146 584,176 Q560,200 500,200 Q440,198 424,174 Q412,154 420,130 Z" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="428" cy="122" r="2.6"/><circle cx="440" cy="111" r="2.6"/><circle cx="455" cy="104" r="2.6"/><circle cx="472" cy="101" r="2.6"/>
+    <circle cx="490" cy="99.5" r="2.6"/><circle cx="508" cy="99.5" r="2.6"/><circle cx="526" cy="101" r="2.6"/><circle cx="545" cy="105" r="2.6"/>
+    <circle cx="562" cy="111" r="2.6"/>
+  </g>
+  <text x="500" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">かんらん石</text>
+  <text x="500" y="80" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">再凝縮したナノ粒子</text>
+</svg>

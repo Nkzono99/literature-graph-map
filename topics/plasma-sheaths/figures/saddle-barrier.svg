@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker>
+  </defs>
+  <rect x="60" y="170" width="250" height="18" fill="currentColor" fill-opacity="0.2" stroke-width="1"/>
+  <rect x="330" y="170" width="250" height="18" fill="currentColor" fill-opacity="0.45" stroke-width="1"/>
+  <text x="185" y="206" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">本体（負）</text>
+  <text x="455" y="206" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">影の絶縁面（より負）</text>
+  <g stroke-width="0.9" opacity="0.75">
+    <path d="M60,150 C150,150 250,140 320,120 C390,100 470,96 580,96"/>
+    <path d="M60,120 C150,120 250,112 320,100 C390,86 470,74 580,70"/>
+    <path d="M60,90 C150,90 250,84 320,78 C390,70 470,56 580,48"/>
+  </g>
+  <text x="590" y="74" fill="currentColor" stroke="none" font-size="11">等電位線</text>
+  <circle cx="320" cy="78" r="5" fill="#2b4b8c" stroke="none"/>
+  <text x="320" y="38" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">電位の鞍点（障壁）</text>
+  <line x1="320" y1="44" x2="320" y2="70" stroke="#2b4b8c" stroke-width="0.8"/>
+  <path d="M150,168 C150,120 190,100 220,110 C240,118 230,150 214,166" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="74" y="104" fill="currentColor" stroke="none" font-size="11">放出電子が戻る</text>
+</svg>

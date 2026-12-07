@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="170" y="18" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">結晶質の粒子が多い</text>
+  <g fill="currentColor" fill-opacity="0.12" stroke-width="1.2">
+    <circle cx="110" cy="58" r="22"/><circle cx="154" cy="58" r="22"/><circle cx="198" cy="58" r="22"/><circle cx="242" cy="58" r="22"/>
+    <circle cx="110" cy="102" r="22"/><circle cx="154" cy="102" r="22"/><circle cx="198" cy="102" r="22"/><circle cx="242" cy="102" r="22"/>
+    <circle cx="110" cy="146" r="22"/><circle cx="154" cy="146" r="22"/><circle cx="198" cy="146" r="22"/><circle cx="242" cy="146" r="22"/>
+  </g>
+  <g stroke="#2b4b8c" stroke-width="3" opacity="0.85">
+    <line x1="154" y1="36" x2="154" y2="168"/><line x1="198" y1="36" x2="198" y2="168"/>
+  </g>
+  <g stroke="#2b4b8c" stroke-width="3" marker-end="url(#tip-accent)">
+    <line x1="154" y1="168" x2="154" y2="186"/><line x1="198" y1="168" x2="198" y2="186"/>
+  </g>
+  <text x="170" y="210" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">太い接触を熱が通る</text>
+
+  <text x="470" y="18" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">アグルチネートが多い</text>
+  <g fill="currentColor" fill-opacity="0.12" stroke-width="1.2">
+    <path d="M392,40 Q414,30 432,44 Q444,60 430,76 Q410,86 394,74 Q380,58 392,40 Z"/>
+    <path d="M454,36 Q482,32 494,50 Q500,70 480,80 Q458,84 450,66 Q444,48 454,36 Z"/>
+    <path d="M512,44 Q536,36 550,54 Q556,76 536,84 Q514,86 506,68 Q502,54 512,44 Z"/>
+    <path d="M400,96 Q424,86 438,102 Q446,122 428,134 Q404,140 394,122 Q388,106 400,96 Z"/>
+    <path d="M462,98 Q490,90 502,110 Q506,132 484,140 Q462,142 456,124 Q452,106 462,98 Z"/>
+    <path d="M520,104 Q544,96 556,114 Q560,134 540,142 Q518,144 512,126 Q508,112 520,104 Z"/>
+    <path d="M396,154 Q420,146 434,162 Q440,182 420,190 Q398,192 390,176 Q386,162 396,154 Z"/>
+    <path d="M458,156 Q486,150 496,168 Q500,186 478,192 Q458,194 452,178 Q448,164 458,156 Z"/>
+    <path d="M516,158 Q540,152 552,170 Q556,188 534,194 Q514,194 508,180 Q504,166 516,158 Z"/>
+  </g>
+  <g stroke-width="0.8" opacity="0.7">
+    <circle cx="414" cy="58" r="5"/><circle cx="472" cy="60" r="4"/><circle cx="484" cy="52" r="3"/><circle cx="530" cy="66" r="5"/>
+    <circle cx="418" cy="114" r="4"/><circle cx="480" cy="118" r="6"/><circle cx="536" cy="122" r="4"/><circle cx="412" cy="172" r="5"/>
+    <circle cx="476" cy="174" r="4"/><circle cx="532" cy="176" r="5"/><path d="M462,64 L474,70"/><path d="M522,120 L546,128"/>
+  </g>
+  <path d="M470,30 Q472,46 466,58 Q452,84 458,94 Q470,104 470,112 Q464,130 474,146 Q478,150 470,160 Q462,176 468,188" stroke="#2b4b8c" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="468" y1="190" x2="468" y2="200" stroke="#2b4b8c" stroke-width="1.2" marker-end="url(#tip-accent)"/>
+  <text x="560" y="210" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">細い接触と粒内の界面</text>
+  <text x="320" y="110" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">熱の流れ</text>
+  <text x="320" y="40" text-anchor="middle" fill="currentColor" stroke="none" font-size="11" opacity="0.7">高温側</text>
+  <text x="320" y="186" text-anchor="middle" fill="currentColor" stroke="none" font-size="11" opacity="0.7">低温側</text>
+</svg>

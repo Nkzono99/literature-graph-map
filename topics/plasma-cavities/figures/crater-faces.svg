@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker><marker id="arrowa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/></marker></defs>
+  <path d="M20,70 L150,70 C200,70 230,180 320,180 C410,180 440,70 490,70 L620,70 L620,210 L20,210 Z" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+  <path d="M20,70 L150,70 C200,70 230,180 320,180" stroke-width="1.5"/>
+  <path d="M320,180 C410,180 440,70 490,70 L620,70" stroke="#2b4b8c" stroke-width="3"/>
+  <g stroke-width="1.2">
+    <line x1="30" y1="30" x2="120" y2="30" marker-end="url(#arrow)"/>
+  </g>
+  <text x="30" y="20" fill="currentColor" stroke="none" font-size="11">太陽風（ほぼ水平）</text>
+  <g stroke-width="1.2">
+    <path d="M140,46 C250,46 340,70 400,120" marker-end="url(#arrow)"/>
+    <path d="M150,56 C240,58 320,90 360,150" marker-end="url(#arrow)"/>
+  </g>
+  <text x="300" y="44" fill="currentColor" stroke="none" font-size="11">両極性電場でイオンが底へ曲がる</text>
+  <path d="M150,70 C200,70 230,180 320,180 C290,140 230,90 150,70 Z" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+  <text x="190" y="196" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電子雲の中の面：イオンが来ない</text>
+  <text x="470" y="160" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">イオンを受ける斜面</text>
+</svg>

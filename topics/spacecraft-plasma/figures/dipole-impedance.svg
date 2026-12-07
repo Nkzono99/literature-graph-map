@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="140" x2="164" y2="140" stroke-width="3"/>
+  <line x1="176" y1="140" x2="280" y2="140" stroke-width="3"/>
+  <circle cx="170" cy="140" r="2.5" fill="currentColor" stroke="none"/>
+  <text x="170" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">給電点</text>
+  <polyline points="60,120.0 65,116.4 70,112.9 75,109.4 80,105.9 85,102.5 90,99.2 95,96.0 100,93.0 105,90.0 110,87.3 115,84.6 120,82.2 125,80.0 130,77.9 135,76.1 140,74.5 145,73.2 150,72.0 155,71.1 160,70.5 165,70.1 170,70.0 175,70.1 180,70.5 185,71.1 190,72.0 195,73.2 200,74.5 205,76.1 210,77.9 215,80.0 220,82.2 225,84.6 230,87.3 235,90.0 240,93.0 245,96.0 250,99.2 255,102.5 260,105.9 265,109.4 270,112.9 275,116.4 280,120.0" stroke="#2b4b8c" stroke-width="1.8"/>
+  <text x="170" y="60" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">半波長</text>
+  <line x1="60" y1="184" x2="280" y2="184" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="170" y="204" text-anchor="middle" fill="currentColor" stroke="none">センサ全長 L</text>
+
+  <line x1="360" y1="196" x2="610" y2="196" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="360" y1="196" x2="360" y2="20" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="610" y="216" text-anchor="end" fill="currentColor" stroke="none">波数 k</text>
+  <text x="352" y="30" text-anchor="end" fill="currentColor" stroke="none">ω</text>
+  <path d="M362,150 C420,148 480,140 600,128" stroke-width="1.4"/>
+  <path d="M362,96 C420,98 480,104 600,108" stroke-width="1.4"/>
+  <path d="M362,60 C420,62 480,68 600,72" stroke-width="1.4"/>
+  <text x="604" y="132" fill="currentColor" stroke="none" font-size="11" text-anchor="end" dy="16">波動の分枝</text>
+  <line x1="470" y1="30" x2="470" y2="196" stroke="#2b4b8c" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="470" y="214" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">k = π/L</text>
+  <g fill="#2b4b8c" stroke="none"><circle cx="470" cy="144" r="4"/><circle cx="470" cy="100" r="4"/><circle cx="470" cy="66" r="4"/></g>
+  <text x="478" y="26" fill="#2b4b8c" stroke="none" font-size="11">交点で抵抗がピーク</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width="1.2" marker-end="url(#arrow)">
+    <line x1="14" y1="70" x2="70" y2="70"/><line x1="14" y1="110" x2="70" y2="110"/><line x1="14" y1="150" x2="70" y2="150"/>
+  </g>
+  <text x="14" y="52" fill="currentColor" stroke="none">太陽光・太陽風</text>
+  <path d="M220,30 L620,40 L620,180 L220,190 A80,80 0 0 0 220,30 Z" fill="currentColor" fill-opacity="0.06" stroke="none"/>
+  <text x="610" y="58" text-anchor="end" fill="currentColor" stroke="none" font-size="12">影</text>
+  <circle cx="220" cy="110" r="94" fill="#2b4b8c" fill-opacity="0.12" stroke="none"/>
+  <path d="M220,16 C320,24 470,70 600,104 L600,116 C470,150 320,196 220,204 A94,94 0 0 0 220,16 Z" fill="#2b4b8c" fill-opacity="0.12" stroke="none"/>
+  <circle cx="220" cy="110" r="80" fill="currentColor" fill-opacity="0.2" stroke-width="1.5"/>
+  <text x="220" y="115" text-anchor="middle" fill="currentColor" stroke="none">月</text>
+  <text x="104" y="196" fill="#2b4b8c" stroke="none" font-size="12">昼側：薄い層</text>
+  <text x="440" y="134" fill="#2b4b8c" stroke="none" font-size="12">夜側：尾が延びる</text>
+  <text x="440" y="152" fill="currentColor" stroke="none" font-size="11">影では光脱離がない</text>
+</svg>

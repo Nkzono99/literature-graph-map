@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="20" y1="20" x2="90" y2="20" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="98" y="24" fill="currentColor" stroke="none" font-size="11">太陽風</text>
+
+  <rect x="200" y="46" width="36" height="36" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="218" y="102" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">対象機</text>
+  <rect x="380" y="46" width="36" height="36" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="398" y="102" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">測定機（正電位）</text>
+  <g stroke="#2b4b8c" stroke-width="1.3" marker-end="url(#tip-accent)">
+    <path d="M240,54 C290,30 330,34 374,54"/><path d="M240,64 C300,60 330,60 374,64"/><path d="M240,74 C290,92 330,90 374,76"/>
+  </g>
+  <text x="470" y="60" fill="#2b4b8c" stroke="none">放出電子が届く</text>
+
+  <line x1="20" y1="120" x2="620" y2="120" stroke-width="0.6" opacity="0.4"/>
+
+  <path d="M236,156 L560,150 L560,196 L236,190 Z" fill="currentColor" fill-opacity="0.09" stroke="none"/>
+  <rect x="200" y="155" width="36" height="36" fill="currentColor" fill-opacity="0.15" stroke-width="1.5"/>
+  <text x="218" y="212" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">測定機（正電位）</text>
+  <text x="460" y="144" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">測定機のウェイク</text>
+  <rect x="380" y="155" width="36" height="36" fill="currentColor" fill-opacity="0.35" stroke-width="1.5"/>
+  <text x="398" y="212" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">対象機（負に帯電）</text>
+  <g stroke-width="1.2" stroke-dasharray="3 2" marker-end="url(#tip)">
+    <path d="M376,165 C350,160 346,176 374,178"/>
+  </g>
+  <text x="470" y="230" fill="currentColor" stroke="none">電子が届かない</text>
+</svg>

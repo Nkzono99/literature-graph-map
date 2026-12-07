@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="30" y="170" width="270" height="16" fill="currentColor" fill-opacity="0.14" stroke="none"/>
+  <line x1="30" y1="170" x2="300" y2="170" stroke-width="1.5"/>
+  <rect x="340" y="170" width="270" height="16" fill="currentColor" fill-opacity="0.14" stroke="none"/>
+  <line x1="340" y1="170" x2="610" y2="170" stroke-width="1.5"/>
+  <text x="165" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">水平な双極子</text>
+  <text x="475" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">表面に垂直な双極子</text>
+  <rect x="130" y="176" width="70" height="8" rx="2" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+  <g stroke-width="1" opacity="0.6">
+    <path d="M125,170 A40,32.0 0 0 1 205,170"/>
+    <path d="M95,170 A70,56.0 0 0 1 235,170"/>
+    <path d="M65,170 A100,80.0 0 0 1 265,170"/>
+  </g>
+  <path d="M80,170 L150,170" stroke="#2b4b8c" stroke-width="5" opacity="0.5"/>
+  <path d="M180,170 L210,170" stroke="#2b4b8c" stroke-width="5" opacity="0.25"/>
+  <text x="165" y="200" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">抑制の強さは場所で異なる</text>
+  <rect x="471" y="174" width="8" height="18" rx="2" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+  <g stroke-width="1" opacity="0.6">
+    <path d="M471.4,170 C467.8,120 451,80 439,40"/>
+    <path d="M478.6,170 C482.2,120 499,80 511,40"/>
+    <path d="M466.0,170 C457.0,120 415,80 385,40"/>
+    <path d="M484.0,170 C493.0,120 535,80 565,40"/>
+    <path d="M458.8,170 C442.6,120 367,80 313,40"/>
+    <path d="M491.2,170 C507.4,120 583,80 637,40"/>
+  </g>
+  <path d="M475,40 L475,160" stroke-width="1.4" marker-end="url(#tip)"/>
+  <path d="M392,170 L440,170" stroke="#2b4b8c" stroke-width="5" opacity="0.5"/>
+  <path d="M510,170 L558,170" stroke="#2b4b8c" stroke-width="5" opacity="0.5"/>
+  <text x="489" y="64" fill="currentColor" stroke="none" font-size="11">カスプへ流入</text>
+  <text x="475" y="200" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">周囲に部分遮蔽の環</text>
+</svg>

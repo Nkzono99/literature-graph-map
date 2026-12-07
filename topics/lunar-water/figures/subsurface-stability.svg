@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 206" font-size="13" fill="none" stroke="currentColor">
+  <path d="M100,60 L140,60 C180,62 200,148 240,150 L400,150 C440,148 460,62 500,60 L540,60 L540,86 L500,86 C458,88 440,174 400,176 L240,176 C200,174 182,88 140,86 L100,86 Z" fill="#2b4b8c" fill-opacity="0.12" stroke="none"/>
+  <path d="M100,86 L140,86 C182,88 200,174 240,176 L400,176 C440,174 458,88 500,86 L540,86" stroke="#2b4b8c" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <path d="M20,60 L140,60 C180,62 200,148 240,150 L400,150 C440,148 460,62 500,60 L620,60" stroke-width="1.5"/>
+  <line x1="240.0" y1="150.0" x2="400.0" y2="150.0" stroke-width="4"/>
+  <text x="320.0" y="140.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">表面で保持（永久影の底）</text>
+  <text x="630.0" y="34.0" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="12">浅い地下で</text>
+  <text x="630.0" y="51.0" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="12">保持できる範囲</text>
+  <text x="320.0" y="196.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="11" opacity="0.7">深さ方向は誇張</text>
+</svg>

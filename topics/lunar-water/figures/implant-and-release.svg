@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 212" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="150.0" y="20.0" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">衝突ガラス</text>
+  <circle cx="150.0" cy="112.0" r="66.0" fill="currentColor" fill-opacity="0.22" stroke="none"/>
+  <circle cx="150.0" cy="112.0" r="54.0" fill="currentColor" fill-opacity="0.13" stroke="none"/>
+  <circle cx="150.0" cy="112.0" r="42.0" fill="currentColor" fill-opacity="0.07" stroke="none"/>
+  <circle cx="150.0" cy="112.0" r="30.0" fill="currentColor" fill-opacity="0.03" stroke="none"/>
+  <circle cx="150.0" cy="112.0" r="66.0" stroke-width="1.5"/>
+  <line x1="102.0" y1="28.9" x2="116.0" y2="53.1" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="66.9" y1="64.0" x2="91.1" y2="78.0" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="54.0" y1="112.0" x2="82.0" y2="112.0" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="66.9" y1="160.0" x2="91.1" y2="146.0" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="102.0" y1="195.1" x2="116.0" y2="170.9" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="202.0" y1="82.0" x2="181.2" y2="94.0" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#arrow)"/>
+  <line x1="202.0" y1="142.0" x2="181.2" y2="130.0" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#arrow)"/>
+  <line x1="210.0" y1="112.0" x2="186.0" y2="112.0" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#arrow)"/>
+  <text x="16.0" y="40.0" fill="currentColor" stroke="none" font-size="12">太陽風の水素</text>
+  <text x="150.0" y="200.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">縁から入り、内部へ拡散</text>
+  <text x="480.0" y="20.0" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">注入された水素をもつ鉱物</text>
+  <polygon points="350.0,96.0 378.0,70.0 430.0,74.0 452.0,110.0 436.0,156.0 380.0,160.0 348.0,134.0" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="370.0" cy="92.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="394.0" cy="80.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="418.0" cy="84.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="436.0" cy="106.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="360.0" cy="118.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="430.0" cy="142.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="388.0" cy="150.0" r="2.0" fill="currentColor" stroke="none"/>
+  <text x="400.0" y="200.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">昇温だけ：水は出ない</text>
+  <polygon points="506.0,96.0 534.0,70.0 586.0,74.0 608.0,110.0 592.0,156.0 536.0,160.0 504.0,134.0" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="526.0" cy="92.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="550.0" cy="80.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="574.0" cy="84.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="592.0" cy="106.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="516.0" cy="118.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="586.0" cy="142.0" r="2.0" fill="currentColor" stroke="none"/>
+  <circle cx="544.0" cy="150.0" r="2.0" fill="currentColor" stroke="none"/>
+  <path d="M556,40 L548,56 L560,58 L552,76" stroke-width="1.5"/>
+  <text x="570.0" y="52.0" fill="currentColor" stroke="none" font-size="11">熱パルス</text>
+  <line x1="609.2" y1="107.3" x2="634.8" y2="102.8" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+  <line x1="502.8" y1="107.3" x2="477.2" y2="102.8" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+  <text x="556.0" y="200.0" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">熱パルスで水として放出</text>
+  <text x="632.0" y="98.0" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="12">H₂O</text>
+</svg>

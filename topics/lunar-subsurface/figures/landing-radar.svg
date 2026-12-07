@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" font-size="13" fill="none" stroke="currentColor">
+  <rect x="250" y="18" width="70" height="30" fill="currentColor" fill-opacity="0.15" stroke-width="1.2"/>
+  <g stroke-width="1.2"><line x1="254" y1="48" x2="236" y2="70"/><line x1="316" y1="48" x2="334" y2="70"/></g>
+  <rect x="300" y="52" width="40" height="6" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <text x="350" y="44" fill="currentColor" stroke="none" font-size="12">着陸機と地中レーダー</text>
+  <g stroke-width="0.8" opacity="0.5"><path d="M320,60 Q330,90 320,120"/><path d="M320,60 Q345,95 320,130"/></g>
+
+  <rect x="120" y="70" width="460" height="76" fill="currentColor" fill-opacity="0.06" stroke="none"/>
+  <g fill="currentColor" stroke="none" opacity="0.35">
+    <circle cx="150" cy="84" r="1"/><circle cx="190" cy="100" r="1"/><circle cx="240" cy="90" r="1"/><circle cx="300" cy="118" r="1"/>
+    <circle cx="360" cy="96" r="1"/><circle cx="410" cy="128" r="1"/><circle cx="460" cy="88" r="1"/><circle cx="520" cy="110" r="1"/>
+    <circle cx="170" cy="130" r="1"/><circle cx="550" cy="80" r="1"/><circle cx="390" cy="80" r="1"/><circle cx="270" cy="136" r="1"/>
+  </g>
+  <rect x="120" y="146" width="460" height="36" fill="currentColor" fill-opacity="0.16" stroke="none"/>
+  <g stroke-width="0.8" fill="currentColor" fill-opacity="0.15">
+    <path d="M140,152 L156,150 L160,162 L146,166 Z"/><path d="M200,160 L222,156 L226,172 L204,174 Z"/><path d="M270,150 L284,154 L280,166 L266,162 Z"/>
+    <path d="M330,162 L352,158 L356,174 L334,176 Z"/><path d="M400,150 L418,152 L416,166 L398,164 Z"/>
+    
+  </g>
+  <rect x="120" y="182" width="460" height="28" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+  <g stroke-width="0.8" opacity="0.6"><path d="M180,182 L186,196 L182,210"/><path d="M330,182 L326,198 L332,210"/><path d="M480,182 L486,196 L480,210"/></g>
+  <line x1="120" y1="70" x2="580" y2="70" stroke-width="1.5"/>
+  <line x1="120" y1="146" x2="580" y2="146" stroke="#2b4b8c" stroke-width="2"/>
+
+  <line x1="100" y1="70" x2="100" y2="210" stroke-width="0.8"/>
+  <g stroke-width="0.8"><line x1="94" y1="70" x2="100" y2="70"/><line x1="94" y1="110" x2="100" y2="110"/><line x1="94" y1="150" x2="100" y2="150"/><line x1="94" y1="190" x2="100" y2="190"/></g>
+  <g fill="currentColor" stroke="none" font-size="11" text-anchor="end"><text x="90" y="74">0</text><text x="90" y="114">1 m</text><text x="90" y="154">2 m</text><text x="90" y="194">3 m</text></g>
+  <text x="150" y="112" fill="currentColor" stroke="none" font-size="12">細粒のレゴリス</text>
+  <text x="586" y="142" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="12">約2 mの境界</text>
+  <text x="586" y="178" text-anchor="end" fill="currentColor" stroke="none" font-size="11">粗粒土・破砕した玄武岩</text>
+  <text x="586" y="204" text-anchor="end" fill="currentColor" stroke="none" font-size="11">亀裂のある玄武岩</text>
+</svg>

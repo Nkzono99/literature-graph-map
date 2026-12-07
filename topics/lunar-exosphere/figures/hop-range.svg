@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M20,170 Q320,120 620,170" stroke-width="1.5"/>
+  <polygon points="313.0,145.0 327.0,145.0 324.0,135.0 316.0,135.0" fill="currentColor" stroke="none"/>
+  <path d="M320.0,143.0 Q340.0,116.2 360.0,145.4" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <path d="M320.0,143.0 Q300.0,116.2 280.0,145.4" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <path d="M320.0,143.0 Q380.0,66.0 440.0,149.0" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <path d="M320.0,143.0 Q260.0,66.0 200.0,149.0" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <path d="M320.0,143.0 Q455.0,-5.9 590.0,165.2" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+  <path d="M320.0,143.0 Q185.0,-5.9 50.0,165.2" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+  <text x="320.0" y="200.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">着陸地点</text>
+  <text x="360.0" y="172.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">低温</text>
+  <text x="440.0" y="178.0" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">中間</text>
+  <text x="520.0" y="40.0" fill="#2b4b8c" stroke="none" font-size="12">高温：全球へ届く</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="150" x2="600" y2="150" stroke-width="1.5"/>
+  <rect x="40" y="150" width="560" height="12" fill="currentColor" fill-opacity="0.1" stroke="none"/>
+  <g stroke-width="1.2" marker-end="url(#tip)">
+    <line x1="40" y1="70" x2="250" y2="122"/><line x1="40" y1="92" x2="250" y2="140"/><line x1="40" y1="48" x2="250" y2="104"/>
+  </g>
+  <text x="40" y="36" fill="currentColor" stroke="none">電子ビーム（浅い角度）</text>
+  <circle cx="300" cy="120" r="30" fill="currentColor" fill-opacity="0.14" stroke-width="1.5"/>
+  <path d="M300,90 A30,30 0 0 1 300,150" fill="#2b4b8c" fill-opacity="0.18" stroke="none"/>
+  <text x="262" y="84" text-anchor="end" fill="currentColor" stroke="none" font-size="12">照射側</text>
+  <text x="358" y="96" fill="#2b4b8c" stroke="none" font-size="12">陰側の帯電が大きい</text>
+  <line x1="340" y1="120" x2="440" y2="120" stroke="#2b4b8c" stroke-width="2" marker-end="url(#tip-accent)"/>
+  <text x="450" y="125" fill="#2b4b8c" stroke="none">ビームと逆向きへ動く</text>
+  <text x="320" y="182" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">二次電子放出率 &gt; 1 の条件</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width="1.2" marker-end="url(#tip)" opacity="0.7">
+    <line x1="20" y1="60" x2="90" y2="60"/><line x1="20" y1="110" x2="90" y2="110"/><line x1="20" y1="160" x2="90" y2="160"/>
+  </g>
+  <text x="20" y="40" fill="currentColor" stroke="none" font-size="11">流れ（メソサーマル）</text>
+  <line x1="130" y1="70" x2="130" y2="150" stroke-width="4"/>
+  <text x="130" y="176" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">平板</text>
+  <path d="M130,70 L330,110 L130,150 Z" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+  <g stroke-width="1" stroke-dasharray="5 3">
+    <line x1="130" y1="70" x2="600" y2="24"/><line x1="130" y1="150" x2="600" y2="196"/>
+  </g>
+  <g stroke-width="0.8" opacity="0.6">
+    <line x1="130" y1="70" x2="330" y2="110"/><line x1="130" y1="150" x2="330" y2="110"/>
+  </g>
+  <ellipse cx="460" cy="110" rx="150" ry="34" fill="#2b4b8c" fill-opacity="0.14" stroke="#2b4b8c" stroke-width="1.5"/>
+  <text x="460" y="106" text-anchor="middle" fill="#2b4b8c" stroke="none">深いウェイク</text>
+  <text x="460" y="124" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">非Maxwell・異方的な電子、Boltzmann閉包が崩れる</text>
+  <text x="340" y="64" fill="currentColor" stroke="none" font-size="11">初期の膨張域：hybrid と full PIC が近い</text>
+  <text x="600" y="214" text-anchor="end" fill="currentColor" stroke="none" font-size="11">破線：Mach線</text>
+</svg>

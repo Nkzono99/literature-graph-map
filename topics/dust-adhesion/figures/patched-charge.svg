@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width="1.2" marker-end="url(#tip)">
+    <path d="M150,30 q6,-6 12,0 t12,0 t12,0 t12,0 t12,0 t12,0"/>
+    <line x1="160" y1="50" x2="232" y2="86"/>
+    <line x1="456" y1="60" x2="398" y2="90"/>
+  </g>
+  <text x="70" y="34" fill="currentColor" stroke="none" font-size="11">UV</text>
+  <text x="70" y="54" fill="currentColor" stroke="none" font-size="11">電子</text>
+
+  <g fill="currentColor" fill-opacity="0.12" stroke-width="1.2">
+    <circle cx="90" cy="206" r="24"/><circle cx="146" cy="196" r="30"/><circle cx="206" cy="204" r="26"/>
+    <circle cx="268" cy="174" r="34"/><circle cx="374" cy="174" r="34"/><circle cx="321" cy="222" r="24"/>
+    <circle cx="436" cy="202" r="26"/><circle cx="494" cy="192" r="30"/><circle cx="552" cy="206" r="24"/>
+  </g>
+  <circle cx="321" cy="116" r="38" fill="currentColor" fill-opacity="0.12" stroke="#2b4b8c" stroke-width="1.8"/>
+  <path d="M338,194 Q346,174 330,160" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#tip)"/>
+  <g fill="currentColor" stroke="none" font-weight="700">
+    <text x="314" y="168">−</text><text x="304" y="186">−</text><text x="304" y="200">−</text><text x="326" y="198">−</text>
+  </g>
+  <line x1="321" y1="72" x2="321" y2="24" stroke="#2b4b8c" stroke-width="2" marker-end="url(#tip-accent)"/>
+  <text x="334" y="38" fill="#2b4b8c" stroke="none">負電荷どうしの反発で跳ぶ</text>
+  <text x="470" y="112" fill="currentColor" stroke="none" font-size="11">−  空洞の面に</text>
+  <text x="486" y="128" fill="currentColor" stroke="none" font-size="11">再吸収された電子</text>
+  <text x="470" y="150" fill="currentColor" stroke="none" font-size="11">┄  空洞内を移る放出電子</text>
+</svg>

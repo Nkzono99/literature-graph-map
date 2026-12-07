@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <circle cx="46" cy="110" r="16" fill="currentColor" fill-opacity="0.15" stroke-width="1.2"/>
+  <text x="46" y="146" text-anchor="middle" fill="currentColor" stroke="none">太陽</text>
+  <text x="115" y="56" text-anchor="middle" fill="currentColor" stroke="none">太陽風</text>
+  <g stroke-width="1.2" marker-end="url(#arrow)">
+    <line x1="80" y1="74" x2="150" y2="74"/><line x1="80" y1="110" x2="150" y2="110"/><line x1="80" y1="146" x2="150" y2="146"/>
+  </g>
+  <path d="M330,38 L600,54 L600,166 L330,182" fill="currentColor" fill-opacity="0.05" stroke="none"/>
+  <path d="M330,38 L600,54 M330,182 L600,166" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.6"/>
+  <text x="560" y="114" text-anchor="middle" fill="currentColor" stroke="none">ウェイク</text>
+  <path d="M330,38 A72,72 0 0 1 330,182 Z" fill="currentColor" fill-opacity="0.16" stroke="none"/>
+  <circle cx="330" cy="110" r="72" stroke-width="1.8"/>
+  <line x1="330" y1="30" x2="330" y2="190" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="338" y="24" fill="currentColor" stroke="none" font-size="11">明暗境界</text>
+  <line x1="307.4" y1="48" x2="301.3" y2="31.1" stroke-width="2.2"/>
+  <text x="296" y="24" text-anchor="end" fill="currentColor" stroke="none" font-size="11">正負の境</text>
+  <text x="294" y="115" text-anchor="middle" fill="currentColor" stroke="none">昼側 ＋</text>
+  <text x="368" y="115" text-anchor="middle" fill="currentColor" stroke="none">夜側 −</text>
+  <g stroke="#2b4b8c" stroke-width="1.3" marker-end="url(#tip-accent)">
+    <line x1="273.3" y1="62.4" x2="259.5" y2="50.9"/><line x1="260.4" y1="84.7" x2="243.5" y2="78.5"/>
+    <line x1="256" y1="110" x2="236" y2="110"/><line x1="260.4" y1="135.3" x2="243.5" y2="141.5"/>
+    <line x1="273.3" y1="157.6" x2="259.5" y2="169.1"/>
+  </g>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="256" cy="48" r="2.6"/><circle cx="239.5" cy="77" r="2.6"/><circle cx="231" cy="110" r="2.6"/>
+    <circle cx="239.5" cy="143" r="2.6"/><circle cx="256" cy="172" r="2.6"/>
+  </g>
+  <text x="240" y="204" text-anchor="middle" fill="#2b4b8c" stroke="none">光電子の放出</text>
+  <g fill="currentColor" stroke="none">
+    <circle cx="416" cy="60" r="2.4"/><circle cx="430" cy="110" r="2.4"/><circle cx="416" cy="160" r="2.4"/>
+  </g>
+  <g stroke-width="1.2" marker-end="url(#tip)">
+    <line x1="413" y1="62" x2="399" y2="70"/><line x1="426" y1="110" x2="408" y2="110"/><line x1="413" y1="158" x2="399" y2="150"/>
+  </g>
+  <text x="436" y="88" fill="currentColor" stroke="none">電子の流入</text>
+</svg>

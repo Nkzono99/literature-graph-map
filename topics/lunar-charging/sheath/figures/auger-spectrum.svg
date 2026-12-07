@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 216" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="80" y1="180" x2="610" y2="180" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="80" y1="180" x2="80" y2="18" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="72" y="30" text-anchor="end" fill="currentColor" stroke="none" font-size="11">流束</text>
+  <g stroke-width="1">
+    <line x1="80" y1="180" x2="80" y2="186"/><line x1="316" y1="180" x2="316" y2="186"/><line x1="552" y1="180" x2="552" y2="186"/>
+  </g>
+  <g fill="currentColor" stroke="none" font-size="11" text-anchor="middle">
+    <text x="80" y="198">10 eV</text><text x="316" y="198">100 eV</text><text x="552" y="198">1 keV</text>
+  </g>
+  <text x="340" y="212" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">電子のエネルギー（対数）</text>
+  <path d="M84,40 C200,80 330,120 440,140 L455,142" stroke-width="1.8"/>
+  <path d="M455,142 C465,144 470,112 481,110 C492,108 500,140 512,146" stroke="#2b4b8c" stroke-width="2.4"/>
+  <path d="M512,146 C530,152 570,160 600,165" stroke-width="1.8"/>
+  <text x="200" y="52" fill="currentColor" stroke="none">月面からの光電子</text>
+  <text x="481" y="96" text-anchor="middle" fill="#2b4b8c" stroke="none">酸素Auger電子のこぶ</text>
+</svg>

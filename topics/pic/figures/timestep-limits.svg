@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="60" y="30" fill="currentColor" stroke="none">陽解法</text>
+  <rect x="60" y="38" width="110" height="14" fill="currentColor" fill-opacity="0.25" stroke="none"/>
+  <text x="60" y="74" fill="currentColor" stroke="none">保存型の陰解法・半陰解法</text>
+  <rect x="60" y="82" width="270" height="14" fill="currentColor" fill-opacity="0.25" stroke="none"/>
+  <text x="60" y="118" fill="#2b4b8c" stroke="none">軌道平均で旋回をまたぐ</text>
+  <rect x="60" y="126" width="440" height="14" fill="#2b4b8c" fill-opacity="0.5" stroke="none"/>
+  <line x1="60" y1="164" x2="610" y2="164" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="610" y="154" text-anchor="end" fill="currentColor" stroke="none" font-size="11">大きい Δt</text>
+  <line x1="170" y1="144" x2="170" y2="170" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="170" y="186" text-anchor="middle" fill="currentColor" stroke="none">プラズマ振動</text>
+  <text x="170" y="203" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">ω_pe⁻¹</text>
+  <line x1="330" y1="144" x2="330" y2="170" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="330" y="186" text-anchor="middle" fill="currentColor" stroke="none">電子の旋回</text>
+  <text x="330" y="203" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">Ω_ce⁻¹</text>
+  <line x1="500" y1="144" x2="500" y2="170" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="500" y="186" text-anchor="middle" fill="currentColor" stroke="none">関心のある低周波現象</text>
+</svg>

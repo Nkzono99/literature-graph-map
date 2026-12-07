@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 214" font-size="13" fill="none" stroke="currentColor">
+  <line x1="90" y1="190" x2="90" y2="20" stroke-width="1.2"/>
+  <line x1="90" y1="190" x2="600" y2="190" stroke-width="1.8"/>
+  <text x="56" y="14" fill="currentColor" stroke="none">高度</text>
+  <g stroke-width="1">
+    <line x1="84" y1="190" x2="90" y2="190"/><line x1="84" y1="147.5" x2="90" y2="147.5"/>
+    <line x1="84" y1="83.75" x2="90" y2="83.75"/><line x1="84" y1="41.25" x2="90" y2="41.25"/>
+  </g>
+  <g fill="currentColor" stroke="none" font-size="11" text-anchor="end">
+    <text x="80" y="194">1 cm</text><text x="80" y="151">1 m</text><text x="80" y="88">1 km</text><text x="80" y="45">100 km</text>
+  </g>
+  <rect x="176" y="156" width="48" height="8" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+  <text x="200" y="206" text-anchor="middle" fill="currentColor" stroke="none">地平線光</text>
+  <line x1="330" y1="158" x2="330" y2="92" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <line x1="322" y1="158" x2="338" y2="158" stroke-width="1.2"/><line x1="322" y1="92" x2="338" y2="92" stroke-width="1.2"/>
+  <text x="330" y="206" text-anchor="middle" fill="currentColor" stroke="none">噴泉モデル（計算）</text>
+  <rect x="436" y="33" width="48" height="41" fill="currentColor" fill-opacity="0.18" stroke-width="1"/>
+  <text x="460" y="206" text-anchor="middle" fill="currentColor" stroke="none">LDEX</text>
+  <path d="M522,158 L530,158 L530,74 L522,74" stroke="#2b4b8c" stroke-width="1.8"/>
+  <text x="540" y="110" fill="#2b4b8c" stroke="none">観測で</text>
+  <text x="540" y="128" fill="#2b4b8c" stroke="none">つながらない</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="290" y="60" width="60" height="120" fill="#2b4b8c" fill-opacity="0.15" stroke="none"/>
+  <ellipse cx="410" cy="120" rx="70" ry="38" fill="currentColor" fill-opacity="0.18" stroke-width="1.8"/>
+  <text x="430" y="125" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">誘電体</text>
+  <g stroke-width="0.8" opacity="0.45"><line x1="80" y1="60" x2="80" y2="180"/><line x1="110" y1="60" x2="110" y2="180"/><line x1="140" y1="60" x2="140" y2="180"/><line x1="170" y1="60" x2="170" y2="180"/><line x1="200" y1="60" x2="200" y2="180"/><line x1="230" y1="60" x2="230" y2="180"/><line x1="260" y1="60" x2="260" y2="180"/><line x1="290" y1="60" x2="290" y2="180"/><line x1="320" y1="60" x2="320" y2="180"/><line x1="350" y1="60" x2="350" y2="180"/><line x1="380" y1="60" x2="380" y2="180"/><line x1="410" y1="60" x2="410" y2="180"/><line x1="440" y1="60" x2="440" y2="180"/><line x1="470" y1="60" x2="470" y2="180"/><line x1="500" y1="60" x2="500" y2="180"/><line x1="530" y1="60" x2="530" y2="180"/><line x1="560" y1="60" x2="560" y2="180"/><line x1="80" y1="60" x2="560" y2="60"/><line x1="80" y1="90" x2="560" y2="90"/><line x1="80" y1="120" x2="560" y2="120"/><line x1="80" y1="150" x2="560" y2="150"/><line x1="80" y1="180" x2="560" y2="180"/></g>
+  <path d="M80,52 L80,44 L350,44 L350,52" stroke-width="1.2"/>
+  <text x="215" y="36" text-anchor="middle" fill="currentColor" stroke="none">部分領域 A</text>
+  <path d="M290,188 L290,196 L560,196 L560,188" stroke-width="1.2"/>
+  <text x="425" y="214" text-anchor="middle" fill="currentColor" stroke="none">部分領域 B</text>
+  <text x="282" y="200" fill="#2b4b8c" stroke="none" font-size="11" text-anchor="end">重なり（2セル）</text>
+  <path d="M335,96 C318,70 304,70 290,92" stroke-width="1.2" marker-end="url(#tip)"/>
+  <path d="M305,146 C322,172 336,172 350,150" stroke-width="1.2" marker-end="url(#tip)"/>
+  <text x="200" y="230" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">相手の内点の電位を境界条件にして反復</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 206" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="165" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">照射なし</text>
+  <rect x="30" y="150" width="270" height="14" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+  <g fill="currentColor" fill-opacity="0.45" stroke="none">
+    <rect x="44" y="146" width="14" height="4"/><rect x="84" y="146" width="14" height="4"/><rect x="124" y="146" width="14" height="4"/>
+    <rect x="164" y="146" width="14" height="4"/><rect x="204" y="146" width="14" height="4"/><rect x="244" y="146" width="14" height="4"/>
+  </g>
+  <g fill="currentColor" fill-opacity="0.35" stroke-width="1">
+    <circle cx="66" cy="140" r="5"/><circle cx="104" cy="140" r="6"/><circle cx="148" cy="140" r="5"/>
+    <circle cx="232" cy="140" r="6"/><circle cx="272" cy="140" r="5"/>
+  </g>
+  <circle cx="190" cy="140" r="5" fill="currentColor"/>
+  <path d="M190,132 Q206,98 222,124" stroke-width="1.3" marker-end="url(#tip)"/>
+  <text x="165" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">電荷が小さい粒子は動かず残る</text>
+
+  <text x="475" y="22" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">UV・イオンを照射</text>
+  <g stroke-width="1" opacity="0.6">
+    <path d="M380,40 q4,6 0,12 q-4,6 0,12 q4,6 0,12"/>
+    <path d="M470,40 q4,6 0,12 q-4,6 0,12 q4,6 0,12"/>
+    <path d="M560,40 q4,6 0,12 q-4,6 0,12 q4,6 0,12"/>
+  </g>
+  <rect x="340" y="150" width="270" height="14" fill="currentColor" fill-opacity="0.08" stroke-width="1"/>
+  <g fill="currentColor" fill-opacity="0.45" stroke="none">
+    <rect x="354" y="146" width="14" height="4"/><rect x="394" y="146" width="14" height="4"/><rect x="434" y="146" width="14" height="4"/>
+    <rect x="474" y="146" width="14" height="4"/><rect x="514" y="146" width="14" height="4"/><rect x="554" y="146" width="14" height="4"/>
+  </g>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="376" cy="140" r="5"/><circle cx="440" cy="140" r="6"/><circle cx="500" cy="140" r="5"/><circle cx="556" cy="140" r="6"/>
+  </g>
+  <g stroke="#2b4b8c" stroke-width="1.4" marker-end="url(#tip-accent)">
+    <path d="M376,132 Q394,94 410,124"/><path d="M440,131 Q458,90 474,124"/>
+    <path d="M500,132 Q518,94 534,124"/><path d="M556,131 Q574,90 590,124"/>
+  </g>
+  <text x="475" y="190" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">電荷を得て、電場で動く粒子が増える</text>
+</svg>

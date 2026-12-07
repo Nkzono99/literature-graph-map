@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="40" y="54" text-anchor="middle" fill="currentColor" stroke="none">太陽風</text>
+  <g stroke-width="1.2" marker-end="url(#arrow)">
+    <line x1="14" y1="76" x2="64" y2="76"/><line x1="14" y1="110" x2="64" y2="110"/><line x1="14" y1="144" x2="64" y2="144"/>
+  </g>
+  <path d="M620,4 C260,6 90,50 90,110 C90,170 260,214 620,216" stroke-width="1" stroke-dasharray="5 3"/>
+  <path d="M620,42 C330,42 160,62 160,110 C160,158 330,178 620,178" stroke-width="1.5"/>
+  <path d="M212,104 C300,98 420,98 620,98 L620,122 C420,122 300,122 212,116 Z" fill="#2b4b8c" fill-opacity="0.16" stroke="none"/>
+  <circle cx="200" cy="110" r="12" fill="currentColor" fill-opacity="0.2" stroke-width="1.2"/>
+  <text x="200" y="92" text-anchor="middle" fill="currentColor" stroke="none">地球</text>
+  <text x="400" y="30" fill="currentColor" stroke="none" font-size="11">磁気シース</text>
+  <text x="372" y="76" fill="currentColor" stroke="none">ローブ</text>
+  <text x="372" y="156" fill="currentColor" stroke="none">ローブ</text>
+  <text x="240" y="115" fill="#2b4b8c" stroke="none" font-size="12">プラズマシート</text>
+  <path d="M468,10 Q560,110 468,210" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="556" y="34" fill="currentColor" stroke="none" font-size="11">月の軌道</text>
+  <circle cx="497" cy="52" r="6" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="514" cy="110" r="7" fill="currentColor" fill-opacity="0.35" stroke-width="1.2"/>
+  <text x="528" y="146" fill="currentColor" stroke="none" font-size="11">月</text>
+</svg>

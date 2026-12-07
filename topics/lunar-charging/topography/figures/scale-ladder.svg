@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-size="13" fill="none" stroke="currentColor">
+  <rect x="300" y="30" width="60" height="120" fill="#2b4b8c" fill-opacity="0.09" stroke="none"/>
+  <text x="330" y="190" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">Debye長の目安</text>
+  <line x1="60" y1="150" x2="600" y2="150" stroke-width="1.2"/>
+  <g stroke-width="1">
+    <line x1="120" y1="150" x2="120" y2="156"/><line x1="180" y1="150" x2="180" y2="154"/><line x1="240" y1="150" x2="240" y2="154"/>
+    <line x1="300" y1="150" x2="300" y2="156"/><line x1="360" y1="150" x2="360" y2="154"/><line x1="420" y1="150" x2="420" y2="154"/>
+    <line x1="480" y1="150" x2="480" y2="156"/><line x1="540" y1="150" x2="540" y2="154"/><line x1="600" y1="150" x2="600" y2="154"/>
+  </g>
+  <g fill="currentColor" stroke="none" font-size="11" text-anchor="middle">
+    <text x="120" y="170">1 mm</text><text x="300" y="170">1 m</text><text x="480" y="170">1 km</text>
+  </g>
+  <text x="600" y="170" text-anchor="end" fill="currentColor" stroke="none" font-size="11">長さ（対数）</text>
+  <polyline points="102,120 110,114 116,124 124,112 132,122 140,116 148,126 158,114 168,122 178,117 190,124 200,115 212,121 222,118" stroke-width="1.2"/>
+  <text x="162" y="94" text-anchor="middle" fill="currentColor" stroke="none">粗さ</text>
+  <path d="M326,120 C334,120 336,132 342,132 C348,132 350,120 358,120" stroke-width="1.5"/>
+  <text x="342" y="62" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">m規模のクレーター</text>
+  <path d="M374,120 L384,120 L384,142 L394,142 L394,120 L404,120" stroke-width="1.5"/>
+  <text x="389" y="94" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">空洞</text>
+  <path d="M452,120 C468,120 472,140 485,140 C498,140 502,120 518,120" stroke-width="1.5"/>
+  <text x="485" y="62" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">極域クレーター</text>
+  <polyline points="550,120 558,126 566,118 576,130 586,121 594,125 600,120" stroke-width="1.5"/>
+  <text x="578" y="94" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">南極域</text>
+</svg>

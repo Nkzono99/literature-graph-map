@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="320" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">H₂ が入り、H₂O が出る</text>
+  <g stroke-width="1" marker-end="url(#tip)" opacity="0.7">
+    <line x1="80" y1="34" x2="98" y2="62"/><line x1="290" y1="34" x2="306" y2="62"/><line x1="500" y1="34" x2="516" y2="62"/>
+  </g>
+  <g stroke-width="1" marker-end="url(#tip)" stroke-dasharray="3 2" opacity="0.7">
+    <line x1="140" y1="62" x2="160" y2="34"/><line x1="350" y1="62" x2="364" y2="40"/><line x1="560" y1="62" x2="572" y2="42"/>
+  </g>
+
+  <!-- ilmenite: porous rutile with Fe -->
+  <path d="M60,100 Q70,70 120,68 Q170,68 180,100 Q190,140 160,160 Q120,176 80,160 Q52,140 60,100 Z" fill="currentColor" fill-opacity="0.08" stroke="#2b4b8c" stroke-width="1.8"/>
+  <g stroke-width="0.8" opacity="0.7">
+    <circle cx="88" cy="96" r="5"/><circle cx="110" cy="88" r="4"/><circle cx="140" cy="92" r="6"/><circle cx="160" cy="112" r="4"/>
+    <circle cx="96" cy="124" r="6"/><circle cx="126" cy="118" r="4"/><circle cx="148" cy="138" r="5"/><circle cx="112" cy="146" r="4"/>
+    <circle cx="78" cy="140" r="3"/><circle cx="168" cy="132" r="3"/>
+  </g>
+  <g fill="#2b4b8c" stroke="none">
+    <circle cx="100" cy="106" r="3.2"/><circle cx="124" cy="102" r="2.6"/><circle cx="154" cy="122" r="3"/><circle cx="132" cy="134" r="3.2"/>
+    <circle cx="86" cy="112" r="2.4"/><circle cx="118" cy="132" r="2.4"/><circle cx="150" cy="100" r="2.4"/>
+  </g>
+  <text x="120" y="192" text-anchor="middle" fill="currentColor" stroke="none">イルメナイト</text>
+  <text x="120" y="210" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">多孔質ルチル＋金属鉄</text>
+
+  <!-- olivine: thin altered rim -->
+  <path d="M270,100 Q280,70 330,68 Q380,68 390,100 Q400,140 370,160 Q330,176 290,160 Q262,140 270,100 Z" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+  <path d="M280,102 Q288,80 330,78 Q372,78 380,102 Q388,136 364,151 Q330,165 296,151 Q273,136 280,102 Z" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.7"/>
+  <text x="330" y="192" text-anchor="middle" fill="currentColor" stroke="none">かんらん石</text>
+  <text x="330" y="210" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">縁が部分的に変化</text>
+
+  <!-- pyroxene -->
+  <path d="M484,92 Q496,70 540,70 Q586,72 596,100 Q600,140 572,158 Q536,172 500,160 Q474,140 484,92 Z" fill="currentColor" fill-opacity="0.08" stroke-width="1.5"/>
+  <path d="M492,96 Q502,79 540,79 Q579,81 587,103 Q590,136 566,150 Q536,162 506,152 Q484,136 492,96 Z" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.7"/>
+  <g stroke-width="0.6" opacity="0.4"><line x1="506" y1="100" x2="574" y2="100"/><line x1="502" y1="116" x2="582" y2="116"/><line x1="504" y1="132" x2="578" y2="132"/></g>
+  <text x="540" y="192" text-anchor="middle" fill="currentColor" stroke="none">輝石</text>
+  <text x="540" y="210" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">縁が部分的に変化</text>
+</svg>

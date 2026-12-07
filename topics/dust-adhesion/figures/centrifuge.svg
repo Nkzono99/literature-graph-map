@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="70" y1="40" x2="70" y2="186" stroke-width="2"/>
+  <path d="M46,48 A26,8 0 1 0 94,48" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="104" y="44" fill="currentColor" stroke="none" font-size="11">回転数を段階的に上げる</text>
+  <line x1="70" y1="115" x2="230" y2="115" stroke-width="2"/>
+  <rect x="230" y="68" width="8" height="94" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+  <g fill="currentColor" fill-opacity="0.5" stroke="none">
+    <circle cx="242" cy="80" r="4"/><circle cx="243" cy="96" r="5"/><circle cx="242" cy="132" r="4"/><circle cx="243" cy="150" r="5"/>
+  </g>
+  <circle cx="243" cy="114" r="5" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="270" cy="114" r="5" fill="#2b4b8c" stroke="none"/>
+  <line x1="278" y1="114" x2="320" y2="114" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#arrow-accent)"/>
+  <text x="252" y="186" fill="#2b4b8c" stroke="none" font-size="11">遠心力が付着力を上回ると離れる</text>
+  <text x="226" y="186" text-anchor="end" fill="currentColor" stroke="none" font-size="11">試料面</text>
+
+  <rect x="380" y="52" width="96" height="96" stroke-width="1"/>
+  <text x="428" y="42" text-anchor="middle" fill="currentColor" stroke="none">回転前</text>
+  <g fill="currentColor" fill-opacity="0.5" stroke="none">
+    <circle cx="398" cy="72" r="4"/><circle cx="436" cy="66" r="3"/><circle cx="458" cy="88" r="5"/><circle cx="410" cy="104" r="3"/>
+    <circle cx="446" cy="118" r="4"/><circle cx="396" cy="132" r="5"/><circle cx="428" cy="136" r="3"/><circle cx="462" cy="134" r="3"/>
+  </g>
+  <line x1="484" y1="100" x2="516" y2="100" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="524" y="52" width="96" height="96" stroke-width="1"/>
+  <text x="572" y="42" text-anchor="middle" fill="currentColor" stroke="none">回転後</text>
+  <g fill="currentColor" fill-opacity="0.5" stroke="none">
+    <circle cx="542" cy="72" r="4"/><circle cx="602" cy="88" r="5"/><circle cx="590" cy="118" r="4"/><circle cx="540" cy="132" r="5"/>
+  </g>
+  <g stroke="#2b4b8c" stroke-width="1.2" stroke-dasharray="2 2">
+    <circle cx="580" cy="66" r="6"/><circle cx="554" cy="104" r="6"/><circle cx="572" cy="136" r="6"/><circle cx="606" cy="134" r="6"/>
+  </g>
+  <text x="500" y="172" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">画像を重ね、離れた粒子（破線）を数える</text>
+</svg>

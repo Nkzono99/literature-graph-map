@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 216" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M30,170 L180,170 L320,60 L460,170 L610,170" stroke-width="1.5"/>
+  <path d="M30,170 L180,170 L320,60 L460,170 L610,170 L610,210 L30,210 Z" fill="currentColor" fill-opacity="0.10" stroke="none"/>
+  <path d="M320,60 L460,170 L320,170 Z" fill="currentColor" fill-opacity="0.22" stroke="none"/>
+  <text x="392" y="160" fill="currentColor" stroke="none" font-size="12">影</text>
+  <line x1="60" y1="20" x2="150" y2="130" stroke-width="1" marker-end="url(#tip)" opacity="0.7"/>
+  <line x1="110" y1="20" x2="200" y2="130" stroke-width="1" marker-end="url(#tip)" opacity="0.7"/>
+  <line x1="160" y1="20" x2="250" y2="130" stroke-width="1" marker-end="url(#tip)" opacity="0.7"/>
+  <text x="40" y="18" fill="currentColor" stroke="none" font-size="11">太陽光</text>
+  <text x="200" y="190" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">日照面</text>
+  <path d="M520,170 Q480,120 420,140" stroke="#2b4b8c" stroke-width="1.6" marker-end="url(#tip-accent)"/>
+  <path d="M560,170 Q500,100 432,128" stroke="#2b4b8c" stroke-width="1.6" marker-end="url(#tip-accent)"/>
+  <text x="600" y="196" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="11">周囲の日照面からの反射光</text>
+  <line x1="400" y1="140" x2="440" y2="30" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#tip)"/>
+  <text x="450" y="34" fill="currentColor" stroke="none" font-size="11">SPが測る影のスペクトル</text>
+</svg>

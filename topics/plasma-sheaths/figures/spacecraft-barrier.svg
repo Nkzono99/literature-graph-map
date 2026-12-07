@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker>
+  </defs>
+  <g stroke-width="1.2">
+    <line x1="20" y1="60" x2="80" y2="60" marker-end="url(#arrow)"/>
+    <line x1="20" y1="150" x2="80" y2="150" marker-end="url(#arrow)"/>
+  </g>
+  <text x="20" y="50" fill="currentColor" stroke="none" font-size="11">太陽風</text>
+  <path d="M140,70 C120,90 120,130 140,150" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="116" y="182" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">流れに向く面の障壁</text>
+  <rect x="150" y="80" width="60" height="60" fill="currentColor" fill-opacity="0.3" stroke-width="1.2"/>
+  <text x="180" y="72" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">測定機</text>
+  <path d="M210,80 L470,92 L470,128 L210,140 Z" fill="#2b4b8c" fill-opacity="0.15" stroke="none"/>
+  <text x="330" y="84" text-anchor="middle" fill="#2b4b8c" stroke="none" font-weight="600">後流の電位極小</text>
+  <rect x="480" y="90" width="40" height="40" fill="currentColor" fill-opacity="0.3" stroke-width="1.2"/>
+  <text x="500" y="152" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">対象機</text>
+  <path d="M478,110 C440,110 410,106 380,104 C360,103 352,112 368,118" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="330" y="164" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">放出電子が届かずに戻る</text>
+  <line x1="330" y1="152" x2="368" y2="122" stroke-width="0.6"/>
+</svg>

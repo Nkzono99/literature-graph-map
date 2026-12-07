@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="30" y="180" width="270" height="16" fill="currentColor" fill-opacity="0.14" stroke="none"/>
+  <line x1="30" y1="180" x2="300" y2="180" stroke-width="1.5"/>
+  <g stroke-width="0.8" opacity="0.4">
+    <path d="M125,180 A40,32.0 0 0 1 205,180"/>
+    <path d="M95,180 A70,56.0 0 0 1 235,180"/>
+    <path d="M65,180 A100,80.0 0 0 1 265,180"/>
+  </g>
+  <path d="M50,166 Q165,126 280,166" stroke="#2b4b8c" stroke-width="10" opacity="0.25"/>
+  <line x1="30" y1="118" x2="300" y2="118" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="165" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">太陽風</text>
+  <rect x="340" y="180" width="270" height="16" fill="currentColor" fill-opacity="0.14" stroke="none"/>
+  <line x1="340" y1="180" x2="610" y2="180" stroke-width="1.5"/>
+  <g stroke-width="0.8" opacity="0.4">
+    <path d="M435,180 A40,32.0 0 0 1 515,180"/>
+    <path d="M405,180 A70,56.0 0 0 1 545,180"/>
+    <path d="M375,180 A100,80.0 0 0 1 575,180"/>
+  </g>
+  <path d="M360,86 Q475,46 590,86" stroke="#2b4b8c" stroke-width="10" opacity="0.25"/>
+  <line x1="340" y1="118" x2="610" y2="118" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="475" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">低動圧の磁気シース</text>
+  <text x="165" y="50" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">ハロー：軌道より下</text>
+  <text x="475" y="50" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="11">ハロー：持ち上がる</text>
+  <text x="300" y="112" text-anchor="end" fill="currentColor" stroke="none" font-size="11">軌道</text>
+  <text x="610" y="112" text-anchor="end" fill="currentColor" stroke="none" font-size="11">軌道</text>
+</svg>

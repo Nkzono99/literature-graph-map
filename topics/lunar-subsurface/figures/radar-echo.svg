@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="180" y="18" width="20" height="12" fill="currentColor" fill-opacity="0.3"/>
+  <line x1="160" y1="24" x2="220" y2="24" stroke-width="2"/>
+  <text x="230" y="28" fill="currentColor" stroke="none" font-size="12">探査機</text>
+  <path d="M20,120 L50,120 Q70,92 90,92 Q110,92 130,120 L360,120" stroke-width="1.5"/>
+  <path d="M20,120 L50,120 Q70,92 90,92 Q110,92 130,120 L360,120 L360,206 L20,206 Z" fill="currentColor" fill-opacity="0.1" stroke="none"/>
+  <ellipse cx="190" cy="166" rx="44" ry="11" fill="#2b4b8c" fill-opacity="0.15" stroke="#2b4b8c" stroke-width="1.5"/>
+  <line x1="190" y1="32" x2="190" y2="118" stroke-width="1"/>
+  <line x1="194" y1="32" x2="194" y2="154" stroke="#2b4b8c" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="184" y1="32" x2="96" y2="94" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="250" y="160" fill="#2b4b8c" stroke="none" font-size="12">地下の空洞</text>
+  <text x="20" y="80" fill="currentColor" stroke="none" font-size="12">周囲の地形</text>
+
+  <line x1="430" y1="36" x2="430" y2="204" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <text x="436" y="212" fill="currentColor" stroke="none" font-size="11">遅れ時間</text>
+  <path d="M430,60 L432,60 Q450,66 470,72 Q450,78 432,84 L430,84" stroke-width="1.5"/>
+  <path d="M430,128 Q446,132 458,136 Q446,140 430,144" stroke-width="1.2" stroke-dasharray="1.5 3"/>
+  <path d="M430,132 Q444,136 452,140 Q444,144 430,148" stroke="#2b4b8c" stroke-width="1.8"/>
+  <text x="480" y="76" fill="currentColor" stroke="none" font-size="12">地表の反射</text>
+  <text x="480" y="130" fill="currentColor" stroke="none" font-size="12">地形からの散乱</text>
+  <text x="480" y="150" fill="#2b4b8c" stroke="none" font-size="12">地下からの反射</text>
+  <text x="480" y="170" fill="currentColor" stroke="none" font-size="11" opacity="0.7">同じ遅れで重なる</text>
+</svg>

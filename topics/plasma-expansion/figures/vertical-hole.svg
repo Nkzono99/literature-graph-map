@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/></marker><marker id="arrowa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/></marker></defs>
+  <path d="M40,60 L270,60 L270,200 L370,200 L370,60 L600,60 L600,214 L40,214 Z" fill="currentColor" fill-opacity="0.15" stroke="none"/>
+  <path d="M40,60 L270,60 L270,200 L370,200 L370,60 L600,60" stroke-width="1.5"/>
+  <g stroke-width="1.5">
+    <line x1="296" y1="10" x2="296" y2="194" marker-end="url(#arrow)"/>
+    <line x1="320" y1="10" x2="320" y2="194" marker-end="url(#arrow)"/>
+    <line x1="344" y1="10" x2="344" y2="194" marker-end="url(#arrow)"/>
+  </g>
+  <path d="M306,12 L290,30 L312,46 L284,66 L302,82 L270,104" stroke="#2b4b8c" stroke-width="1.5"/>
+  <path d="M336,16 L352,34 L330,52 L358,70 L340,90 L364,110 L370,128" stroke="#2b4b8c" stroke-width="1.5"/>
+  <circle cx="270" cy="104" r="3.5" fill="#2b4b8c" stroke="none"/>
+  <circle cx="370" cy="128" r="3.5" fill="#2b4b8c" stroke="none"/>
+  <text x="390" y="40" fill="currentColor" stroke="none">陽子：ほぼ弾道的に孔底へ</text>
+  <text x="254" y="108" text-anchor="end" fill="#2b4b8c" stroke="none" font-weight="600">電子：壁に吸収される</text>
+  <text x="320" y="212" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">孔底</text>
+</svg>

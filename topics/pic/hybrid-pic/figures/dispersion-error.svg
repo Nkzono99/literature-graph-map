@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="70" y1="186" x2="610" y2="186" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="70" y1="186" x2="70" y2="20" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="610" y="208" text-anchor="end" fill="currentColor" stroke="none">波数 k</text>
+  <text x="62" y="30" text-anchor="end" fill="currentColor" stroke="none">ω</text>
+  <line x1="300" y1="30" x2="300" y2="186" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="300" y="208" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">k dᵢ = 1</text>
+  <rect x="70" y="30" width="230" height="156" fill="#2b4b8c" fill-opacity="0.05" stroke="none"/>
+  <text x="84" y="46" fill="currentColor" stroke="none" font-size="11">イオン慣性長より長い波</text>
+  <path d="M70,186 C200,150 300,120 400,80 C460,56 520,40 600,26" stroke-width="2"/>
+  <text x="430" y="54" fill="currentColor" stroke="none" font-size="11">理論の分散</text>
+  <path d="M70,186 C200,160 300,138 400,108 C460,90 520,80 600,72" stroke="#2b4b8c" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="430" y="122" fill="#2b4b8c" stroke="none">粗い格子の hybrid 計算</text>
+  <text x="430" y="139" fill="currentColor" stroke="none" font-size="11">Δx/dᵢ が大きいほどずれる</text>
+  <line x1="220" y1="150" x2="220" y2="138" stroke="#2b4b8c" stroke-width="1"/>
+  <text x="150" y="128" fill="#2b4b8c" stroke="none" font-size="11">長波長にも残る</text>
+</svg>

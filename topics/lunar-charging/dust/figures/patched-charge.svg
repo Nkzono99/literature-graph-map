@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width="1" opacity="0.7">
+    <path d="M200,22 q5,6 0,12 q-5,6 0,12 q5,6 0,12"/>
+    <path d="M560,22 q5,6 0,12 q-5,6 0,12 q5,6 0,12"/>
+  </g>
+  <text x="186" y="34" text-anchor="end" fill="currentColor" stroke="none" font-size="11">UV・電子</text>
+  <g fill="currentColor" fill-opacity="0.14" stroke-width="1.3">
+    <circle cx="180" cy="150" r="44"/><circle cx="460" cy="150" r="44"/>
+    <circle cx="90" cy="168" r="36"/><circle cx="550" cy="168" r="36"/>
+  </g>
+  <circle cx="320" cy="112" r="40" fill="currentColor" fill-opacity="0.14" stroke="#2b4b8c" stroke-width="2"/>
+  <path d="M224,150 L276,150" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.6"/>
+  <g fill="#2b4b8c" stroke="none" font-size="13" text-anchor="middle">
+    <text x="222" y="130">−</text><text x="226" y="146">−</text><text x="222" y="162">−</text>
+    <text x="290" y="138">−</text><text x="296" y="150">−</text><text x="350" y="138">−</text><text x="344" y="150">−</text>
+    <text x="418" y="130">−</text><text x="414" y="146">−</text><text x="418" y="162">−</text>
+  </g>
+  <g stroke-width="1" marker-end="url(#tip)">
+    <path d="M212,118 Q250,100 282,128"/>
+    <path d="M428,118 Q390,100 360,128"/>
+  </g>
+  <text x="250" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">e⁻</text>
+  <text x="392" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">e⁻</text>
+  <line x1="320" y1="68" x2="320" y2="30" stroke="#2b4b8c" stroke-width="2" marker-end="url(#tip-accent)"/>
+  <text x="332" y="46" fill="#2b4b8c" stroke="none">負の面どうしの反発で跳ぶ</text>
+  <text x="320" y="212" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">空隙の壁に再吸収された電子が、大きな負電荷をつくる</text>
+</svg>

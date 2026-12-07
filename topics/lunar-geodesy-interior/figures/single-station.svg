@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M30,60 Q170,40 310,60" stroke-width="1.5"/>
+  <path d="M30,60 Q170,40 310,60 L310,196 L30,196 Z" fill="currentColor" fill-opacity="0.06" stroke="none"/>
+  <path d="M226,46 L234,46 L230,38 Z" fill="currentColor" stroke="none"/>
+  <text x="230" y="30" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">地震計</text>
+  <circle cx="90" cy="150" r="5" fill="currentColor" stroke="none"/>
+  <text x="90" y="176" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">震源</text>
+  <path d="M95,146 Q170,110 226,52" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#tip)"/>
+  <line x1="214" y1="64" x2="242" y2="36" stroke="#2b4b8c" stroke-width="2" marker-start="url(#tip-accent)" marker-end="url(#tip-accent)"/>
+  <text x="250" y="90" fill="#2b4b8c" stroke="none" font-size="12">P波の偏波</text>
+  <text x="250" y="106" fill="#2b4b8c" stroke="none" font-size="11">→ 震源の方向</text>
+
+  <line x1="340" y1="110" x2="610" y2="110" stroke-width="0.6" opacity="0.4"/>
+  <path d="M340,110 L380,110 L384,100 L388,120 L392,104 L396,114 L400,108 L406,112 L414,109 L430,111 L460,110 L470,110 L474,82 L480,136 L486,90 L492,128 L498,98 L504,120 L512,104 L522,116 L534,107 L548,113 L566,109 L590,111 L610,110" stroke-width="1.2"/>
+  <text x="382" y="80" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">P</text>
+  <text x="472" y="64" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">S</text>
+  <g stroke-width="0.8">
+    <line x1="382" y1="150" x2="472" y2="150"/><line x1="382" y1="144" x2="382" y2="156"/><line x1="472" y1="144" x2="472" y2="156"/>
+  </g>
+  <text x="427" y="174" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">S−P時間 → 距離</text>
+  <text x="475" y="200" text-anchor="middle" fill="currentColor" stroke="none" font-size="11" opacity="0.7">一台の記録</text>
+</svg>

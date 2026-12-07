@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <!-- oxide -->
+  <rect x="40" y="170" width="560" height="24" fill="currentColor" fill-opacity="0.1" stroke-width="1"/>
+  <text x="590" y="187" text-anchor="end" fill="currentColor" stroke="none" font-size="11">酸化膜</text>
+  <!-- lines and masks -->
+  <g fill="currentColor" fill-opacity="0.18" stroke-width="1.2">
+    <rect x="120" y="80" width="50" height="90"/>
+    <rect x="230" y="80" width="50" height="90"/>
+    <path d="M340,80 L390,80 L390,170 L356,170 L340,150 Z"/>
+  </g>
+  <g fill="currentColor" fill-opacity="0.34" stroke-width="1.2">
+    <rect x="120" y="64" width="50" height="16"/><rect x="230" y="64" width="50" height="16"/><rect x="340" y="64" width="50" height="16"/>
+  </g>
+  <text x="365" y="54" text-anchor="middle" fill="currentColor" stroke="none">最外の配線</text>
+  <text x="200" y="54" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">密な配線</text>
+  <text x="500" y="120" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">開けた領域</text>
+  <!-- bottom positive charges -->
+  <g fill="currentColor" stroke="none" font-size="14" text-anchor="middle">
+    <text x="186" y="166">+</text><text x="214" y="166">+</text><text x="292" y="166">+</text><text x="314" y="166">+</text>
+  </g>
+  <!-- deflected ion and notch -->
+  <path d="M306,26 L306,112 Q310,146 336,158" stroke="#2b4b8c" stroke-width="1.8" marker-end="url(#tip-accent)"/>
+  <text x="296" y="40" text-anchor="end" fill="#2b4b8c" stroke="none" font-size="11">イオン</text>
+  <path d="M340,150 L356,170" stroke="#2b4b8c" stroke-width="2.5"/>
+  <line x1="358" y1="160" x2="424" y2="156" stroke-width="0.8" opacity="0.7"/>
+  <text x="430" y="160" fill="#2b4b8c" stroke="none">ノッチ（内側壁の根元）</text>
+  <text x="250" y="214" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">溝底の正電荷がイオンを側壁へ曲げる（概念図）</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 212" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="tip-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <text x="165" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">均質な天井</text>
+  <path d="M30,40 L300,40 L300,180 L30,180 Z M80,180 L80,130 L250,130 L250,180 Z" fill-rule="evenodd" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+  <line x1="30" y1="40" x2="300" y2="40" stroke-width="1.5"/>
+  <path d="M80,180 L80,130 L250,130 L250,180" stroke-width="1.5"/>
+  <path d="M165,130 L160,116 L169,102 L161,86 L168,70 L162,54 L166,40" stroke-width="1.6"/>
+  <text x="165" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">空洞</text>
+  <text x="165" y="202" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">亀裂が地表まで抜ける</text>
+
+  <text x="475" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-weight="600">弱い層を挟む天井</text>
+  <path d="M340,40 L610,40 L610,180 L340,180 Z M390,180 L390,130 L560,130 L560,180 Z" fill-rule="evenodd" fill="currentColor" fill-opacity="0.12" stroke="none"/>
+  <rect x="340" y="80" width="270" height="16" fill="#2b4b8c" fill-opacity="0.18" stroke="none"/>
+  <g stroke="#2b4b8c" stroke-width="0.8"><line x1="340" y1="80" x2="610" y2="80"/><line x1="340" y1="96" x2="610" y2="96"/></g>
+  <line x1="340" y1="40" x2="610" y2="40" stroke-width="1.5"/>
+  <path d="M390,180 L390,130 L560,130 L560,180" stroke-width="1.5"/>
+  <path d="M475,130 L470,116 L478,104 L474,96" stroke-width="1.6"/>
+  <g stroke="#2b4b8c" stroke-width="1.2" marker-end="url(#tip-accent)">
+    <line x1="462" y1="88" x2="404" y2="88"/><line x1="488" y1="88" x2="546" y2="88"/>
+  </g>
+  <text x="475" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">空洞</text>
+  <text x="475" y="66" text-anchor="middle" fill="#2b4b8c" stroke="none" font-size="12">弱層で荷重が横へ分散</text>
+  <text x="475" y="202" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">亀裂の進展が止まる</text>
+</svg>

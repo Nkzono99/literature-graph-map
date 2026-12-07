@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" font-size="13" fill="none" stroke="currentColor">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor" stroke="none"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2b4b8c" stroke="none"/>
+    </marker>
+  </defs>
+  <circle cx="320.0" cy="118.0" r="88.0" stroke-width="1.5" fill="currentColor" fill-opacity="0.04"/>
+  <circle cx="320.0" cy="30.0" r="7.0" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+  <circle cx="320.0" cy="206.0" r="7.0" fill="currentColor" fill-opacity="0.35" stroke="none"/>
+  <polygon points="345.1,202.7 355.1,206.7 357.1,196.7 347.1,192.7" fill="currentColor" stroke="none"/>
+  <path d="M350.1,200.7 Q347.0,212.2 338.3,204.1" stroke-width="1"/>
+  <path d="M338.3,204.1 Q334.5,214.9 327.7,205.7" stroke-width="1"/>
+  <path d="M327.7,205.7 Q325.1,215.9 321.5,206.0" stroke-width="1"/>
+  <path d="M350.1,200.7 Q374.0,211.5 376.6,185.4" stroke="#2b4b8c" stroke-width="1.4"/>
+  <path d="M376.6,185.4 Q405.7,183.7 399.8,155.2" stroke="#2b4b8c" stroke-width="1.4"/>
+  <path d="M399.8,155.2 Q425.4,141.4 408.0,118.0" stroke="#2b4b8c" stroke-width="1.4"/>
+  <path d="M408.0,118.0 Q425.4,94.6 399.8,80.8" stroke="#2b4b8c" stroke-width="1.4"/>
+  <path d="M399.8,80.8 Q405.7,52.3 376.6,50.6" stroke="#2b4b8c" stroke-width="1.4"/>
+  <path d="M376.6,50.6 Q372.4,23.5 347.2,34.3" stroke="#2b4b8c" stroke-width="1.4"/>
+  <path d="M347.2,34.3 Q338.8,11.6 323.1,30.1" stroke="#2b4b8c" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+  <text x="306.0" y="26.0" text-anchor="end" fill="currentColor" stroke="none" font-size="12">北極の永久影</text>
+  <text x="308.0" y="226.0" text-anchor="end" fill="currentColor" stroke="none" font-size="12">南極の永久影</text>
+  <text x="364.1" y="218.7" fill="currentColor" stroke="none" font-size="12">高緯度の着陸地点</text>
+  <text x="470.0" y="110.0" fill="#2b4b8c" stroke="none" font-size="12">跳躍を重ねて</text>
+  <text x="470.0" y="127.0" fill="#2b4b8c" stroke="none" font-size="12">北極まで届く</text>
+</svg>

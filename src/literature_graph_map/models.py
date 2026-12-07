@@ -247,13 +247,34 @@ class Survey(Model):
     reviewed_at: date | None = None
 
 
+class ReviewFigure(Model):
+    """A schematic SVG stored beside topic.yaml and shown after one of the section's paragraphs."""
+
+    file: Annotated[str, Field(pattern=r"^figures/[a-z0-9][a-z0-9-]*\.svg$")]
+    caption: Text
+    after: int | None = Field(default=None, ge=1)
+
+
 class ReviewSection(Model):
     heading: Text
     paragraphs: list[Text] = Field(min_length=1)
+    figures: list[ReviewFigure] | None = None
+
+    @model_validator(mode="after")
+    def figure_positions(self) -> Self:
+        if any(f.after is not None and f.after > len(self.paragraphs) for f in self.figures or []):
+            raise ValueError("a figure must follow one of the section's paragraphs")
+        return self
 
 
 class Overview(Model):
     review: list[ReviewSection] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def no_figures(self) -> Self:
+        if any(section.figures for section in self.review):
+            raise ValueError("figures are supported in topic reviews only")
+        return self
 
 
 class LineageStep(Model):
@@ -334,7 +355,11 @@ class Topic(Model):
         milestones = [step.paper_id for track in self.lineage for step in track.steps]
         if len(set(milestones)) != len(milestones) or not set(milestones) <= set(papers):
             raise ValueError("lineage steps must reference distinct papers in the topic's list")
-        paragraphs = [*self.synopsis, *(p for s in self.review for p in s.paragraphs)]
+        paragraphs = [
+            *self.synopsis,
+            *(p for s in self.review for p in s.paragraphs),
+            *(f.caption for s in self.review for f in s.figures or []),
+        ]
         for paragraph in paragraphs:
             if not set(PAPER_CITATION.findall(paragraph)) <= set(papers):
                 raise ValueError("review citations must appear in the topic's paper list")

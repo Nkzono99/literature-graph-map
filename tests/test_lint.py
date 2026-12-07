@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from literature_graph_map.cli import main
-from literature_graph_map.lint import plain_author_gaps, review_citation_gaps, summary_gaps
+from literature_graph_map.lint import plain_author_gaps, summary_gaps, uncited_entries
 from literature_graph_map.models import (
     Comparison,
     ComparisonAxis,
@@ -20,7 +20,7 @@ from literature_graph_map.storage import MapError, write_files
 
 
 def test_lint_reports_all_entries_without_an_overview(snapshot):
-    gaps = review_citation_gaps(snapshot)
+    gaps = uncited_entries(snapshot)
     assert [gap["paper_id"] for gap in gaps] == list(snapshot.works)
     assert gaps[0] == {
         "topic_id": "demo",
@@ -46,14 +46,14 @@ def test_only_inline_paragraph_citations_count(snapshot):
         )
     ]
     topic.reading_notes = ["補足 [@P000004]"]
-    assert [gap["paper_id"] for gap in review_citation_gaps(snapshot)] == ["P000003", "P000004"]
+    assert [gap["paper_id"] for gap in uncited_entries(snapshot)] == ["P000003", "P000004"]
 
 
 def test_synopsis_citations_do_not_count_toward_review_coverage(snapshot):
     topic = snapshot.topics["demo"]
     topic.synopsis = ["全体像 [@P000001][@P000002]。"]
     topic.review = [ReviewSection(heading="論点", paragraphs=["詳説 [@P000001][@P000003]。"])]
-    assert [gap["paper_id"] for gap in review_citation_gaps(snapshot)] == ["P000002", "P000004"]
+    assert [gap["paper_id"] for gap in uncited_entries(snapshot)] == ["P000002", "P000004"]
 
 
 def test_plain_author_names_are_reported_in_synopsis_and_comparisons(snapshot):
@@ -90,21 +90,21 @@ def test_citations_are_checked_separately_for_each_nested_topic(snapshot):
     child.public = False
     snapshot.topics["child"] = child
     snapshot.paths["child"] = Path("topics/demo/nested")
-    gaps = review_citation_gaps(snapshot)
+    gaps = uncited_entries(snapshot)
     assert len(gaps) == 4
     assert all(gap["path"] == "topics/demo/nested/topic.yaml" for gap in gaps)
-    assert review_citation_gaps(snapshot, "demo") == []
+    assert uncited_entries(snapshot, "demo") == []
 
 
 def test_empty_category_has_no_citation_gaps(snapshot):
     snapshot.topics["category"] = Topic(topic_id="category", title="分類", question="入口")
     snapshot.paths["category"] = Path("topics/category")
     snapshot.topics["demo"].navigation.parent = "category"
-    assert review_citation_gaps(snapshot, "category") == []
+    assert uncited_entries(snapshot, "category") == []
 
 
 @pytest.mark.parametrize("complete", [False, True])
-def test_cli_json_status_and_read_only_operation(tmp_path, snapshot, capsys, complete):
+def test_uncited_works_are_informational(tmp_path, snapshot, capsys, complete):
     if complete:
         snapshot.topics["demo"].review = [
             ReviewSection(
@@ -116,12 +116,16 @@ def test_cli_json_status_and_read_only_operation(tmp_path, snapshot, capsys, com
     write_files(repo, snapshot.source_files(repo))
     before = {path: path.read_bytes() for path in repo.rglob("*") if path.is_file()}
     private = tmp_path / "private"
-    status = main(["--repo", str(repo), "--private-dir", str(private), "lint", "demo", "--json"])
+    args = ["--repo", str(repo), "--private-dir", str(private), "lint", "demo", "--json"]
+    assert main(args) == 0
     output = json.loads(capsys.readouterr().out)
-    assert status == (0 if complete else 1)
     assert output["topics_checked"] == 1
-    assert output["missing_count"] == (0 if complete else 4)
-    assert len(output["missing_citations"]) == output["missing_count"]
+    assert output["missing_count"] == 0
+    assert output["uncited"] == []
+    assert main(args + ["--uncited"]) == 0
+    output = json.loads(capsys.readouterr().out)
+    assert output["missing_count"] == 0
+    assert len(output["uncited"]) == (0 if complete else 4)
     assert output["missing_summaries"] == []
     assert before == {path: path.read_bytes() for path in repo.rglob("*") if path.is_file()}
     assert not private.exists()
@@ -131,10 +135,12 @@ def test_cli_json_status_and_read_only_operation(tmp_path, snapshot, capsys, com
 def test_cli_text_and_unknown_topic(tmp_path, snapshot, capsys):
     write_files(tmp_path, snapshot.source_files(tmp_path))
     args = ["--repo", str(tmp_path), "lint"]
-    assert main(args) == 1
+    assert main(args) == 0
+    assert "未引用" not in capsys.readouterr().out
+    assert main(args + ["--uncited"]) == 0
     output = capsys.readouterr()
-    assert "topics/demo/topic.yaml: review: 未引用 P000001 / 1 2001" in output.out
-    assert "1テーマ / 未引用4件" in output.out
+    assert "topics/demo/topic.yaml: review: 参考・未引用 P000001 / 1 2001" in output.out
+    assert "1テーマ / 4件" in output.out
     assert main(args + ["unknown"]) == 1
     assert "unknown topic: unknown" in capsys.readouterr().err
 
@@ -222,8 +228,7 @@ def test_cli_reports_summary_gaps_even_when_every_paper_is_cited(tmp_path, snaps
     args = ["--repo", str(repo), "--private-dir", str(private), "lint", "demo"]
     assert main(args + ["--json"]) == 1
     output = json.loads(capsys.readouterr().out)
-    assert output["missing_count"] == (4 if cited else 8)
-    assert len(output["missing_citations"]) == (0 if cited else 4)
+    assert output["missing_count"] == 4
     assert len(output["missing_summaries"]) == 4
     assert output["missing_summaries"][-1]["reason"] == "placeholder"
     assert main(args) == 1
@@ -295,7 +300,7 @@ def test_cli_reports_plain_author_names(tmp_path, snapshot, capsys):
     args = ["--repo", str(tmp_path), "lint", "demo"]
     assert main(args + ["--json"]) == 1
     output = json.loads(capsys.readouterr().out)
-    assert output["missing_count"] == 1 and output["missing_citations"] == []
+    assert output["missing_count"] == 1 and output["uncited"] == []
     assert output["plain_author_names"][0]["text"] == "Example et al. (2001)"
     assert main(args) == 1
     text = capsys.readouterr().out

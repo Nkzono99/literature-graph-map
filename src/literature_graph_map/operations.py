@@ -263,6 +263,9 @@ def public_snapshot(snapshot: Snapshot) -> Snapshot:
         topics=topics,
         paths={key: snapshot.paths[key] for key in topics},
     )
+    result.figures = {
+        path: snapshot.figures[path] for key in topics for path in result.figure_paths(key)
+    }
     result.validate()
     return result
 

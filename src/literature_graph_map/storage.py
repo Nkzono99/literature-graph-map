@@ -90,6 +90,15 @@ class Snapshot:
     topics: dict[str, Topic] = field(default_factory=dict)
     paths: dict[str, Path] = field(default_factory=dict)
     overview: Overview | None = None
+    # Schematic SVGs keyed by their repository-relative path (topic directory / figures/*.svg).
+    figures: dict[Path, str] = field(default_factory=dict)
+
+    def figure_paths(self, key: str) -> list[Path]:
+        return [
+            self.paths[key] / figure.file
+            for section in self.topics[key].review
+            for figure in section.figures or []
+        ]
 
     def validate(self) -> None:
         if self.overview is not None:
@@ -139,6 +148,12 @@ class Snapshot:
                     raise MapError("topic parent cycle")
                 ancestors.add(parent)
                 parent = self.topics[parent].navigation.parent
+            for path in self.figure_paths(topic.topic_id):
+                if path not in self.figures:
+                    raise MapError(f"{topic.topic_id}: missing figure {path.as_posix()}")
+                problems = svg_issues(self.figures[path])
+                if problems:
+                    raise MapError(f"{path.as_posix()}: unsafe SVG ({', '.join(problems)})")
             for entry in topic.entries:
                 if entry.paper_id not in self.works:
                     raise MapError(f"{topic.topic_id}: unknown paper {entry.paper_id}")
@@ -174,6 +189,11 @@ class Snapshot:
                 repo / self.paths[key] / "topic.yaml": yaml_text(topic)
                 for key, topic in sorted(self.topics.items())
             },
+            **{
+                repo / path: self.figures[path]
+                for key in sorted(self.topics)
+                for path in self.figure_paths(key)
+            },
         }
 
 
@@ -200,6 +220,11 @@ def load(repo: Path) -> Snapshot:
                 raise MapError(f"duplicate topic ID: {topic.topic_id}")
             snapshot.topics[topic.topic_id] = topic
             snapshot.paths[topic.topic_id] = path.parent.relative_to(repo.resolve())
+            for figure_path in snapshot.figure_paths(topic.topic_id):
+                source = inside(repo, repo / figure_path)
+                if not source.is_file():
+                    raise MapError(f"{topic.topic_id}: missing figure {figure_path.as_posix()}")
+                snapshot.figures[figure_path] = source.read_text(encoding="utf-8-sig")
     snapshot.validate()
     return snapshot
 
@@ -216,6 +241,26 @@ FORBIDDEN_TEXT = [
     ),
     (r"(?i)(?:(?<![a-z0-9])[a-z]:[\\/]|file://|/Users/|/home/|/tmp/|\\\\[a-z0-9])", "local path"),
 ]
+
+
+SVG_FORBIDDEN = [
+    (r"(?i)<\s*script", "script"),
+    (r"(?i)<\s*foreignObject", "foreignObject"),
+    (r"(?i)<\s*style", "style element"),
+    (r"(?i)<\s*(?:image|iframe|object|embed)\b", "external content"),
+    (r"<!(?:DOCTYPE|ENTITY)", "DOCTYPE or entity"),
+    (r"(?i)\son[a-z]+\s*=", "event handler"),
+    (r"(?:xlink:)?href\s*=\s*[\"'](?!#)", "link outside the figure"),
+    (r"url\(\s*(?!#)", "external url()"),
+    (r"(?i)javascript:", "javascript URL"),
+]
+
+
+def svg_issues(text: str) -> list[str]:
+    """Figures are inlined into pages, so only self-contained drawings are accepted."""
+    body = re.sub(r"^\s*(?:<\?xml[^>]*\?>\s*)?(?:<!--.*?-->\s*)*", "", text, flags=re.S)
+    issues = [] if body.startswith("<svg") else ["must start with <svg>"]
+    return issues + [label for pattern, label in SVG_FORBIDDEN if re.search(pattern, text)]
 
 
 def publication_issues(text: str) -> list[str]:
@@ -238,6 +283,7 @@ def publication_files(repo: Path) -> list[str]:
                 (path == repo / "data" / "works.jsonl")
                 if name == "data"
                 else path.name in {"topic.yaml", "README.md"}
+                or (path.suffix == ".svg" and path.parent.name == "figures")
             )
             if not permitted:
                 issues.append(f"unexpected file in publication data: {path.relative_to(repo)}")

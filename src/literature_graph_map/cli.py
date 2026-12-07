@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 from pydantic import ValidationError
 
-from .lint import plain_author_gaps, review_citation_gaps, summary_gaps
+from .lint import plain_author_gaps, summary_gaps, uncited_entries
 from .models import Overview, Topic, Work
 from .operations import (
     add_seeds,
@@ -76,10 +76,15 @@ def parser() -> argparse.ArgumentParser:
         "--public", action="store_true", help="公開対象フィールドと生成内容の漏えい検査も行う"
     )
     lint = commands.add_parser(
-        "lint", help="研究の概観の引用漏れ、文献の要点漏れ、平文の著者名を検出"
+        "lint", help="文献の要点漏れと平文の著者名を検出し、求めに応じて概観で未引用の文献を示す"
     )
     lint.add_argument("topic_id", nargs="?", help="省略時は入れ子を含む全テーマと概観を検査")
     lint.add_argument("--json", action="store_true", help="検査結果をJSONで出力")
+    lint.add_argument(
+        "--uncited",
+        action="store_true",
+        help="概観本文で引用していない文献を参考として表示（終了コードには影響しない）",
+    )
     readme = commands.add_parser("readme", help="READMEの収録テーマ一覧を正本から生成")
     readme.add_argument(
         "--check", action="store_true", help="書き換えずに、一覧が最新かどうかだけ確認"
@@ -100,7 +105,7 @@ def parser() -> argparse.ArgumentParser:
 
 def run_lint(args: argparse.Namespace, repo: Path) -> int:
     snapshot = load(repo)
-    gaps = review_citation_gaps(snapshot, args.topic_id)
+    uncited = uncited_entries(snapshot, args.topic_id) if args.uncited else []
     summaries = summary_gaps(snapshot, args.topic_id)
     names = plain_author_gaps(snapshot, args.topic_id)
     count = len(snapshot.topics) if args.topic_id is None else 1
@@ -109,21 +114,15 @@ def run_lint(args: argparse.Namespace, repo: Path) -> int:
             json_text(
                 {
                     "topics_checked": count,
-                    "missing_count": len(gaps) + len(summaries) + len(names),
-                    "missing_citations": gaps,
+                    "missing_count": len(summaries) + len(names),
                     "missing_summaries": summaries,
                     "plain_author_names": names,
+                    "uncited": uncited,
                 }
             ),
             end="",
         )
     else:
-        for gap in gaps:
-            print(
-                f"{gap['path']}: review: 未引用 {gap['paper_id']}"
-                f" / {gap['citation']} / {gap['title']}"
-            )
-        print(f"概観の引用検査: {count}テーマ / 未引用{len(gaps)}件")
         for gap in summaries:
             reason = "未記入" if gap["reason"] == "missing" else "仮置きの文言"
             print(
@@ -138,7 +137,14 @@ def run_lint(args: argparse.Namespace, repo: Path) -> int:
                 " / [@P000000]の引用に置き換える"
             )
         print(f"著者名の検査: {count}テーマ / 平文の著者名{len(names)}件")
-    return 1 if gaps or summaries or names else 0
+        if args.uncited:
+            for gap in uncited:
+                print(
+                    f"{gap['path']}: review: 参考・未引用 {gap['paper_id']}"
+                    f" / {gap['citation']} / {gap['title']}"
+                )
+            print(f"概観で未引用の文献（参考）: {count}テーマ / {len(uncited)}件")
+    return 1 if summaries or names else 0
 
 
 def run(args: argparse.Namespace) -> int:

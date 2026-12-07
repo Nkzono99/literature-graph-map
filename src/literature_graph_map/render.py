@@ -1,5 +1,6 @@
 """Build the public HTML site from the canonical literature data."""
 
+import html
 import os
 import re
 import shutil
@@ -10,7 +11,17 @@ from urllib.parse import quote, unquote
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
-from .models import PAPER_CITATION, TOPIC_CITATION, Entry, Evidence, Reading, Topic, Work, reading
+from .models import (
+    PAPER_CITATION,
+    TOPIC_CITATION,
+    Entry,
+    Evidence,
+    Reading,
+    ReviewFigure,
+    Topic,
+    Work,
+    reading,
+)
 from .storage import MapError, Snapshot, inside, write_files
 
 DISCLAIMER = (
@@ -238,6 +249,24 @@ def review_paragraph(text: str, citations: dict[str, str]) -> Markup:
     )
 
 
+SVG_ID = re.compile(r'\bid="([^"]+)"')
+
+
+def review_figure(figure: ReviewFigure, svg: str, citations: dict[str, str], key: str) -> Markup:
+    """Inline a schematic SVG; ids get a per-figure prefix so several figures share a page."""
+    for name in SVG_ID.findall(svg):
+        svg = svg.replace(f'"#{name}"', f'"#{key}-{name}"')
+        svg = svg.replace(f"url(#{name})", f"url(#{key}-{name})")
+    svg = SVG_ID.sub(lambda match: f'id="{key}-{match[1]}"', svg)
+    svg = re.sub(r"^\s*<\?xml[^>]*\?>\s*", "", svg).strip()
+    if "role=" not in svg.partition(">")[0]:
+        label = PAPER_CITATION.sub(lambda match: citations[match[1]], figure.caption)
+        svg = svg.replace("<svg", f'<svg role="img" aria-label="{html.escape(label)}"', 1)
+    return Markup('<figure class="review-figure">{}<figcaption>{}</figcaption></figure>').format(
+        Markup(svg), review_paragraph(figure.caption, citations)
+    )
+
+
 def overview_paragraph(text: str, topics: dict[str, dict]) -> Markup:
     return Markup("").join(
         link(topics[part]["title"], topics[part]["url"]) if index % 2 else part
@@ -405,7 +434,12 @@ def topic_page(topic: Topic, snapshot: Snapshot) -> str:
         navigation=navigation,
         subtree_count=len(subtree_papers),
         paper_topics=paper_topics,
+        figures={figure: snapshot.figures[path / figure] for figure in _figure_files(topic)},
     )
+
+
+def _figure_files(topic: Topic) -> set[str]:
+    return {figure.file for section in topic.review for figure in section.figures or []}
 
 
 def index_page(snapshot: Snapshot) -> str:
@@ -436,6 +470,7 @@ TEMPLATES.globals.update(
     authors=authors_label,
     title_url=title_url,
     review_paragraph=review_paragraph,
+    review_figure=review_figure,
     overview_paragraph=overview_paragraph,
 )
 

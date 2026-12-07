@@ -1,4 +1,4 @@
-"""Find missing overview citations, unfinished summary items, and unlinked author names."""
+"""Find unfinished summary items and unlinked author names; list works the review leaves uncited."""
 
 import re
 
@@ -32,7 +32,8 @@ def _topic_ids(snapshot: Snapshot, topic_id: str | None) -> list[str]:
     return [topic_id] if topic_id is not None else sorted(snapshot.topics)
 
 
-def review_citation_gaps(snapshot: Snapshot, topic_id: str | None = None) -> list[dict[str, str]]:
+def uncited_entries(snapshot: Snapshot, topic_id: str | None = None) -> list[dict[str, str]]:
+    """Listed works that the review prose does not cite: a reference, not a defect."""
     labels = citation_labels(snapshot.works)
     gaps = []
     for key in _topic_ids(snapshot, topic_id):

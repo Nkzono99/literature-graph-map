@@ -32,7 +32,12 @@
     {% for section in topic.review %}
     <section aria-labelledby="review-section-{{ loop.index }}">
       <h3 id="review-section-{{ loop.index }}">{{ section.heading }}</h3>
-      {% for paragraph in section.paragraphs %}<p>{{ review_paragraph(paragraph, citations) }}</p>{% endfor %}
+      {% set section_index = loop.index %}
+      {% for paragraph in section.paragraphs %}
+      <p>{{ review_paragraph(paragraph, citations) }}</p>
+      {% set paragraph_index = loop.index %}
+      {% for figure in section.figures or [] %}{% if (figure.after or section.paragraphs | length) == paragraph_index %}{{ review_figure(figure, figures[figure.file], citations, "fig-" ~ section_index ~ "-" ~ loop.index) }}{% endif %}{% endfor %}
+      {% endfor %}
     </section>
     {% endfor %}
   </div>

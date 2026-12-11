@@ -45,14 +45,17 @@ review:
   - file: figures/dust-heights.svg
     caption: ダストを調べた高さの範囲。地平線光は地表近くの粒子雲（[@P000019]）、LDEXは高度3 km以上の軌道上（[@P000039]、[@P000390]）を見ており、その間をつなぐ供給率と離脱条件が残る。縦軸は対数の目安。
     after: 2
-- heading: 電荷は表面の下と、探査機器にも及ぶ
+- heading: 表面の下にたまる電荷は、絶縁破壊と風化の候補になる
   paragraphs:
-  - 永久影の低温レゴリスでは導電率が低く、GCRやSEPが沈着させた電荷が逃げにくい。[@P000310]は一次元モデルで内部電場が絶縁破壊の閾値に達しうることを予測し、[@P000311]、[@P000312]は破壊による細粒化・溶融・蒸発を風化の過程として評価した。[@P000313]は破壊で露出した酸素と太陽風由来の水素から水ができる過程を分子動力学で調べ、[@P000057]は入射粒子が地下に残す電荷を表面の電流収支へつなぐ定式化を整理した。いずれもモデルによる予測で、永久影での直接観測は残る。
-  - 探査機と月面機器では、同じ電荷と力の関係を設計の側から扱う。[@P000024]は月ウェイクでの宇宙機電位を計算し、非熱的な分布を扱う月専用モデルを提案した。[@P000054]は自然環境による帯電と摩擦帯電を一つの設計課題として整理した。付着ダストの除去には、電極の電場で粒子を動かすEDS（[@P000028]）、イオン中和と再帯電による回収（[@P000049]）、VUVを併用する電子ビーム（[@P000164]）があり、子テーマの月探査の帯電リスク・除塵技術で方式を比べる。
+  - 永久影の低温レゴリスでは導電率が低く、GCRやSEPが沈着させた電荷が逃げにくい。[@P000310]は一次元モデルで内部電場が絶縁破壊の閾値に達しうることを予測し、[@P000617]は電荷の沈着と伝導による散逸を連立させて、SEPが特定の深さに強い電場をつくる深さ分布を求めた。[@P000311]、[@P000312]は破壊による細粒化・溶融・蒸発を風化の過程として評価し、[@P000741]はその寄与を永久影から全球のレゴリスへ広げた。[@P000313]は破壊で露出した酸素と太陽風由来の水素から水ができる過程を分子動力学で調べ、[@P000057]は入射粒子が地下に残す電荷を表面の電流収支へつなぐ定式化を整理した。
+  - 実験と再検討は、これらの予測の前提を問い直している。[@P000738]はケイ酸塩への電子照射で破壊による溝・穴・溶融物を生じさせ、鉄の多い鉱物ほど破壊しにくいことから、組成による風化の差を検証の手がかりに挙げた。[@P000739]は、中和の不十分な高フルエンスの照射そのものが破壊を起こしうるとして、従来の照射実験の解釈を見直した。[@P000737]は、放出の測定が内部で再配置された電荷の位置を決めないことなどを挙げ、微視的な過程から保持電荷と内部電場を導く根拠を整理し直した。照射の履歴では、磁気圏尾部の中でもSEPが月面へ届く観測（[@P000744]）があり、尾部による遮蔽を仮定した予測は条件を見直す必要がある。永久影での直接観測は残る。
   figures:
   - file: figures/deep-charging.svg
     caption: 永久影のレゴリス内部の帯電。透過力の異なる電子と陽子が別の深さに電荷層をつくり、導電率が低いと層の間の電場が蓄積する（[@P000310]）。概念図で、層の深さは定性的なもの。
     after: 1
+- heading: 探査機器も、同じ電荷と力の関係を設計で扱う
+  paragraphs:
+  - 探査機と月面機器では、同じ電荷と力の関係を設計の側から扱う。[@P000024]は月ウェイクでの宇宙機電位を計算し、非熱的な分布を扱う月専用モデルを提案した。[@P000054]は自然環境による帯電と摩擦帯電を一つの設計課題として整理した。付着ダストの除去には、電極の電場で粒子を動かすEDS（[@P000028]）、イオン中和と再帯電による回収（[@P000049]）、VUVを併用する電子ビーム（[@P000164]）があり、子テーマの月探査の帯電リスク・除塵技術で方式を比べる。
 comparisons: []
 lineage:
 - title: 電流収支から空間構造へ
@@ -108,6 +111,7 @@ scope:
   - 観測・宇宙環境
   - 極域・クレーター・空洞
   - ダスト・材料・静電輸送
+  - レゴリス内部の帯電と絶縁破壊
   - 帯電リスク・除塵技術
   exclude: []
 navigation:
@@ -130,6 +134,8 @@ groups:
   title: 極域・クレーター・空洞
 - id: grain-charging
   title: ダスト・材料・静電輸送
+- id: deep-charging
+  title: 内部帯電・絶縁破壊風化
 - id: engineering
   title: 帯電リスク・除塵技術
 entries:
@@ -145,9 +151,6 @@ entries:
 - paper_id: P000004
   group: environment
   role: 日照域の強い負帯電
-- paper_id: P000005
-  group: grain-charging
-  role: 単粒子の光電子効率と推定収率
 - paper_id: P000006
   group: environment
   role: SEP時の極端な帯電
@@ -160,21 +163,12 @@ entries:
 - paper_id: P000009
   group: grain-charging
   role: 空隙の電子再吸収
-- paper_id: P000010
-  group: grain-charging
-  role: 粒子間電場と導電性
 - paper_id: P000011
   group: photoelectron-sheath
   role: 半解析解とPIC
 - paper_id: P000012
   group: topography
   role: 深い空洞の正帯電
-- paper_id: P000013
-  group: grain-charging
-  role: 単粒子と基板の隙間
-- paper_id: P000014
-  group: grain-charging
-  role: 光とプラズマの同時照射
 - paper_id: P000015
   group: topography
   role: 空洞寸法とシース厚
@@ -191,12 +185,6 @@ entries:
     question: 太陽風・磁気圏尾部中の月面電位は、SIDE観測と先行理論からどこまで定まり、近地表シースの電場へどう結び付くか。
     method: SIDEの電圧走査共鳴と終端の低エネルギーイオンから電位を推定し、先行研究を比較。電場は電位と仮定した遮蔽長から概算。
     contribution: 太陽風中の昼側約+10 VとApollo 15午後の約+18 V、終端の負電位を整理し、昼側外向き・終端内向きの電場像を示した。遠夜側は条件付き推測。
-- paper_id: P000030
-  group: photoelectron-sheath
-  role: 光電子シースの室内計測
-- paper_id: P000033
-  group: photoelectron-sheath
-  role: 昼側の非単調シース
 - paper_id: P000036
   group: photoelectron-sheath
   role: ARTEMISの電子・イオン観測とPICの比較
@@ -231,9 +219,6 @@ entries:
 - paper_id: P000055
   group: photoelectron-sheath
   role: イオン温度と光電子シース
-- paper_id: P000018
-  group: environment
-  role: Apollo 14の月面粒子観測
 - paper_id: P000023
   group: environment
   role: プラズマ環境による全球の帯電分布
@@ -247,9 +232,6 @@ entries:
 - paper_id: P000027
   group: environment
   role: "SEP時の高エネルギー陽子・二次電子を含む予測と限界"
-- paper_id: P000032
-  group: environment
-  role: 月面電磁場観測の計画
 - paper_id: P000034
   group: environment
   role: 日照面負電位と非単調シースの条件付き遠隔観測
@@ -257,55 +239,6 @@ entries:
     question: 探査機電位を補正した電子反射と放出ビームから、月面から8,000 km以上離れた位置でも日照面の帯電を定量化できるか。
     method: 2010年3月28日の磁気圏尾部フライバイでARTEMIS-P2のESA電子分布、FGM磁場、EFI探査機電位を使用。入射成分で規格化した上下方向分布に、探査機電位で補正した損失円錐と放出ビームを最小二乗で同時に合わせ、表面電位と磁場比を推定した。表面電位と経路上最低電位を等しいと仮定した。
     contribution: ローブで−30〜−60 V、プラズマシートの約07:27 UTの短い接続区間で−180〜−450 Vを推定した。入射電子電流が予想光電子電流よりローブで2桁以上、プラズマシートで約2桁小さいのに負電位が現れ、日照面上の非単調シースの解釈を支持した。プラズマシート後半は磁力線曲率により夜側接続を排除できない。
-- paper_id: P000041
-  group: environment
-  role: ローブ中の高エネルギー光電子と正電位の経験モデル
-  summary:
-    question: 磁気圏尾部ローブの弱い地殻磁場を持つ日照月面で、高エネルギー光電子の放出は太陽放射とどう対応し、流入電子との釣り合いが正電位をどう決めるか。
-    method: ARTEMISの粒子・磁場・探査機電位を用い、一事例のイオン静電反射から表面電位を制約して光電子の表面エネルギーを補正。2011年7月～2016年9月の2機の829スペクトルをFISMの1–5
-      nm光子流束と比較し、既報Apolloスペクトルとの比較も含む経験式を電流釣り合いへ組み込んだ。
-    contribution: 観測80–300 eV電子と1–5 nm光子の相関0.77、平均フラックス比5.0×10⁻³（2標準偏差1.6×10⁻³）を示した。一事例のUMはイオン反射で+15～25
-      V、経験モデルで+22～41 Vとなり、流入電子を固定した光子流束10倍の例では+70～98 Vを予測した。
-  evidence_by_item:
-    question:
-    - paper_id: P000041
-      version_id: V1
-      url: https://doi.org/10.1002/2017GL073419
-      source_type: full_text
-      locator: PDF pp.1–2、§1、Fig.1
-      checked_at: '2026-10-11'
-    method:
-    - paper_id: P000041
-      version_id: V1
-      url: https://doi.org/10.1002/2017GL073419
-      source_type: full_text
-      locator: PDF pp.3–4、§2.1、Fig.2h–k
-      checked_at: '2026-10-11'
-    - paper_id: P000041
-      version_id: V1
-      url: https://doi.org/10.1002/2017GL073419
-      source_type: full_text
-      locator: PDF pp.4–5、§2.2、Fig.3a–b
-      checked_at: '2026-10-11'
-    - paper_id: P000041
-      version_id: V1
-      url: https://doi.org/10.1002/2017GL073419
-      source_type: full_text
-      locator: PDF pp.5–6、§3、式1–5
-      checked_at: '2026-10-11'
-    contribution:
-    - paper_id: P000041
-      version_id: V1
-      url: https://doi.org/10.1002/2017GL073419
-      source_type: full_text
-      locator: PDF pp.4–5、§2.2、Fig.3a–b
-      checked_at: '2026-10-11'
-    - paper_id: P000041
-      version_id: V1
-      url: https://doi.org/10.1002/2017GL073419
-      source_type: full_text
-      locator: PDF p.6、§3–4、Fig.3c
-      checked_at: '2026-10-11'
 - paper_id: P000045
   group: environment
   role: 低密度で顕在化する微小隕石衝突電流
@@ -337,15 +270,6 @@ entries:
         §3, Eq.1 PDF p.5, §3, Fig.3a–b PDF pp.5–6, §3, Fig.3c–d PDF pp.6–7, §3, Fig.3d
         PDF p.7, §3, Fig.4 PDF pp.5–7, §3, Figs.3–4
       checked_at: '2026-10-13'
-- paper_id: P000046
-  group: environment
-  role: 観測データからの宇宙天気条件
-- paper_id: P000051
-  group: environment
-  role: ローブ中の地殻磁場と相対電位
-- paper_id: P000056
-  group: environment
-  role: ROLSESの設計と初期観測の制約
 - paper_id: P000031
   group: topography
   role: 実地形によるプラズマ遮蔽
@@ -358,73 +282,20 @@ entries:
 - paper_id: P000019
   group: grain-charging
   role: 地平線光と明暗境界の帯電モデル
-- paper_id: P000021
-  group: grain-charging
-  role: 月試料と模擬粒子の帯電
 - paper_id: P000022
   group: grain-charging
   role: ダスト噴水モデル
-- paper_id: P000026
-  group: grain-charging
-  role: プラズマ中のダスト移動実験
-- paper_id: P000029
-  group: grain-charging
-  role: 電子ビームとダスト離脱
-- paper_id: P000037
-  group: grain-charging
-  role: 模擬レゴリスの電荷測定
 - paper_id: P000039
   group: grain-charging
   role: LDEX積分電流による浮上ダスト密度の上限
-- paper_id: P000040
-  group: grain-charging
-  role: VUV正帯電と二つの伝導スケール
-- paper_id: P000042
-  group: grain-charging
-  role: 環境条件と平衡帯電・ゼロ電位の位置
-  summary:
-    question: 太陽風の密度・温度・流速と紫外線による光電子放出は、月面電位・電場と、離脱後のダスト上昇高をどう変えるか。
-    method: 通常太陽風と1998年5月CMEを想定した5条件で平衡電流収支を解き、表面電位をDynamic Fountain Modelの半径別最大高度計算へ接続した。
-    contribution: 通常太陽風とCMEの条件で、直下点・明暗境界の電位と電場、ゼロ電位の位置が変わることを計算した。粒子高度は離脱後のfountainモデルへの接続結果である。
-  evidence_by_item:
-    question:
-    - paper_id: P000042
-      version_id: V1
-      url: https://jaxa.repo.nii.ac.jp/record/3376/files/AA1630038015.pdf
-      source_type: full_text
-      locator: PDF pp.1–2 §1、p.7 §4
-      checked_at: '2026-10-12'
-    method:
-    - paper_id: P000042
-      version_id: V1
-      url: https://jaxa.repo.nii.ac.jp/record/3376/files/AA1630038015.pdf
-      source_type: full_text
-      locator: PDF pp.2–3 §2.1 Eq1–11、pp.3–6 Tables1–10
-      checked_at: '2026-10-12'
-    contribution:
-    - paper_id: P000042
-      version_id: V1
-      url: https://jaxa.repo.nii.ac.jp/record/3376/files/AA1630038015.pdf
-      source_type: full_text
-      locator: PDF pp.3–6 Tables2,4,6,8,10、p.7 Table11
-      checked_at: '2026-10-12'
-- paper_id: P000043
-  group: grain-charging
-  role: 空隙帯電による離脱とCME時の加速
 - paper_id: P000044
   group: grain-charging
   role: 薄明クレーター付近のダスト増加
 - paper_id: P000047
   group: grain-charging
   role: 粗い表面の微視的電場
-- paper_id: P000052
-  group: grain-charging
-  role: VUV照射下の双極性帯電
-- paper_id: P000053
-  group: grain-charging
-  role: 模擬レゴリスの電子放出収率
 - paper_id: P000057
-  group: grain-charging
+  group: deep-charging
   role: レゴリス内部の電荷保持
 - paper_id: P000024
   group: engineering
@@ -432,15 +303,9 @@ entries:
 - paper_id: P000028
   group: engineering
   role: 透明EDSによる真空中の太陽電池電圧回復
-- paper_id: P000035
-  group: engineering
-  role: 気体中のDBD誘起流・特許
 - paper_id: P000049
   group: engineering
   role: イオン中和・粒子回収の特許
-- paper_id: P000050
-  group: engineering
-  role: EDS・UVブラシ・特許
 - paper_id: P000054
   group: engineering
   role: 月ミッションの帯電環境
@@ -450,63 +315,20 @@ entries:
 - paper_id: P000162
   group: environment
   role: 太陽活動と昼側の正電位
-- paper_id: P000163
-  group: environment
-  role: 反射陽子による広域の太陽風擾乱
 - paper_id: P000164
   group: engineering
   role: VUV照射下の電子ビーム除塵
-- paper_id: P000165
-  group: engineering
-  role: プルーム中の帯電履歴と輸送
-- paper_id: P000166
-  group: grain-charging
-  role: Apollo 17孤立粒子の電子衝撃帯電と安定平衡
-  evidence_by_item:
-    question:
-    - paper_id: P000166
-      version_id: V1
-      url: https://doi.org/10.1029/98je00486
-      source_type: full_text
-      locator: PDF p.3, §3 PDF pp.1–2, §2, Fig.1 PDF pp.2–3, §2, Fig.2, Eqs.(1)–(2)
-        PDF pp.3–4, Eqs.(3)–(6) PDF pp.3–4, §3, Figs.3–4 PDF p.4, Eq.(6), Fig.5 caption
-        PDF pp.4–5, §3, Figs.5–6 PDF pp.4–5, §3, Fig.7, §4 PDF p.2, Fig.2; p.5, Fig.7
-        caption PDF p.3, §3/Fig.3 PDF p.4, Fig.4 PDF p.5, §4
-      checked_at: '2026-10-13'
-    method:
-    - paper_id: P000166
-      version_id: V1
-      url: https://doi.org/10.1029/98je00486
-      source_type: full_text
-      locator: PDF p.3, §3 PDF pp.1–2, §2, Fig.1 PDF pp.2–3, §2, Fig.2, Eqs.(1)–(2)
-        PDF pp.3–4, Eqs.(3)–(6) PDF pp.3–4, §3, Figs.3–4 PDF p.4, Eq.(6), Fig.5 caption
-        PDF pp.4–5, §3, Figs.5–6 PDF pp.4–5, §3, Fig.7, §4 PDF p.2, Fig.2; p.5, Fig.7
-        caption PDF p.3, §3/Fig.3 PDF p.4, Fig.4 PDF p.5, §4
-      checked_at: '2026-10-13'
-    contribution:
-    - paper_id: P000166
-      version_id: V1
-      url: https://doi.org/10.1029/98je00486
-      source_type: full_text
-      locator: PDF p.3, §3 PDF pp.1–2, §2, Fig.1 PDF pp.2–3, §2, Fig.2, Eqs.(1)–(2)
-        PDF pp.3–4, Eqs.(3)–(6) PDF pp.3–4, §3, Figs.3–4 PDF p.4, Eq.(6), Fig.5 caption
-        PDF pp.4–5, §3, Figs.5–6 PDF pp.4–5, §3, Fig.7, §4 PDF p.2, Fig.2; p.5, Fig.7
-        caption PDF p.3, §3/Fig.3 PDF p.4, Fig.4 PDF p.5, §4
-      checked_at: '2026-10-13'
-- paper_id: P000167
-  group: grain-charging
-  role: 離散帯電と飛翔中の電荷変化
 - paper_id: P000310
-  group: topography
+  group: deep-charging
   role: 永久影レゴリスの内部帯電と破壊風化の仮説
 - paper_id: P000311
-  group: topography
+  group: deep-charging
   role: 極域レゴリスの絶縁破壊風化
 - paper_id: P000312
-  group: topography
+  group: deep-charging
   role: 絶縁破壊と衝突風化の速度比較
 - paper_id: P000313
-  group: topography
+  group: deep-charging
   role: "深部帯電の粒子破壊を水生成・付着の分子過程へつなぐ単一条件の機構モデル"
 - paper_id: P000362
   group: photoelectron-sheath
@@ -523,18 +345,12 @@ entries:
 - paper_id: P000388
   group: grain-charging
   role: 中間粒径の優先的な堆積拡がり
-- paper_id: P000389
-  group: grain-charging
-  role: 指数減衰電位を含むダスト噴泉モデル
 - paper_id: P000390
   group: grain-charging
   role: LDEXの衝突検出で捉えた非対称なダスト雲
 - paper_id: P000391
   group: grain-charging
   role: 照射後に回収した粒子の大きな負電荷
-- paper_id: P000392
-  group: grain-charging
-  role: 捕集粒子の相対的な粒径選択性
 - paper_id: P000428
   group: environment
   role: "月面シース計算の電子入力範囲と観測条件"
@@ -550,6 +366,24 @@ entries:
 - paper_id: P000435
   group: environment
   role: "二磁気嵐回復期の電子優先加熱と非熱的尾部の観測"
+- paper_id: P000617
+  group: deep-charging
+  role: GCR・SEPによる地下電荷と内部電場の深さ分布
+- paper_id: P000737
+  group: deep-charging
+  role: 保持電荷の扱いから内部帯電モデルの根拠を検討するレビュー
+- paper_id: P000738
+  group: deep-charging
+  role: 絶縁破壊による鉱物損傷の照射実験
+- paper_id: P000739
+  group: deep-charging
+  role: 照射実験の帯電・中和条件と絶縁破壊
+- paper_id: P000741
+  group: deep-charging
+  role: SEPによる絶縁破壊の全球への拡張
+- paper_id: P000744
+  group: environment
+  role: 尾部滞在中もSEPが月面を照射する観測的制約
 survey:
   searched_at: '2026-10-02'
   scope_period: 1972–2026年（今回採用した文献の範囲）

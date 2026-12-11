@@ -5,7 +5,7 @@ question: ApolloからLunar Prospector、ARTEMIS、かぐや、IM-1へ。観測�
 synopsis:
 - 月面の電位は直接測りにくく、軌道上の電子観測から推定されてきた。Lunar Prospectorの電子ロスコーンとビーム（[@P000003]）は夜側の負電位を示し、探査機電位の補正（[@P000025]）によって周囲プラズマに対する電位と入射電流の関係が定量化された。
 - 電位は環境で大きく変わる。磁気圏尾部や太陽高エネルギー粒子イベントではkV級の負帯電が現れ（[@P000004]、[@P000006]）、ARTEMISは日照側シースの遠隔推定（[@P000034]）や光電子スペクトルからの昼側電位推定（[@P000041]、[@P000161]）を可能にした。かぐやの光電子解析は地殻磁場に応じた相対電位差を示す（[@P000051]）。
-- 近年は、表面から戻る電子の起源を選び分ける統計（[@P000362]、[@P000364]）、月面由来の負イオンの検出（[@P000253]）、月面計測装置（[@P000056]）へ論点が広がった。各推定がどの電位差を、どの基準で捉えているかを区別することが、観測を比較する条件である。
+- 近年は、表面から戻る電子の起源を選び分ける統計（[@P000362]、[@P000364]）、月面由来の負イオンの検出（[@P000253]）、月面計測装置（[@P000056]）へ論点が広がり、月面近傍の電子密度は電波掩蔽とその場観測で測り直されている（[@P000606]、[@P000610]）。各推定がどの電位差を、どの基準で捉えているかを区別することが、観測を比較する条件である。
 review:
 - heading: 月面電位は、軌道の電子分布から間接に読む
   paragraphs:
@@ -22,6 +22,7 @@ review:
   paragraphs:
   - "電位は月が置かれる環境で大きく変わる。[@P000004]は磁気圏尾部のプラズマシートで、日照域でも強い負帯電が起こることを示した。太陽高エネルギー粒子（SEP）イベントでは夜側がkV級の負電位に達し（[@P000006]）、[@P000027]は高エネルギー陽子を電流収支に加えて予測を改善したが、再現できない期間も残した。"
   - "ARTEMISは電場計測による探査機電位を使い、遠隔推定の精度を上げた。[@P000034]はローブとプラズマシートで日照面の負帯電を定量化し、入射電子電流が光電子電流よりはるかに小さいのに負電位が現れることから、日照面上に非単調なシースができるという解釈を支持した。[@P000045]はローブの夜側で夜明け側・低密度ほど負電位が弱いことを示し、微小隕石の衝突電流で説明した。[@P000046]はARTEMISとOMNIの観測から得た条件を帯電モデルへ入れる枠組みを示した。"
+  - "磁気圏尾部がSEPを遮るかどうかでは見方が分かれる。[@P000743]は尾部の遮蔽が絶縁破壊風化の経度分布とクレーター壁の東西非対称に痕跡を残すと予測し、後者が観測と合うとした。これに対し[@P000744]は、太陽風へ開いた磁力線を通ってSEP陽子が尾部深部の月まで届く事例を示し、尾部の遮蔽はほとんど効かないとした。SEP時の帯電と風化の履歴を見積もるには、尾部内での到達条件を事例ごとに確かめる必要がある。"
   figures:
   - file: figures/magnetosphere-orbit.svg
     caption: 月の軌道と地球磁気圏。月は太陽風、磁気シース、磁気圏尾部のローブとプラズマシートを順に通る。プラズマシートでは日照域でも数百Vの負帯電が起こりうる（[@P000004]、[@P000034]）。概念図で、寸法は実際の比率ではない。
@@ -43,9 +44,9 @@ review:
     after: 3
 - heading: 表面と相互作用したイオンと負イオンが、周囲へ広がる
   paragraphs:
-  - "かぐやの観測は、表面が太陽風を跳ね返し、粒子を送り出すことを示した。[@P000184]は太陽風陽子の一部が月面で反射・散乱して戻ることを、[@P000185]は月面・外気圏に由来するイオンを捉えた。反射した陽子は周囲を変える。[@P000163]は磁気異常の上空で太陽風が繰り返し偏向・加熱されることを、[@P000273]は磁気異常で散乱した陽子がウェイクへ届く経路を示し、[@P000186]はウェイクに入る陽子の対になるエネルギー変化を、[@P000178]は磁気異常付近での電子だけの磁気リコネクションの候補を捉えた。"
+  - "かぐやの観測は、表面が太陽風を跳ね返し、粒子を送り出すことを示した。[@P000184]は太陽風陽子の一部が月面で反射・散乱して戻ることを、[@P000185]は月面・外気圏に由来するイオンを捉えた。[@P000163]は磁気異常の上空で太陽風が繰り返し偏向・加熱されることを、[@P000273]は磁気異常で散乱した陽子がウェイクへ届く経路を示し、[@P000186]はウェイクに入る陽子のエネルギー変化を、[@P000178]は電子だけの磁気リコネクションの候補を捉えた。"
   - "嫦娥6号は月面で負イオンを直接捉えた。[@P000253]は月面由来の水素負イオンH−を検出して反射率と表面直上の密度を推定し、[@P000252]は同じ観測系列でH−が太陽風の強さに応じて増えることを示し、昼側の薄い層と夜側に延びる尾を予測した。[@P000440]は散乱とスパッタを分けて負イオン化の確率を推定した。H−がシースやウェイクに及ぼす作用は今後の課題である。"
-  - "月起源のイオンは地球方向へも運ばれる。[@P000177]は地球起源の酸素が磁気圏から月へ届くことを、[@P000179]は月周辺のC・N・Oイオンの昼夜変化を示した。[@P000432]は月起源の冷たいイオンが光電子シースでの反射と運動電場で加速されることを説明し、[@P000342]は月起源の金属イオンの源を観測駆動のモデルで評価し、[@P000341]は月起源のFe+が北向きの惑星間磁場で内側磁気圏へ戻る経路を示した。"
+  - "月起源のイオンは外圏の組成を映し、地球方向へも運ばれる。LADEEは外圏起源のイオンを質量ごとに検出し（[@P000630]）、ダスト検出器のイオン電流から生成率の高度・太陽風依存を求めた（[@P000631]）。[@P000432]は月起源の冷たいイオンが光電子シースでの反射と運動電場で加速されることを説明し、[@P000633]は背景の希薄な磁気尾ローブで磁気圧と張力も加速に働くことを示した。[@P000342]は月起源の金属イオンの源を観測駆動のモデルで評価し、[@P000341]は月起源のFe+が内側磁気圏へ戻る経路を示した。地球近傍では、質量帯と領域によって地球の分子イオンと月起源イオンの優劣が入れ替わり（[@P000635]）、Fe+には地球電離圏という競合する供給源がある（[@P000634]）。逆向きには、地球起源の酸素が月へ届く（[@P000177]）。"
   figures:
   - file: figures/anomaly-reflection.svg
     caption: 磁気異常での陽子の反射。昼側の磁気異常で跳ね返った陽子は、上空の太陽風を偏向・加熱し（[@P000163]）、一部は月の縁を回ってウェイクへ届く（[@P000273]）。概念図。
@@ -53,10 +54,14 @@ review:
   - file: figures/negative-ion-layer.svg
     caption: 月面由来の負イオンH−の分布の予測。昼側では光脱離で失われて薄い層にとどまり、影の中では光脱離がなく、夜側へ尾のように延びる（[@P000252]）。概念図。
     after: 2
+- heading: 月面近傍の電子密度は、方法ごとに桁で食い違う
+  paragraphs:
+  - "月面近傍の電子密度は、ルナ19・22号の電波掩蔽が示した濃い電離層をめぐって測り直されてきた。かぐやの子衛星による電波掩蔽では昼側を覆う濃い層は見られず、低高度の弱い増加だけが統計的に残った（[@P000605]）。二機で太陽風と地球電離圏の変動を差し引いた[@P000606]も、安定した濃い層を否定した。[@P000607]はDanuriの電波掩蔽で、粗い重力場による軌道の誤差が電子密度分布に系統的な特徴を生むことを示し、掩蔽の結果は軌道決定の前提とあわせて読む必要がある。"
+  - "その場観測は、軌道の高さではさらに低い密度を示す。[@P000610]はARTEMISで掩蔽の示唆する水準の密度を見いだせず、日照側の密度は太陽風の流入で決まるとした。背景の希薄な磁気圏尾部では、[@P000611]が電子プラズマ振動から外圏の光電離による薄い電離層を捉えた。地表ではChandrayaan-3のLangmuir探針が南極域で軌道上より桁で高い電子密度を測り（[@P000637]）、光化学モデル（[@P000636]）は太陽風によるイオンの除去が密度を抑えることを示した。着陸機のホップでは噴射の後に電子密度が下がり（[@P000638]）、排気による周囲のプラズマの乱れは磁場擾乱としても予測されている（[@P000608]）。高度、方法、背景の差し引き方の違いが、推定の食い違いを生んでいる。"
 - heading: 月軌道の環境分布を、帯電計算の入力にする
   paragraphs:
   - "帯電モデルに与える外部条件は、一つの代表値から分布へ移ってきた。[@P000431]はARTEMISの通過を磁気尾のローブ・シート・シースに分けて場と粒子の分布を示し、[@P000430]は静穏時のプラズマシートの領域差と非熱的スペクトルを示した。[@P000428]は月軌道で持続する電子温度・密度の範囲を整理し、[@P000435]は磁気嵐の回復期に高エネルギー電子が増え電子が優先的に加熱されることを示した。平均の環境と過渡的な高エネルギー電子は別の入力として扱う。"
-  - "表面起源の信号を探す観測は、上流条件との対応を確かめる段階にある。[@P000434]は月近傍の約1 Hzの波動が上流の太陽風条件と相関する一方、月と直接に磁力線でつながる例は少ないことを示した。[@P000247]は電波の密度ゆらぎと地磁気活動に有意な対応を見いださず、[@P000433]は試料の希ガスから表側が磁気シースで減速した太陽風も受けてきた履歴を推定した。月面ではIM-1のROLSES（[@P000056]）が電波・プラズマ波の観測を試みたが、低利得などの制約でシース密度やダストの測定は今後に残る。ダストでは[@P000390]が衝突噴出物の雲を捉え、[@P000039]が微小ダスト密度に上限を置いた。"
+  - "表面起源の信号を探す観測は、上流条件との対応を確かめる段階にある。[@P000434]は月近傍の約1 Hzの波動が上流の太陽風条件と相関する一方、月と直接に磁力線でつながる例は少ないことを示した。[@P000247]は電波の密度ゆらぎと地磁気活動に有意な対応を見いださず、[@P000433]は試料の希ガスから表側が磁気シースで減速した太陽風も受けてきた履歴を推定した。月面ではIM-1のROLSES（[@P000056]）が電波・プラズマ波の観測を試みたが、低利得などの制約でシース密度やダストの測定は今後に残る。ダストでは[@P000390]が衝突噴出物の雲を捉え、[@P000039]が微小ダスト密度に上限を置き、嫦娥5号の着陸機は地表約2 mで帯電ダストをほとんど検出しなかった（[@P000596]）。"
   figures:
   - file: figures/electron-ranges.svg
     caption: 月軌道で1分以上持続する電子の温度と密度の範囲。磁気シースを含む尾部の群は、太陽風より高温側へ大きく広がる（[@P000428]）。帯電計算には代表値ではなく、この範囲を入力として与えられる。両対数の目安。
@@ -92,16 +97,20 @@ lineage:
     title: 日照とプラズマの依存を分ける
     significance: 別の放出モデルから昼側電位を推定し、天頂角・局所密度・温度への依存を調べた。観測範囲で地殻磁場への明瞭な依存は得られなかった。
     connection: 別モデルで環境依存を比較
-- title: 月起源金属イオンの源から地球方向輸送へ
+- title: 月面近傍の濃い電離層を測り直す
   steps:
-  - paper_id: P000342
-    title: "長期観測を入力に月起源イオン源を推定"
-    significance: "観測駆動の生成・電離モデルから月位置と太陽活動への依存を推定した。質量分析による種別流束の直接測定とは区別する。"
+  - paper_id: P000605
+    title: 子衛星の電波掩蔽で統計をとる
+    significance: 昼側を覆う濃い電離層を否定し、低高度の弱い電子密度増加を統計的に示した。
     connection: ''
-  - paper_id: P000341
-    title: 地球磁気圏へ戻る経路を計算
-    significance: MHD場での粒子追跡から北向きIMF条件の輸送経路を示した。
-    connection: 局所の供給・環境依存から大域輸送のモデルへ
+  - paper_id: P000606
+    title: 二機で背景の変動を差し引く
+    significance: 太陽風と地球電離圏の変動を同時に測って除き、安定した濃い層を否定した。
+    connection: 単一の掩蔽に、背景プラズマの補正を加える
+  - paper_id: P000610
+    title: その場観測で上限を置く
+    significance: ARTEMISの長期観測から、掩蔽の示唆した水準の定常的な電離層の証拠がないことを示した。
+    connection: 視線積分の推定を、軌道上の局所密度で確かめる
 - title: 光電子の識別から、散乱電子と光電子の統計へ
   steps:
   - paper_id: P000362
@@ -121,6 +130,7 @@ scope:
   include:
   - 観測手法と月面計測
   - 宇宙環境・磁場・衝突
+  - 月電離層と地表近傍のプラズマ密度
   exclude: []
 navigation:
   parent: lunar-charging
@@ -130,39 +140,45 @@ navigation:
   - spacecraft-plasma
   - kaguya
 groups:
-- id: measurements
-  title: 観測手法と月面計測
+- id: potential
+  title: 月面電位の遠隔推定・表面からの電子
 - id: environment
-  title: 宇宙環境・磁場・衝突
+  title: 磁気圏・SEP・月軌道の環境
+- id: ions
+  title: 反射粒子・月起源イオン
+- id: ionosphere
+  title: 月電離層・地表近傍プラズマ
+- id: surface
+  title: 月面計測・ダスト観測
 entries:
 - paper_id: P000003
-  group: measurements
+  group: potential
   role: 夜側の負帯電
 - paper_id: P000018
-  group: measurements
+  group: potential
   role: Apollo 14の月面粒子観測
 - paper_id: P000023
-  group: measurements
+  group: potential
   role: 電子観測から全球帯電をモデル推定
 - paper_id: P000025
-  group: measurements
+  group: potential
   role: 入射電流と月面電位
   summary:
     question: LPの軌道観測から、局所プラズマを基準とする月面負電位をどこまで定量化できるか。
     method: 1999年4月29日の磁気圏、1998年3月23日の太陽風・ウェイク、1998年5月6日のSEPを電子分布フィットと電流平衡で比較。
     contribution: 環境ごとの負電位と入射電子の対応を示した。通常期間の探査機電位補正、約20 Vの検出閾値、SEPの未補正、ウェイクの局所基準を区別して解釈できる。
 - paper_id: P000032
-  group: measurements
+  group: surface
   role: 月面電磁場観測の計画
 - paper_id: P000034
-  group: measurements
+  group: potential
   role: ARTEMISによるローブ・プラズマシート電位の遠隔定量化
   summary:
     question: Lunar Prospectorに残った探査機電位の未知のずれを減らし、低密度ローブでも月面負帯電を推定できるか。
     method: 2010年3月28日の磁気圏尾部フライバイでARTEMIS-P2のESA電子分布、FGM磁場、EFI探査機電位を使用。入射成分で規格化した上下方向分布に、探査機電位で補正した損失円錐と放出ビームを最小二乗で同時に合わせ、表面電位と磁場比を推定した。表面電位と経路上最低電位を等しいと仮定した。
     contribution: ローブで−30〜−60 V、プラズマシートの約07:27 UTの短い接続区間で−180〜−450 Vを推定した。入射電子電流が予想光電子電流よりローブで2桁以上、プラズマシートで約2桁小さいのに負電位が現れ、日照面上の非単調シースの解釈を支持した。プラズマシート後半は磁力線曲率により夜側接続を排除できない。
 - paper_id: P000056
-  group: measurements
+  group: surface
   role: ROLSESの設計と初期観測の制約
 - paper_id: P000004
   group: environment
@@ -174,7 +190,7 @@ entries:
   group: environment
   role: "SEP時の極端電位と条件付き予測の観測証拠"
 - paper_id: P000041
-  group: environment
+  group: potential
   role: 光電子と太陽光子の対応、および一事例の正電位制約
   summary:
     question: ローブ中の近い太陽直下・弱地殻磁場域で、観測した高エネルギー光電子の強度は太陽光子流束とどう対応するか。
@@ -217,25 +233,25 @@ entries:
       locator: PDF pp.3–4、§2.1、Fig.2h–i
       checked_at: '2026-10-11'
 - paper_id: P000045
-  group: environment
+  group: potential
   role: 夜明け側・低密度の電位異常の統計
 - paper_id: P000046
   group: environment
   role: 観測データからの宇宙天気条件
 - paper_id: P000051
-  group: environment
+  group: potential
   role: 連続光電子スペクトルによる相対電位推定
 - paper_id: P000161
-  group: measurements
+  group: potential
   role: 昼側電位の統計と環境依存
 - paper_id: P000162
-  group: environment
+  group: potential
   role: 太陽活動と昼側の正電位
 - paper_id: P000163
-  group: environment
+  group: ions
   role: 反射陽子による広域の太陽風擾乱
 - paper_id: P000184
-  group: measurements
+  group: ions
   role: PACEによる太陽風陽子の月面散乱観測
   evidence_by_item:
     question:
@@ -275,55 +291,55 @@ entries:
         Figs.2–4
       checked_at: '2026-10-13'
 - paper_id: P000185
-  group: measurements
+  group: ions
   role: PACEによる月起源イオン
 - paper_id: P000186
-  group: measurements
+  group: ions
   role: ウェイク内の陽子エネルギー変化
 - paper_id: P000247
-  group: measurements
+  group: ionosphere
   role: "双方向電波観測の密度ゆらぎと光電子層・惑星間寄与の分離課題"
 - paper_id: P000252
-  group: measurements
+  group: ions
   role: Chang’E-6負イオンの太陽風依存性
 - paper_id: P000253
-  group: measurements
+  group: ions
   role: Chang’E-6/NILSによる月面H−の局所検出と負イオン層の推定
 - paper_id: P000262
-  group: measurements
+  group: potential
   role: ARTEMIS電子分布からのウェイク内プラズマ電位推定
 - paper_id: P000273
-  group: measurements
+  group: ions
   role: 夜側帯電の粒子供給条件を与える陽子観測
 - paper_id: P000177
-  group: environment
+  group: ions
   role: PACEによる地球起源酸素の輸送
 - paper_id: P000178
-  group: environment
+  group: ions
   role: PACE・LMAGによる磁気リコネクションの候補
 - paper_id: P000179
-  group: environment
+  group: ions
   role: "低エネルギーイオン環境と夜側電位仮定"
 - paper_id: P000341
-  group: environment
+  group: ions
   role: 月金属イオンの地球方向輸送
 - paper_id: P000342
-  group: environment
+  group: ions
   role: "月位置・太陽活動と金属イオン源：観測駆動モデル"
 - paper_id: P000362
-  group: measurements
+  group: potential
   role: "ARTEMISによる光電子の識別と放出収率"
 - paper_id: P000363
-  group: measurements
+  group: potential
   role: "表面後方散乱と宇宙へ脱出する電子の区別"
 - paper_id: P000364
-  group: measurements
+  group: potential
   role: 光電子流束・検出確率の環境依存
 - paper_id: P000390
-  group: environment
+  group: surface
   role: LDEXの衝突検出で捉えた非対称なダスト雲
 - paper_id: P000039
-  group: environment
+  group: surface
   role: LDEX積分電流による浮上ダスト密度の上限
 - paper_id: P000428
   group: environment
@@ -335,23 +351,77 @@ entries:
   group: environment
   role: 磁気尾三領域の密度・温度・磁場と過渡変動を区別する統計的外部条件
 - paper_id: P000432
-  group: measurements
+  group: ions
   role: 月起源イオンのシース反射と加速
 - paper_id: P000433
   group: environment
   role: "希ガス試料からの入射プラズマ環境履歴の条件付き推定"
 - paper_id: P000434
-  group: measurements
+  group: environment
   role: "月近傍の波動・粒子相互作用の環境観測"
 - paper_id: P000435
   group: environment
   role: "二磁気嵐回復期の電子優先加熱と非熱的尾部の観測"
 - paper_id: P000440
-  group: measurements
+  group: ions
   role: "電荷状態変換のモデル制約と装置・入射条件の縮退"
 - paper_id: P000521
-  group: measurements
+  group: potential
   role: 単一LHT粒子の粒径比較を通じた電子衝突帯電の実験制約
+- paper_id: P000596
+  group: surface
+  role: 着陸機搭載検出器による地表近傍帯電ダストの現地観測
+- paper_id: P000605
+  group: ionosphere
+  role: 電波掩蔽による月面近傍の電子層の再検証
+- paper_id: P000606
+  group: ionosphere
+  role: 背景プラズマを差し引いた電波掩蔽による電子密度の制約
+- paper_id: P000607
+  group: ionosphere
+  role: Danuri電波掩蔽による月電離層探索と重力場モデル誤差
+- paper_id: P000608
+  group: ionosphere
+  role: 人工水蒸気雲が月近傍のプラズマ観測環境を乱す可能性
+- paper_id: P000610
+  group: ionosphere
+  role: ARTEMISのその場観測による低高度プラズマ密度の上限
+- paper_id: P000611
+  group: ionosphere
+  role: 磁気圏尾部での電子プラズマ振動による希薄な月起源プラズマの検出
+- paper_id: P000623
+  group: environment
+  role: 極端宇宙天気（G5級CME）に対する外圏の応答
+- paper_id: P000630
+  group: ions
+  role: 外向き視野で表面源と区別した月起源イオンの検出
+- paper_id: P000631
+  group: ions
+  role: LDEXによる低エネルギー月起源イオンの観測
+- paper_id: P000633
+  group: ions
+  role: 磁気尾ローブで月起源イオンを加速する磁気圧・張力
+- paper_id: P000634
+  group: ions
+  role: 比較：地球電離圏由来Fe⁺という競合する供給源
+- paper_id: P000635
+  group: ions
+  role: 地球分子イオンと月起源ピックアップイオンの領域別寄与
+- paper_id: P000636
+  group: ionosphere
+  role: 光化学モデルによる月電離圏の電子密度と太陽風による除去
+- paper_id: P000637
+  group: ionosphere
+  role: Chandrayaan-3/RAMBHA-LPによる南極域地表近傍の電子密度・温度
+- paper_id: P000638
+  group: ionosphere
+  role: 着陸機ホップ前後の地表近傍電子密度の変化
+- paper_id: P000743
+  group: environment
+  role: 磁気圏尾部によるSEP遮蔽を仮定した風化分布の予測
+- paper_id: P000744
+  group: environment
+  role: 磁気圏尾部内の月へのSEP到達
 survey:
   searched_at: '2026-10-02'
   scope_period: 制限なし
